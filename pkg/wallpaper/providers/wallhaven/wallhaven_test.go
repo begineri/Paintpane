@@ -2,6 +2,7 @@ package wallhaven
 
 import (
 	"context"
+	"image"
 	"net/http"
 	"net/http/httptest"
 	"testing"
@@ -108,45 +109,6 @@ func TestProvider_EnrichImage(t *testing.T) {
 	assert.Error(t, err) // Should error on decode failure
 	assert.Contains(t, err.Error(), "failed to decode")
 	assert.Equal(t, "", enriched4.Attribution)
-}
-
-func TestProvider_WithResolution(t *testing.T) {
-	p := &Provider{}
-	width, height := 1920, 1080
-
-	tests := []struct {
-		name     string
-		inputURL string
-		expected string
-	}{
-		{
-			name:     "No existing resolution params",
-			inputURL: "https://wallhaven.cc/api/v1/search?q=anime",
-			expected: "https://wallhaven.cc/api/v1/search?atleast=1920x1080&q=anime",
-		},
-		{
-			name:     "Existing atleast param",
-			inputURL: "https://wallhaven.cc/api/v1/search?q=anime&atleast=2560x1440",
-			expected: "https://wallhaven.cc/api/v1/search?q=anime&atleast=2560x1440",
-		},
-		{
-			name:     "Existing resolutions param",
-			inputURL: "https://wallhaven.cc/api/v1/search?q=anime&resolutions=1920x1080",
-			expected: "https://wallhaven.cc/api/v1/search?q=anime&resolutions=1920x1080",
-		},
-		{
-			name:     "Existing ratios param",
-			inputURL: "https://wallhaven.cc/api/v1/search?q=anime&ratios=16x9",
-			expected: "https://wallhaven.cc/api/v1/search?q=anime&ratios=16x9",
-		},
-	}
-
-	for _, tt := range tests {
-		t.Run(tt.name, func(t *testing.T) {
-			got := p.WithResolution(tt.inputURL, width, height)
-			assert.Equal(t, tt.expected, got)
-		})
-	}
 }
 
 func TestProvider_ParseURL(t *testing.T) {
@@ -325,4 +287,34 @@ type mockTransport struct {
 
 func (m *mockTransport) RoundTrip(req *http.Request) (*http.Response, error) {
 	return m.RoundTripFunc(req)
+}
+
+// wallhaven wallpapers are cropped to the screen: both sides must reach a display
+// (docs/upstream-spice-2.8.md §9). The search asks for the smallest display's size.
+func TestProvider_QueryForSize(t *testing.T) {
+	p := &Provider{}
+	rule := provider.SizeRule{Displays: []image.Point{{X: 2560, Y: 1600}, {X: 1920, Y: 1080}}}
+
+	tests := []struct {
+		name, inputURL, expected string
+		checked                  bool
+	}{
+		{"no size in the query", "https://wallhaven.cc/api/v1/search?q=anime",
+			"https://wallhaven.cc/api/v1/search?atleast=1920x1080&q=anime", true},
+		{"ratios only sets the shape", "https://wallhaven.cc/api/v1/search?q=anime&ratios=16x9",
+			"https://wallhaven.cc/api/v1/search?atleast=1920x1080&q=anime&ratios=16x9", true},
+		{"the user's atleast stays", "https://wallhaven.cc/api/v1/search?q=anime&atleast=2560x1440",
+			"https://wallhaven.cc/api/v1/search?q=anime&atleast=2560x1440", false},
+		{"the user's resolutions stay", "https://wallhaven.cc/api/v1/search?q=anime&resolutions=1920x1080",
+			"https://wallhaven.cc/api/v1/search?q=anime&resolutions=1920x1080", false},
+	}
+	for _, tt := range tests {
+		got, keep := p.QueryForSize(tt.inputURL, rule)
+		assert.Equal(t, tt.expected, got, tt.name)
+		assert.Equal(t, tt.checked, keep != nil, tt.name)
+	}
+
+	_, keep := p.QueryForSize("https://wallhaven.cc/api/v1/search?q=anime", rule)
+	assert.False(t, keep(2000, 1000), "too short for the 1920x1080 display, too narrow for the other")
+	assert.True(t, keep(1920, 1080))
 }

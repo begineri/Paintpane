@@ -63,3 +63,36 @@ func TestGenerateHTMLArtworkTitleTranslations(t *testing.T) {
 		}
 	}
 }
+
+// F2 (docs/ui_refresh.md): a work whose licence asks for credit shows it under its label, and a
+// museum with such a licence ends its page with the licence line instead of "public domain".
+func TestGenerateHTMLCreditAndLicence(t *testing.T) {
+	items := []GalleryItem{
+		{ID: "a", URL: "http://example.com/a.jpg", Title: "The Scream", Credit: "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"},
+		{ID: "b", URL: "http://example.com/b.jpg"},
+	}
+	html, err := GenerateHTMLWithLicence("Munch", nil, items, 1.5, false,
+		&Licence{Text: "Images: Nasjonalmuseet, CC BY 4.0. Thumbnails resized.", URL: "https://creativecommons.org/licenses/by/4.0/"})
+	if err != nil {
+		t.Fatalf("GenerateHTMLWithLicence failed: %v", err)
+	}
+	for _, want := range []string{
+		`<div class="credit">Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0</div>`,
+		`<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" data-i18n="Images: Nasjonalmuseet, CC BY 4.0. Thumbnails resized.">Images: Nasjonalmuseet, CC BY 4.0. Thumbnails resized.</a>`,
+	} {
+		if !strings.Contains(html, want) {
+			t.Errorf("missing %s", want)
+		}
+	}
+	if strings.Contains(html, "Artwork sourced from public domain collections.</div>") || strings.Count(html, `class="credit"`) != 1 {
+		t.Error("the public-domain line must give way to the licence, and only the credited work has a credit line")
+	}
+
+	plain, err := GenerateHTML("Plain", nil, items[1:], 1.5, false)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(plain, "Artwork sourced from public domain collections.") || strings.Contains(plain, `class="licence"`) {
+		t.Error("museums without a licence line keep the public-domain line")
+	}
+}

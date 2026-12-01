@@ -1,0 +1,2680 @@
+{
+    "version": "v1.0.0",
+    "description": "Smithsonian National Museum of Asian Art: Curated Collections (CC0 Open Access)",
+    "collections": [
+        {
+            "key": "nmaa_highlights",
+            "name": "⭐ Best of the Freer",
+            "name_translations": {
+                "de": "⭐ Das Beste der Freer Gallery",
+                "es": "⭐ Lo mejor de la Freer Gallery",
+                "fr": "⭐ Le meilleur de la Freer Gallery",
+                "it": "⭐ Il meglio della Freer Gallery",
+                "ja": "⭐ フリーア美術館の名品",
+                "pt": "⭐ O melhor da Freer Gallery",
+                "ru": "⭐ Лучшее из Галереи Фрира",
+                "uk": "⭐ Найкраще з Галереї Фріра",
+                "zh-CN": "⭐ 佛利尔美术馆精选",
+                "zh-TW": "⭐ 佛利爾美術館精選"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "F1911.502f",
+                    "title": "Birds and Fruit",
+                    "artist": "Wu Zhang",
+                    "year": "1741, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7430_09.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.502f/",
+                    "width": 4200,
+                    "height": 2671,
+                    "title_translations": {
+                        "zh-CN": "禽鸟与果实",
+                        "zh-TW": "禽鳥與果實"
+                    }
+                },
+                {
+                    "id": "F1909.249h",
+                    "title": "Two Crested Birds on a Branch, Autumn Leaves",
+                    "artist": "Formerly attributed to Zhao Boju",
+                    "year": "18th century, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5374_08.jpg",
+                    "view_url": "https://asia.si.edu/object/F1909.249h/",
+                    "width": 2794,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "秋叶枝头双鸟",
+                        "zh-TW": "秋葉枝頭雙鳥"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传赵伯驹",
+                        "zh-TW": "舊傳趙伯駒"
+                    }
+                },
+                {
+                    "id": "F1916.523",
+                    "title": "Two Doves on a Flowering Branch",
+                    "artist": "Formerly attributed to Bian Luan",
+                    "year": "14th-15th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8278_08.jpg",
+                    "view_url": "https://asia.si.edu/object/F1916.523/",
+                    "width": 5808,
+                    "height": 8750,
+                    "title_translations": {
+                        "zh-CN": "花枝双鸽",
+                        "zh-TW": "花枝雙鴿"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传边鸾",
+                        "zh-TW": "舊傳邊鸞"
+                    }
+                },
+                {
+                    "id": "F1909.248a",
+                    "title": "Hawk on a Leafless Branch",
+                    "artist": "Formerly attributed to Li You",
+                    "year": "1279-1368, Possibly Yuan dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7406_04.jpg",
+                    "view_url": "https://asia.si.edu/object/F1909.248a/",
+                    "width": 2925,
+                    "height": 3600,
+                    "title_translations": {
+                        "zh-CN": "枯枝鹰",
+                        "zh-TW": "枯枝鷹"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传 Li You",
+                        "zh-TW": "舊傳 Li You"
+                    }
+                },
+                {
+                    "id": "F1907.139",
+                    "title": "The Rock Bridge at Mount Tiantai",
+                    "artist": "Zhou Jichang",
+                    "year": "1178, Southern Song dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1907.139_001.jpg",
+                    "view_url": "https://asia.si.edu/object/F1907.139/",
+                    "width": 3819,
+                    "height": 7884,
+                    "title_translations": {
+                        "zh-CN": "天台石桥图",
+                        "zh-TW": "天台石橋圖"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "周季常",
+                        "zh-TW": "周季常"
+                    }
+                },
+                {
+                    "id": "F1911.166j",
+                    "title": "Winter Landscape: a Moonlit Hill and Buildings",
+                    "artist": "Formerly attributed to Chen Chun",
+                    "year": "18th century, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6373_02.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.166j/",
+                    "width": 2700,
+                    "height": 1612,
+                    "title_translations": {
+                        "zh-CN": "月下雪山楼阁",
+                        "zh-TW": "月下雪山樓閣"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传陈淳",
+                        "zh-TW": "舊傳陳淳"
+                    }
+                },
+                {
+                    "id": "F1911.163L",
+                    "title": "A Broad View of Mountains and Water",
+                    "artist": "Traditionally attributed to Sheng Mou",
+                    "year": "16th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7271_14.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.163L/",
+                    "width": 3600,
+                    "height": 2226,
+                    "title_translations": {
+                        "zh-CN": "山水平远",
+                        "zh-TW": "山水平遠"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传盛懋",
+                        "zh-TW": "傳盛懋"
+                    }
+                },
+                {
+                    "id": "F1917.206",
+                    "title": "Picnic on the Riverbank",
+                    "artist": "Probably by Yuan Jiang",
+                    "year": "18th century, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7491_03.jpg",
+                    "view_url": "https://asia.si.edu/object/F1917.206/",
+                    "width": 4718,
+                    "height": 5250,
+                    "title_translations": {
+                        "zh-CN": "江岸野宴",
+                        "zh-TW": "江岸野宴"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "或为袁江",
+                        "zh-TW": "或為袁江"
+                    }
+                },
+                {
+                    "id": "F1902.2",
+                    "title": "Cherry Blossom Viewing",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8040_27.jpg",
+                    "view_url": "https://asia.si.edu/object/F1902.2/",
+                    "width": 6300,
+                    "height": 3765,
+                    "title_translations": {
+                        "zh-CN": "赏樱",
+                        "zh-TW": "賞櫻",
+                        "ja": "花見"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1905.282",
+                    "title": "The Priest Kōbō Daishi, a Demon before Him and a Wolf behind",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1868, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-0778-22h.jpg",
+                    "view_url": "https://asia.si.edu/object/F1905.282/",
+                    "width": 3000,
+                    "height": 1905,
+                    "title_translations": {
+                        "zh-CN": "弘法大师与鬼、狼",
+                        "zh-TW": "弘法大師與鬼、狼"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.204-205",
+                    "title": "Six Tama Rivers",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1833, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6889_03.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.204-205/",
+                    "width": 4800,
+                    "height": 2241,
+                    "title_translations": {
+                        "zh-CN": "六玉川",
+                        "zh-TW": "六玉川",
+                        "ja": "六玉川"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1906.231-232",
+                    "title": "Waves at Matsushima",
+                    "artist": "Tawaraya Sōtatsu",
+                    "year": "17th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1906.232_001.jpg",
+                    "view_url": "https://asia.si.edu/object/F1906.231-232/",
+                    "width": 9001,
+                    "height": 4081,
+                    "title_translations": {
+                        "zh-CN": "松岛图屏风",
+                        "zh-TW": "松島圖屏風",
+                        "ja": "松島図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "俵屋宗达",
+                        "zh-TW": "俵屋宗達",
+                        "ja": "俵屋宗達"
+                    }
+                },
+                {
+                    "id": "F1905.230",
+                    "title": "Dragons and Clouds (right screen)",
+                    "artist": "Tawaraya Sōtatsu",
+                    "year": "1590-1640, Momoyama or Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1905.230_001.jpg",
+                    "view_url": "https://asia.si.edu/object/F1905.230/",
+                    "width": 9000,
+                    "height": 4078,
+                    "title_translations": {
+                        "zh-CN": "云龙图屏风（右屏）",
+                        "zh-TW": "雲龍圖屏風（右屏）",
+                        "ja": "雲龍図屏風（右隻）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "俵屋宗达",
+                        "zh-TW": "俵屋宗達",
+                        "ja": "俵屋宗達"
+                    }
+                },
+                {
+                    "id": "F1900.24",
+                    "title": "Screen with Scattered Fans",
+                    "artist": "Tawaraya Sōtatsu",
+                    "year": "early 17th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1900.24_001.jpg",
+                    "view_url": "https://asia.si.edu/object/F1900.24/",
+                    "width": 9600,
+                    "height": 4338,
+                    "title_translations": {
+                        "zh-CN": "扇面散图屏风",
+                        "zh-TW": "扇面散圖屏風",
+                        "ja": "扇面散図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "俵屋宗达",
+                        "zh-TW": "俵屋宗達",
+                        "ja": "俵屋宗達"
+                    }
+                },
+                {
+                    "id": "F1898.143",
+                    "title": "Geese over a Beach",
+                    "artist": "Maruyama Ōkyo",
+                    "year": "18th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8181_01.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.143/",
+                    "width": 11400,
+                    "height": 5381,
+                    "title_translations": {
+                        "zh-CN": "沙滩飞雁",
+                        "zh-TW": "沙灘飛雁"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "圆山应举",
+                        "zh-TW": "圓山應舉",
+                        "ja": "円山応挙"
+                    }
+                },
+                {
+                    "id": "F1906.234",
+                    "title": "Landscapes of the Four Seasons: Autumn and Winter",
+                    "artist": "Hishikawa Sōri",
+                    "year": "late 18th-early 19th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6750_05.jpg",
+                    "view_url": "https://asia.si.edu/object/F1906.234/",
+                    "width": 5600,
+                    "height": 2719,
+                    "title_translations": {
+                        "zh-CN": "四季山水（秋冬）",
+                        "zh-TW": "四季山水（秋冬）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "菱川宗理",
+                        "zh-TW": "菱川宗理",
+                        "ja": "菱川宗理"
+                    }
+                },
+                {
+                    "id": "F1897.3",
+                    "title": "Wind Screen and Cherry Tree",
+                    "artist": "Unidentified artist",
+                    "year": "1615-1868, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7916_01.jpg",
+                    "view_url": "https://asia.si.edu/object/F1897.3/",
+                    "width": 5600,
+                    "height": 2538,
+                    "title_translations": {
+                        "zh-CN": "樱花与幔幕图屏风",
+                        "zh-TW": "櫻花與幔幕圖屏風",
+                        "ja": "桜に幔幕図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1898.424",
+                    "title": "Seven Young Women in a Bamboo Grove",
+                    "artist": "Kawamata Tsunemasa",
+                    "year": "18th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5597_02.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.424/",
+                    "width": 3600,
+                    "height": 3139,
+                    "title_translations": {
+                        "zh-CN": "竹林七少女",
+                        "zh-TW": "竹林七少女"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "川又常正",
+                        "zh-TW": "川又常正",
+                        "ja": "川又常正"
+                    }
+                },
+                {
+                    "id": "F1901.166",
+                    "title": "Murasaki Shikibu Composing the Tale of Genji at Ishiyamadera",
+                    "artist": "Gakutei Harunobu",
+                    "year": "19th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5598_06.jpg",
+                    "view_url": "https://asia.si.edu/object/F1901.166/",
+                    "width": 3860,
+                    "height": 2833,
+                    "title_translations": {
+                        "zh-CN": "紫式部于石山寺撰写源氏物语",
+                        "zh-TW": "紫式部於石山寺撰寫源氏物語",
+                        "ja": "石山寺の紫式部"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "岳亭春信",
+                        "zh-TW": "岳亭春信",
+                        "ja": "岳亭春信"
+                    }
+                },
+                {
+                    "id": "F1906.49",
+                    "title": "Herdboy on a Water Buffalo in a Rainstorm",
+                    "artist": "Nagasawa Rosetsu",
+                    "year": "late 18th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5609_11.jpg",
+                    "view_url": "https://asia.si.edu/object/F1906.49/",
+                    "width": 2537,
+                    "height": 1737,
+                    "title_translations": {
+                        "zh-CN": "雨中骑牛牧童",
+                        "zh-TW": "雨中騎牛牧童"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "长泽芦雪",
+                        "zh-TW": "長澤蘆雪",
+                        "ja": "長沢芦雪"
+                    }
+                },
+                {
+                    "id": "F1898.428",
+                    "title": "Street Scene during a Festival",
+                    "artist": "Yamamoto Fujinobu",
+                    "year": "ca. 1750-70, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5597_06.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.428/",
+                    "width": 2739,
+                    "height": 1645,
+                    "title_translations": {
+                        "zh-CN": "节日街景",
+                        "zh-TW": "節日街景"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "山本藤信",
+                        "zh-TW": "山本藤信",
+                        "ja": "山本藤信"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "nmaa_chinese_birds_flowers",
+            "name": "Chinese Birds and Flowers",
+            "name_translations": {
+                "de": "Chinesische Blumen und Vögel",
+                "es": "Flores y pájaros chinos",
+                "fr": "Fleurs et oiseaux chinois",
+                "it": "Fiori e uccelli cinesi",
+                "ja": "中国の花鳥画",
+                "pt": "Flores e pássaros chineses",
+                "ru": "Китайские «цветы и птицы»",
+                "uk": "Китайські «квіти й птахи»",
+                "zh-CN": "中国花鸟",
+                "zh-TW": "中國花鳥"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "F1919.180",
+                    "title": "Geese Descending on Sands",
+                    "artist": "Lin Xue",
+                    "year": "1621, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7491_13.jpg",
+                    "view_url": "https://asia.si.edu/object/F1919.180/",
+                    "width": 2330,
+                    "height": 4200,
+                    "title_translations": {
+                        "zh-CN": "平沙落雁",
+                        "zh-TW": "平沙落雁"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "林雪",
+                        "zh-TW": "林雪"
+                    }
+                },
+                {
+                    "id": "F1916.590",
+                    "title": "Pheasants",
+                    "artist": "Wang Yuan",
+                    "year": "14th century, Yuan dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5675_12.jpg",
+                    "view_url": "https://asia.si.edu/object/F1916.590/",
+                    "width": 2462,
+                    "height": 3300,
+                    "title_translations": {
+                        "zh-CN": "雉鸡",
+                        "zh-TW": "雉雞"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "王渊",
+                        "zh-TW": "王淵"
+                    }
+                },
+                {
+                    "id": "F1911.272",
+                    "title": "Two Gibbons in a Tree",
+                    "artist": "Yi Yuanji",
+                    "year": "15th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5711_05.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.272/",
+                    "width": 1361,
+                    "height": 2537,
+                    "title_translations": {
+                        "zh-CN": "树上双猿",
+                        "zh-TW": "樹上雙猿"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "易元吉",
+                        "zh-TW": "易元吉"
+                    }
+                },
+                {
+                    "id": "F1911.282",
+                    "title": "A Stag, a Doe, and Red Camellias in Snow",
+                    "artist": "Zhou Yuan",
+                    "year": "1367, Yuan or Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5712_01.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.282/",
+                    "width": 1346,
+                    "height": 2537,
+                    "title_translations": {
+                        "zh-CN": "雪中双鹿与红山茶",
+                        "zh-TW": "雪中雙鹿與紅山茶"
+                    }
+                },
+                {
+                    "id": "F1911.309",
+                    "title": "Two Magpies under an Orchid Cliff",
+                    "artist": "Possibly by Lü Ji",
+                    "year": "15th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5907_12.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.309/",
+                    "width": 1106,
+                    "height": 2537,
+                    "title_translations": {
+                        "zh-CN": "兰崖双鹊",
+                        "zh-TW": "蘭崖雙鵲"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "或为吕纪",
+                        "zh-TW": "或為呂紀"
+                    }
+                },
+                {
+                    "id": "F1911.502b",
+                    "title": "Bird, Fruit, and Flowers",
+                    "artist": "Wu Zhang",
+                    "year": "1741, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7430_05.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.502b/",
+                    "width": 4200,
+                    "height": 2671,
+                    "title_translations": {
+                        "zh-CN": "花果禽鸟",
+                        "zh-TW": "花果禽鳥"
+                    }
+                },
+                {
+                    "id": "F1911.502e",
+                    "title": "Birds and Fruit",
+                    "artist": "Wu Zhang",
+                    "year": "1741, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7430_08.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.502e/",
+                    "width": 4200,
+                    "height": 2673,
+                    "title_translations": {
+                        "zh-CN": "禽鸟与果实",
+                        "zh-TW": "禽鳥與果實"
+                    }
+                },
+                {
+                    "id": "F1911.163m",
+                    "title": "Hibiscus",
+                    "artist": "Wang Yuan",
+                    "year": "1347, Yuan dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7271_15.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.163m/",
+                    "width": 3600,
+                    "height": 2467,
+                    "title_translations": {
+                        "zh-CN": "芙蓉",
+                        "zh-TW": "芙蓉"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "王渊",
+                        "zh-TW": "王淵"
+                    }
+                },
+                {
+                    "id": "F1917.207",
+                    "title": "Cock, Hen and Chickens near Peony Shrubs",
+                    "artist": "Unidentified artist",
+                    "year": "18th century, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5706_07.jpg",
+                    "view_url": "https://asia.si.edu/object/F1917.207/",
+                    "width": 2537,
+                    "height": 1495,
+                    "title_translations": {
+                        "zh-CN": "牡丹丛旁的鸡群",
+                        "zh-TW": "牡丹叢旁的雞群"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1915.36L",
+                    "title": "A Plum Branch",
+                    "artist": "Chen Jiru",
+                    "year": "1368-1644, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8257_12.jpg",
+                    "view_url": "https://asia.si.edu/object/F1915.36L/",
+                    "width": 6308,
+                    "height": 5173,
+                    "title_translations": {
+                        "zh-CN": "梅枝",
+                        "zh-TW": "梅枝"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "陈继儒",
+                        "zh-TW": "陳繼儒"
+                    }
+                },
+                {
+                    "id": "F1917.342",
+                    "title": "Flowers and Insects",
+                    "artist": "Formerly attributed to Qiu Yuqing",
+                    "year": "15th century?, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7504_41.jpg",
+                    "view_url": "https://asia.si.edu/object/F1917.342/",
+                    "width": 5250,
+                    "height": 3788,
+                    "title_translations": {
+                        "zh-CN": "花卉草虫",
+                        "zh-TW": "花卉草蟲"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传丘庆余",
+                        "zh-TW": "舊傳丘慶餘"
+                    }
+                },
+                {
+                    "id": "F1915.135.11",
+                    "title": "Sparrows Feeding Their Young",
+                    "artist": "Formerly attributed to Huang Quan",
+                    "year": "17th century?, Ming or Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7425_11.jpg",
+                    "view_url": "https://asia.si.edu/object/F1915.135.11/",
+                    "width": 4200,
+                    "height": 3573,
+                    "title_translations": {
+                        "zh-CN": "雀鸟哺雏",
+                        "zh-TW": "雀鳥哺雛"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传黄筌",
+                        "zh-TW": "舊傳黃筌"
+                    }
+                },
+                {
+                    "id": "F1909.251L",
+                    "title": "Birds and Pines",
+                    "artist": "Formerly attributed to Wu Zhen",
+                    "year": "1368-1644, Possibly Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7067_02.jpg",
+                    "view_url": "https://asia.si.edu/object/F1909.251L/",
+                    "width": 3102,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "松禽",
+                        "zh-TW": "松禽"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传吴镇",
+                        "zh-TW": "舊傳吳鎮"
+                    }
+                },
+                {
+                    "id": "F1909.249e",
+                    "title": "Red Blossom",
+                    "artist": "Formerly attributed to Zhao Boju",
+                    "year": "18th century, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5374_05.jpg",
+                    "view_url": "https://asia.si.edu/object/F1909.249e/",
+                    "width": 2808,
+                    "height": 3001,
+                    "title_translations": {
+                        "zh-CN": "红花",
+                        "zh-TW": "紅花"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传赵伯驹",
+                        "zh-TW": "舊傳趙伯駒"
+                    }
+                },
+                {
+                    "id": "F1909.249f",
+                    "title": "A Blackbird on a Branch, Autumn Leaves",
+                    "artist": "Formerly attributed to Zhao Boju",
+                    "year": "18th century, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5374_06.jpg",
+                    "view_url": "https://asia.si.edu/object/F1909.249f/",
+                    "width": 2806,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "秋叶枝头鸟",
+                        "zh-TW": "秋葉枝頭鳥"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传赵伯驹",
+                        "zh-TW": "舊傳趙伯駒"
+                    }
+                },
+                {
+                    "id": "F1911.477",
+                    "title": "Monkeys, Insects, and Cabbage",
+                    "artist": "Formerly attributed to Emperor Huizong",
+                    "year": "1368-1644, Possibly Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7406_21.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.477/",
+                    "width": 2975,
+                    "height": 3600,
+                    "title_translations": {
+                        "zh-CN": "猴、虫与白菜",
+                        "zh-TW": "猴、蟲與白菜"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传宋徽宗",
+                        "zh-TW": "舊傳宋徽宗"
+                    }
+                },
+                {
+                    "id": "F1911.291",
+                    "title": "Hollyhocks",
+                    "artist": "Formerly attributed to Xu Xi",
+                    "year": "18th century?, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7406_18.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.291/",
+                    "width": 2897,
+                    "height": 3600,
+                    "title_translations": {
+                        "zh-CN": "蜀葵",
+                        "zh-TW": "蜀葵"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传徐熙",
+                        "zh-TW": "舊傳徐熙"
+                    }
+                },
+                {
+                    "id": "F1911.157a-h",
+                    "title": "Flowers",
+                    "artist": "Formerly attributed to Huang Jucai",
+                    "year": "1368-1644, Possibly Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7436_46.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.157a-h/",
+                    "width": 2897,
+                    "height": 3600,
+                    "title_translations": {
+                        "zh-CN": "花卉",
+                        "zh-TW": "花卉"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传黄居寀",
+                        "zh-TW": "舊傳黃居寀"
+                    }
+                },
+                {
+                    "id": "F1917.337",
+                    "title": "Two Hawks on a Barren Bough",
+                    "artist": "Formerly attributed to Li Demao",
+                    "year": "16th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7314_56.jpg",
+                    "view_url": "https://asia.si.edu/object/F1917.337/",
+                    "width": 3607,
+                    "height": 4500,
+                    "title_translations": {
+                        "zh-CN": "枯枝双鹰",
+                        "zh-TW": "枯枝雙鷹"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传李德茂",
+                        "zh-TW": "舊傳李德茂"
+                    }
+                },
+                {
+                    "id": "F1915.13",
+                    "title": "A Cock and Bamboos",
+                    "artist": "Formerly attributed to Emperor Huizong",
+                    "year": "1368-1644, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8494_08.jpg",
+                    "view_url": "https://asia.si.edu/object/F1915.13/",
+                    "width": 2944,
+                    "height": 6000,
+                    "title_translations": {
+                        "zh-CN": "竹与雄鸡",
+                        "zh-TW": "竹與雄雞"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传宋徽宗",
+                        "zh-TW": "舊傳宋徽宗"
+                    }
+                },
+                {
+                    "id": "F1919.154",
+                    "title": "Autumn Foliage and Birds",
+                    "artist": "Formerly attributed to Cui Bai",
+                    "year": "14th-15th century, Yuan or Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7491_11.jpg",
+                    "view_url": "https://asia.si.edu/object/F1919.154/",
+                    "width": 3305,
+                    "height": 5250,
+                    "title_translations": {
+                        "zh-CN": "秋叶禽鸟",
+                        "zh-TW": "秋葉禽鳥"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传崔白",
+                        "zh-TW": "舊傳崔白"
+                    }
+                },
+                {
+                    "id": "F1919.164",
+                    "title": "Birds and Flowers",
+                    "artist": "Traditionally attributed to Huang Jucai",
+                    "year": "15th-16th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5124_05.jpg",
+                    "view_url": "https://asia.si.edu/object/F1919.164/",
+                    "width": 1310,
+                    "height": 3904,
+                    "title_translations": {
+                        "zh-CN": "花鸟",
+                        "zh-TW": "花鳥"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传黄居寀",
+                        "zh-TW": "傳黃居寀"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "nmaa_chinese_landscape",
+            "name": "Chinese Landscapes",
+            "name_translations": {
+                "de": "Chinesische Landschaften",
+                "es": "Paisajes chinos",
+                "fr": "Paysages chinois",
+                "it": "Paesaggi cinesi",
+                "ja": "中国の山水画",
+                "pt": "Paisagens chinesas",
+                "ru": "Китайские пейзажи",
+                "uk": "Китайські пейзажі",
+                "zh-CN": "中国山水",
+                "zh-TW": "中國山水"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "F1911.262",
+                    "title": "Retirement on the River, in the Style of Li Tang",
+                    "artist": "Li Yin",
+                    "year": "1694, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7328_13.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.262/",
+                    "width": 1934,
+                    "height": 3600,
+                    "title_translations": {
+                        "zh-CN": "江上隐居（仿李唐）",
+                        "zh-TW": "江上隱居（仿李唐）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "李寅",
+                        "zh-TW": "李寅"
+                    }
+                },
+                {
+                    "id": "F1916.84",
+                    "title": "Winter Landscape",
+                    "artist": "Attributed to Yuan Jiang",
+                    "year": "18th century, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5779_08.jpg",
+                    "view_url": "https://asia.si.edu/object/F1916.84/",
+                    "width": 1405,
+                    "height": 2755,
+                    "title_translations": {
+                        "zh-CN": "冬景山水",
+                        "zh-TW": "冬景山水"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传袁江",
+                        "zh-TW": "傳袁江"
+                    }
+                },
+                {
+                    "id": "F2002.3",
+                    "title": "Whiling Away the Summer in the Shade of Pines",
+                    "artist": "Zhe School",
+                    "year": "15th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6135_12.jpg",
+                    "view_url": "https://asia.si.edu/object/F2002.3/",
+                    "width": 1452,
+                    "height": 2537,
+                    "title_translations": {
+                        "zh-CN": "松阴消夏图",
+                        "zh-TW": "松陰消夏圖"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "浙派",
+                        "zh-TW": "浙派"
+                    }
+                },
+                {
+                    "id": "F1909.169",
+                    "title": "Landscape: a Lake, Cliffs, and Trees",
+                    "artist": "Follower of Wen Zhengming",
+                    "year": "17th century, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5907_07.jpg",
+                    "view_url": "https://asia.si.edu/object/F1909.169/",
+                    "width": 1072,
+                    "height": 2537,
+                    "title_translations": {
+                        "zh-CN": "湖崖林木",
+                        "zh-TW": "湖崖林木"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "文徵明追随者",
+                        "zh-TW": "文徵明追隨者"
+                    }
+                },
+                {
+                    "id": "F1911.163o",
+                    "title": "Walking by a Mountain Stream",
+                    "artist": "Traditionally attributed to Shen Zhou",
+                    "year": "1368-1644, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7271_17.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.163o/",
+                    "width": 3600,
+                    "height": 2216,
+                    "title_translations": {
+                        "zh-CN": "山溪漫步",
+                        "zh-TW": "山溪漫步"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传沈周",
+                        "zh-TW": "傳沈周"
+                    }
+                },
+                {
+                    "id": "F1911.163d",
+                    "title": "Landscape",
+                    "artist": "Unidentified artist",
+                    "year": "1368-1644, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7271_06.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.163d/",
+                    "width": 3600,
+                    "height": 2413,
+                    "title_translations": {
+                        "zh-CN": "山水",
+                        "zh-TW": "山水"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1916.98",
+                    "title": "Fishermen Raising a Net",
+                    "artist": "Formerly attributed to Li Tang",
+                    "year": "16th-17th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6381_05.jpg",
+                    "view_url": "https://asia.si.edu/object/F1916.98/",
+                    "width": 2700,
+                    "height": 1926,
+                    "title_translations": {
+                        "zh-CN": "渔人起网",
+                        "zh-TW": "漁人起網"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传李唐",
+                        "zh-TW": "舊傳李唐"
+                    }
+                },
+                {
+                    "id": "F1911.492",
+                    "title": "Two Men Walking in a Misty Grove",
+                    "artist": "Traditionally attributed to Cui Zizhong",
+                    "year": "1368-1644, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7321_47.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.492/",
+                    "width": 3600,
+                    "height": 2657,
+                    "title_translations": {
+                        "zh-CN": "烟林二人行",
+                        "zh-TW": "煙林二人行"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传崔子忠",
+                        "zh-TW": "傳崔子忠"
+                    }
+                },
+                {
+                    "id": "F1911.162c.1-2",
+                    "title": "Waiting in a Pavilion for a Boat",
+                    "artist": "Unidentified artist",
+                    "year": "15th-16th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8109_02.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.162c.1-2/",
+                    "width": 8050,
+                    "height": 5959,
+                    "title_translations": {
+                        "zh-CN": "亭中待渡",
+                        "zh-TW": "亭中待渡"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1911.495",
+                    "title": "Shooting Rapids under High Cliffs",
+                    "artist": "Traditionally attributed to Wu Zhen",
+                    "year": "14th century?, Possibly Yuan dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7406_31.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.495/",
+                    "width": 3600,
+                    "height": 2710,
+                    "title_translations": {
+                        "zh-CN": "高崖激流行舟",
+                        "zh-TW": "高崖激流行舟"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传吴镇",
+                        "zh-TW": "傳吳鎮"
+                    }
+                },
+                {
+                    "id": "F1911.163e",
+                    "title": "Landscape",
+                    "artist": "Copy after Mi Fu",
+                    "year": "1319-1644, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7271_07.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.163e/",
+                    "width": 3600,
+                    "height": 2725,
+                    "title_translations": {
+                        "zh-CN": "山水",
+                        "zh-TW": "山水"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "仿米芾",
+                        "zh-TW": "仿米芾"
+                    }
+                },
+                {
+                    "id": "F1911.155h",
+                    "title": "Travelers in a Winter Landscape",
+                    "artist": "Follower of Sheng Mou",
+                    "year": "14th century, Yuan dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8142_11.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.155h/",
+                    "width": 9135,
+                    "height": 8750,
+                    "title_translations": {
+                        "zh-CN": "冬景山水图",
+                        "zh-TW": "冬景山水圖"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "盛懋追随者",
+                        "zh-TW": "盛懋追隨者"
+                    }
+                },
+                {
+                    "id": "F1909.245c",
+                    "title": "Landscape: Pavilions on a Mountainside, a Stream Below",
+                    "artist": "Ma Yuan",
+                    "year": "16th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7112_02.jpg",
+                    "view_url": "https://asia.si.edu/object/F1909.245c/",
+                    "width": 3407,
+                    "height": 3300,
+                    "title_translations": {
+                        "zh-CN": "山亭溪流",
+                        "zh-TW": "山亭溪流"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "马远",
+                        "zh-TW": "馬遠"
+                    }
+                },
+                {
+                    "id": "F1911.166k",
+                    "title": "Landscape: Two Figures",
+                    "artist": "Ding Guanpeng",
+                    "year": "18th century, Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6373_03.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.166k/",
+                    "width": 2700,
+                    "height": 2636,
+                    "title_translations": {
+                        "zh-CN": "山水人物",
+                        "zh-TW": "山水人物"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "丁观鹏",
+                        "zh-TW": "丁觀鵬"
+                    }
+                },
+                {
+                    "id": "F1916.74",
+                    "title": "Winter Landscape",
+                    "artist": "Formerly attributed to Wang Wei",
+                    "year": "15th-18th century, Ming or Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8250_27.jpg",
+                    "view_url": "https://asia.si.edu/object/F1916.74/",
+                    "width": 5400,
+                    "height": 4413,
+                    "title_translations": {
+                        "zh-CN": "雪景山水",
+                        "zh-TW": "雪景山水"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传王维",
+                        "zh-TW": "舊傳王維"
+                    }
+                },
+                {
+                    "id": "F1911.161d",
+                    "title": "Approaching the Winter Shore",
+                    "artist": "Formerly attributed to Guo Xi",
+                    "year": "1368-1644, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8279_02.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.161d/",
+                    "width": 8751,
+                    "height": 7617,
+                    "title_translations": {
+                        "zh-CN": "冬日江岸",
+                        "zh-TW": "冬日江岸"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传郭熙",
+                        "zh-TW": "舊傳郭熙"
+                    }
+                },
+                {
+                    "id": "F1911.167j",
+                    "title": "Landscape: Mountain Gorge, Mist, a Brook, and Buildings",
+                    "artist": "Zhang Hong",
+                    "year": "17th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7444_13.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.167j/",
+                    "width": 3575,
+                    "height": 4200,
+                    "title_translations": {
+                        "zh-CN": "山峡烟岚",
+                        "zh-TW": "山峽煙嵐"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "张宏",
+                        "zh-TW": "張宏"
+                    }
+                },
+                {
+                    "id": "F1911.162d",
+                    "title": "Scholar Arriving at a Riverside Pavilion",
+                    "artist": "Follower of Shi Rui",
+                    "year": "15th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6371_04.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.162d/",
+                    "width": 2172,
+                    "height": 2700,
+                    "title_translations": {
+                        "zh-CN": "高士抵江亭",
+                        "zh-TW": "高士抵江亭"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "石锐追随者",
+                        "zh-TW": "石銳追隨者"
+                    }
+                },
+                {
+                    "id": "F1915.36f",
+                    "title": "Landscape",
+                    "artist": "Traditionally attributed to Tao Cheng",
+                    "year": "17th century, Late Ming or early Qing dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8257_06.jpg",
+                    "view_url": "https://asia.si.edu/object/F1915.36f/",
+                    "width": 5468,
+                    "height": 5121,
+                    "title_translations": {
+                        "zh-CN": "山水",
+                        "zh-TW": "山水"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传陶成",
+                        "zh-TW": "傳陶成"
+                    }
+                },
+                {
+                    "id": "F1911.161a",
+                    "title": "River Landscape in Mist",
+                    "artist": "Formerly attributed to Yan Ciping",
+                    "year": "14th century, Yuan or early Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7112_06.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.161a/",
+                    "width": 3477,
+                    "height": 3300,
+                    "title_translations": {
+                        "zh-CN": "山水图",
+                        "zh-TW": "山水圖"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传阎次平",
+                        "zh-TW": "舊傳閻次平"
+                    }
+                },
+                {
+                    "id": "F1915.36j",
+                    "title": "Pavilion on the Hillside",
+                    "artist": "Traditionally attributed to Ma Yuan",
+                    "year": "15th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8257_10.jpg",
+                    "view_url": "https://asia.si.edu/object/F1915.36j/",
+                    "width": 5153,
+                    "height": 4897,
+                    "title_translations": {
+                        "zh-CN": "山坡亭阁",
+                        "zh-TW": "山坡亭閣"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传马远",
+                        "zh-TW": "傳馬遠"
+                    }
+                },
+                {
+                    "id": "F1911.501a-m",
+                    "title": "Landscape with Bamboo",
+                    "artist": "Formerly attributed to Guan Daosheng",
+                    "year": "16th-17th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5663_11.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.501a-m/",
+                    "width": 3728,
+                    "height": 3724,
+                    "title_translations": {
+                        "zh-CN": "竹石山水",
+                        "zh-TW": "竹石山水"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传管道昇",
+                        "zh-TW": "舊傳管道昇"
+                    }
+                },
+                {
+                    "id": "F1909.251r",
+                    "title": "Pavilion in a Grove by the Water",
+                    "artist": "Formerly attributed to Dong Qichang",
+                    "year": "17th century, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7067_08.jpg",
+                    "view_url": "https://asia.si.edu/object/F1909.251r/",
+                    "width": 2944,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "水边林亭",
+                        "zh-TW": "水邊林亭"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传董其昌",
+                        "zh-TW": "舊傳董其昌"
+                    }
+                },
+                {
+                    "id": "F1911.483",
+                    "title": "Saluting the Sunrise over the Sea",
+                    "artist": "Formerly attributed to Guo Xi",
+                    "year": "1368-1644, Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7406_26.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.483/",
+                    "width": 3522,
+                    "height": 3600,
+                    "title_translations": {
+                        "zh-CN": "海上观日出",
+                        "zh-TW": "海上觀日出"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传郭熙",
+                        "zh-TW": "舊傳郭熙"
+                    }
+                },
+                {
+                    "id": "F1909.251n",
+                    "title": "Two Travelers in the Rain",
+                    "artist": "Formerly attributed to Wu Wei",
+                    "year": "1368-1644, Possibly Ming dynasty",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7067_04.jpg",
+                    "view_url": "https://asia.si.edu/object/F1909.251n/",
+                    "width": 2833,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "雨中行旅",
+                        "zh-TW": "雨中行旅"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "旧传吴伟",
+                        "zh-TW": "舊傳吳偉"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "nmaa_hokusai",
+            "name": "Hokusai's Paintings",
+            "name_translations": {
+                "de": "Hokusais Gemälde",
+                "es": "Pinturas de Hokusai",
+                "fr": "Peintures de Hokusai",
+                "it": "Dipinti di Hokusai",
+                "ja": "北斎の肉筆画",
+                "pt": "Pinturas de Hokusai",
+                "ru": "Живопись Хокусая",
+                "uk": "Живопис Хокусая",
+                "zh-CN": "北斋肉笔画",
+                "zh-TW": "北齋肉筆畫"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "F1898.135g",
+                    "title": "Buddhist Allegory of a Priest Burning Cherry Branches",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5360_04.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.135g/",
+                    "width": 3667,
+                    "height": 2063,
+                    "title_translations": {
+                        "zh-CN": "僧人焚樱枝（佛教寓意）",
+                        "zh-TW": "僧人焚櫻枝（佛教寓意）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1898.135a",
+                    "title": "A Fat Old Man Sitting beside a Large Bell",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7785_29.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.135a/",
+                    "width": 4200,
+                    "height": 2358,
+                    "title_translations": {
+                        "zh-CN": "大钟旁的胖老人",
+                        "zh-TW": "大鐘旁的胖老人"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1898.135i",
+                    "title": "Young Crow and Maple Leaves",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5360_05.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.135i/",
+                    "width": 3667,
+                    "height": 2058,
+                    "title_translations": {
+                        "zh-CN": "雏鸦与红叶",
+                        "zh-TW": "雛鴉與紅葉"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1898.135e",
+                    "title": "A Man with a Fan, Butterflies, and a Bowl of Water",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5360_03.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.135e/",
+                    "width": 3667,
+                    "height": 2055,
+                    "title_translations": {
+                        "zh-CN": "持扇人、蝴蝶与水钵",
+                        "zh-TW": "持扇人、蝴蝶與水缽"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.174",
+                    "title": "Landscape",
+                    "artist": "Katsushika Hokusai",
+                    "year": "ca. 1801-1802, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6823_02.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.174/",
+                    "width": 3001,
+                    "height": 1752,
+                    "title_translations": {
+                        "zh-CN": "山水",
+                        "zh-TW": "山水"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.264",
+                    "title": "Fisherman Tossing Bait",
+                    "artist": "Katsushika Hokusai",
+                    "year": "ca. 1830, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6908_06.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.264/",
+                    "width": 3600,
+                    "height": 2116,
+                    "title_translations": {
+                        "zh-CN": "撒饵的渔夫",
+                        "zh-TW": "撒餌的漁夫"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1898.135h",
+                    "title": "A Tree and Four Red Torii",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5774_03.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.135h/",
+                    "width": 2537,
+                    "height": 1536,
+                    "title_translations": {
+                        "zh-CN": "树与四座红鸟居",
+                        "zh-TW": "樹與四座紅鳥居"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.280",
+                    "title": "The Six Master Poets",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7785_09.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.280/",
+                    "width": 4200,
+                    "height": 2051,
+                    "title_translations": {
+                        "zh-CN": "六歌仙",
+                        "zh-TW": "六歌仙",
+                        "ja": "六歌仙"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1902.48",
+                    "title": "Country Scenes and Mount Fuji (one of a pair)",
+                    "artist": "Katsushika Hokusai",
+                    "year": "ca. 1830-1832, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5960_01.jpg",
+                    "view_url": "https://asia.si.edu/object/F1902.48/",
+                    "width": 3000,
+                    "height": 1389,
+                    "title_translations": {
+                        "zh-CN": "田园风光与富士山（双屏之一）",
+                        "zh-TW": "田園風光與富士山（雙屏之一）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1902.49",
+                    "title": "Country Scenes and Mount Fuji (one of a pair)",
+                    "artist": "Katsushika Hokusai",
+                    "year": "ca. 1830-1832, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5960_03.jpg",
+                    "view_url": "https://asia.si.edu/object/F1902.49/",
+                    "width": 3000,
+                    "height": 1387,
+                    "title_translations": {
+                        "zh-CN": "田园风光与富士山（双屏之一）",
+                        "zh-TW": "田園風光與富士山（雙屏之一）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1902.3",
+                    "title": "Various Scenes",
+                    "artist": "Katsushika Hokusai",
+                    "year": "ca. 1810-1820, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5338_02.jpg",
+                    "view_url": "https://asia.si.edu/object/F1902.3/",
+                    "width": 3600,
+                    "height": 1655,
+                    "title_translations": {
+                        "zh-CN": "杂景屏风",
+                        "zh-TW": "雜景屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1905.228",
+                    "title": "Landscape: Mountains, Stream and Boats",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8044_07.jpg",
+                    "view_url": "https://asia.si.edu/object/F1905.228/",
+                    "width": 5600,
+                    "height": 3906,
+                    "title_translations": {
+                        "zh-CN": "山溪行舟",
+                        "zh-TW": "山溪行舟"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1905.270",
+                    "title": "An Amusement Resort at the Seashore",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8086_03.jpg",
+                    "view_url": "https://asia.si.edu/object/F1905.270/",
+                    "width": 5400,
+                    "height": 2409,
+                    "title_translations": {
+                        "zh-CN": "海滨游乐处",
+                        "zh-TW": "海濱遊樂處"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.222",
+                    "title": "Pigeon",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6858_07.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.222/",
+                    "width": 3300,
+                    "height": 2372,
+                    "title_translations": {
+                        "zh-CN": "鸽",
+                        "zh-TW": "鴿"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.221",
+                    "title": "Sparklers, Crab and Bulb",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6858_06.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.221/",
+                    "width": 3300,
+                    "height": 2374,
+                    "title_translations": {
+                        "zh-CN": "线香烟花、蟹与球根",
+                        "zh-TW": "線香煙花、蟹與球根"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.228",
+                    "title": "A Running Horse",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6859_03.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.228/",
+                    "width": 3300,
+                    "height": 2375,
+                    "title_translations": {
+                        "zh-CN": "奔马",
+                        "zh-TW": "奔馬"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.223",
+                    "title": "Deer",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6858_08.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.223/",
+                    "width": 3300,
+                    "height": 2378,
+                    "title_translations": {
+                        "zh-CN": "鹿",
+                        "zh-TW": "鹿"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.251",
+                    "title": "A Sake Bout",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5874_11.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.251/",
+                    "width": 2537,
+                    "height": 1836,
+                    "title_translations": {
+                        "zh-CN": "斗酒",
+                        "zh-TW": "鬥酒"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.229",
+                    "title": "An Old Mouse (?) Dressed in a Black Robe",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6859_04.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.229/",
+                    "width": 3300,
+                    "height": 2401,
+                    "title_translations": {
+                        "zh-CN": "穿黑袍的老鼠（？）",
+                        "zh-TW": "穿黑袍的老鼠（？）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.233",
+                    "title": "Laborers",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5874_02.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.233/",
+                    "width": 2537,
+                    "height": 1855,
+                    "title_translations": {
+                        "zh-CN": "劳作的人",
+                        "zh-TW": "勞作的人"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.254",
+                    "title": "Boy Playing a Flute",
+                    "artist": "Katsushika Hokusai",
+                    "year": "ca. 1840, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6822_09.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.254/",
+                    "width": 3000,
+                    "height": 2212,
+                    "title_translations": {
+                        "zh-CN": "吹笛少年",
+                        "zh-TW": "吹笛少年"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.220",
+                    "title": "Buddhist Allegory of a Priest Burning Cherry Branches",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6858_05.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.220/",
+                    "width": 3300,
+                    "height": 2440,
+                    "title_translations": {
+                        "zh-CN": "僧人焚樱枝（佛教寓意）",
+                        "zh-TW": "僧人焚櫻枝（佛教寓意）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.227",
+                    "title": "Goose",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6859_02.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.227/",
+                    "width": 3300,
+                    "height": 2447,
+                    "title_translations": {
+                        "zh-CN": "鹅",
+                        "zh-TW": "鵝"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                },
+                {
+                    "id": "F1904.269",
+                    "title": "Summer Sake Sippers",
+                    "artist": "Katsushika Hokusai",
+                    "year": "1760-1849, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5872_12.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.269/",
+                    "width": 2537,
+                    "height": 1920,
+                    "title_translations": {
+                        "zh-CN": "夏日饮酒人",
+                        "zh-TW": "夏日飲酒人"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "nmaa_japanese_screens",
+            "name": "Japanese Folding Screens",
+            "name_translations": {
+                "de": "Japanische Stellschirme",
+                "es": "Biombos japoneses",
+                "fr": "Paravents japonais",
+                "it": "Paraventi giapponesi",
+                "ja": "日本の屏風",
+                "pt": "Biombos japoneses",
+                "ru": "Японские ширмы",
+                "uk": "Японські ширми",
+                "zh-CN": "日本屏风",
+                "zh-TW": "日本屏風"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "F1900.26",
+                    "title": "A Festival at the Sumiyoshi Shrine",
+                    "artist": "Unidentified artist",
+                    "year": "Early 17th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8167_07.jpg",
+                    "view_url": "https://asia.si.edu/object/F1900.26/",
+                    "width": 5600,
+                    "height": 3285,
+                    "title_translations": {
+                        "zh-CN": "住吉神社祭礼",
+                        "zh-TW": "住吉神社祭禮",
+                        "ja": "住吉祭礼図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1900.25",
+                    "title": "A Festival at the Sumiyoshi Shrine",
+                    "artist": "Unidentified artist",
+                    "year": "early 17th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8167_04.jpg",
+                    "view_url": "https://asia.si.edu/object/F1900.25/",
+                    "width": 5600,
+                    "height": 3295,
+                    "title_translations": {
+                        "zh-CN": "住吉神社祭礼",
+                        "zh-TW": "住吉神社祭禮",
+                        "ja": "住吉祭礼図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1908.183",
+                    "title": "Scenes from The Tale of Genji",
+                    "artist": "Unidentified artist",
+                    "year": "late 16th century, Momoyama period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6637_02.jpg",
+                    "view_url": "https://asia.si.edu/object/F1908.183/",
+                    "width": 3000,
+                    "height": 1549,
+                    "title_translations": {
+                        "zh-CN": "源氏物语图",
+                        "zh-TW": "源氏物語圖",
+                        "ja": "源氏物語図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1903.242",
+                    "title": "Grape Vines",
+                    "artist": "Kano Eitoku",
+                    "year": "1568-1615, Momoyama period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8347_01.jpg",
+                    "view_url": "https://asia.si.edu/object/F1903.242/",
+                    "width": 7201,
+                    "height": 3644,
+                    "title_translations": {
+                        "zh-CN": "葡萄图屏风",
+                        "zh-TW": "葡萄圖屏風",
+                        "ja": "葡萄図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野永德",
+                        "zh-TW": "狩野永德",
+                        "ja": "狩野永徳"
+                    }
+                },
+                {
+                    "id": "F1902.93",
+                    "title": "Battle of Yashima, from the Tale of the Heike",
+                    "artist": "Unidentified artist",
+                    "year": "early 17th century, Early Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8228_06.jpg",
+                    "view_url": "https://asia.si.edu/object/F1902.93/",
+                    "width": 7000,
+                    "height": 3470,
+                    "title_translations": {
+                        "zh-CN": "屋岛之战（平家物语）",
+                        "zh-TW": "屋島之戰（平家物語）",
+                        "ja": "屋島合戦図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1906.233",
+                    "title": "Landscapes of the Four Seasons: Spring and Summer",
+                    "artist": "Hishikawa Sōri",
+                    "year": "late 18th-early 19th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6750_04.jpg",
+                    "view_url": "https://asia.si.edu/object/F1906.233/",
+                    "width": 5600,
+                    "height": 2743,
+                    "title_translations": {
+                        "zh-CN": "四季山水（春夏）",
+                        "zh-TW": "四季山水（春夏）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "菱川宗理",
+                        "zh-TW": "菱川宗理",
+                        "ja": "菱川宗理"
+                    }
+                },
+                {
+                    "id": "F1904.353",
+                    "title": "Fruiting Grapevines on a Bamboo Trellis",
+                    "artist": "Kano Eitoku",
+                    "year": "late 16th century, Momoyama period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8347_06.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.353/",
+                    "width": 7200,
+                    "height": 3489,
+                    "title_translations": {
+                        "zh-CN": "葡萄棚图屏风",
+                        "zh-TW": "葡萄棚圖屏風",
+                        "ja": "葡萄棚図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野永德",
+                        "zh-TW": "狩野永德",
+                        "ja": "狩野永徳"
+                    }
+                },
+                {
+                    "id": "F1906.43",
+                    "title": "Two Farmers Ploughing and Harrowing a Rice Field",
+                    "artist": "Unidentified artist",
+                    "year": "1615-1868, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8347_15.jpg",
+                    "view_url": "https://asia.si.edu/object/F1906.43/",
+                    "width": 7200,
+                    "height": 3483,
+                    "title_translations": {
+                        "zh-CN": "农夫耕田",
+                        "zh-TW": "農夫耕田"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1908.182",
+                    "title": "Chrysanthemums, Peonies and Other Flowers",
+                    "artist": "Unidentified artist",
+                    "year": "18th-19th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8348_03.jpg",
+                    "view_url": "https://asia.si.edu/object/F1908.182/",
+                    "width": 7201,
+                    "height": 3437,
+                    "title_translations": {
+                        "zh-CN": "菊、牡丹等花卉",
+                        "zh-TW": "菊、牡丹等花卉"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1896.82",
+                    "title": "Summer and Autumn Flowers",
+                    "artist": "Unidentified artist",
+                    "year": "17th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1896.82_001.jpg",
+                    "view_url": "https://asia.si.edu/object/F1896.82/",
+                    "width": 9601,
+                    "height": 4570,
+                    "title_translations": {
+                        "zh-CN": "夏秋草花图屏风",
+                        "zh-TW": "夏秋草花圖屏風",
+                        "ja": "夏秋草花図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1900.10",
+                    "title": "Emperor Minghuang and Yang Guifei on a Terrace",
+                    "artist": "Kano Eitoku",
+                    "year": "16th century, Muromachi or Momoyama period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5338_01.jpg",
+                    "view_url": "https://asia.si.edu/object/F1900.10/",
+                    "width": 3800,
+                    "height": 1796,
+                    "title_translations": {
+                        "zh-CN": "唐明皇与杨贵妃",
+                        "zh-TW": "唐明皇與楊貴妃"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野永德",
+                        "zh-TW": "狩野永德",
+                        "ja": "狩野永徳"
+                    }
+                },
+                {
+                    "id": "F1906.263",
+                    "title": "Birds, Flowers, and Trees",
+                    "artist": "Unidentified artist",
+                    "year": "1568-1615, Momoyama period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8347_17.jpg",
+                    "view_url": "https://asia.si.edu/object/F1906.263/",
+                    "width": 7200,
+                    "height": 3388,
+                    "title_translations": {
+                        "zh-CN": "花鸟树木",
+                        "zh-TW": "花鳥樹木"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1907.127",
+                    "title": "Whose Sleeves? (left screen)",
+                    "artist": "Unidentified artist",
+                    "year": "18th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1907.127_001.jpg",
+                    "view_url": "https://asia.si.edu/object/F1907.127/",
+                    "width": 9000,
+                    "height": 4232,
+                    "title_translations": {
+                        "zh-CN": "谁之袖屏风（左屏）",
+                        "zh-TW": "誰之袖屏風（左屏）",
+                        "ja": "誰が袖図屏風（左隻）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1907.126",
+                    "title": "Whose Sleeves? (right screen)",
+                    "artist": "Unidentified artist",
+                    "year": "18th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1907.126_001.jpg",
+                    "view_url": "https://asia.si.edu/object/F1907.126/",
+                    "width": 9000,
+                    "height": 4219,
+                    "title_translations": {
+                        "zh-CN": "谁之袖屏风（右屏）",
+                        "zh-TW": "誰之袖屏風（右屏）",
+                        "ja": "誰が袖図屏風（右隻）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1904.118",
+                    "title": "The Tale of Genji, Chapter 34: Kashiwagi Catches Sight of the Third Princess",
+                    "artist": "Tosa Mitsuoki",
+                    "year": "17th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7258_13.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.118/",
+                    "width": 4500,
+                    "height": 2103,
+                    "title_translations": {
+                        "zh-CN": "源氏物语第三十四帖：柏木窥见三公主",
+                        "zh-TW": "源氏物語第三十四帖：柏木窺見三公主"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "土佐光起",
+                        "zh-TW": "土佐光起",
+                        "ja": "土佐光起"
+                    }
+                },
+                {
+                    "id": "F1904.117",
+                    "title": "The Tale of Genji, Chapter 2: Prince Genji's Visit to Utsusemi",
+                    "artist": "Tosa Mitsuoki",
+                    "year": "17th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7258_10.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.117/",
+                    "width": 4500,
+                    "height": 2098,
+                    "title_translations": {
+                        "zh-CN": "源氏物语第二帖：源氏访空蝉",
+                        "zh-TW": "源氏物語第二帖：源氏訪空蟬"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "土佐光起",
+                        "zh-TW": "土佐光起",
+                        "ja": "土佐光起"
+                    }
+                },
+                {
+                    "id": "F1899.69-70",
+                    "title": "Chrysanthemums beside a Stream",
+                    "artist": "Unidentified artist",
+                    "year": "19th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5608_04.jpg",
+                    "view_url": "https://asia.si.edu/object/F1899.69-70/",
+                    "width": 3600,
+                    "height": 1655,
+                    "title_translations": {
+                        "zh-CN": "溪畔菊花",
+                        "zh-TW": "溪畔菊花"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1901.20",
+                    "title": "Scenes from the Life of Emperor Minghuang and Yang Guifei (one of a pair)",
+                    "artist": "Kano Mitsunobu",
+                    "year": "late 16th-early 17th century, Momoyama period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8228_04.jpg",
+                    "view_url": "https://asia.si.edu/object/F1901.20/",
+                    "width": 7000,
+                    "height": 3194,
+                    "title_translations": {
+                        "zh-CN": "明皇与杨贵妃故事（双屏之一）",
+                        "zh-TW": "明皇與楊貴妃故事（雙屏之一）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野光信",
+                        "zh-TW": "狩野光信",
+                        "ja": "狩野光信"
+                    }
+                },
+                {
+                    "id": "F1905.17-18",
+                    "title": "Garments Hung on Screens",
+                    "artist": "Unidentified artist",
+                    "year": "first half 17th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8494_03.jpg",
+                    "view_url": "https://asia.si.edu/object/F1905.17-18/",
+                    "width": 7800,
+                    "height": 3540,
+                    "title_translations": {
+                        "zh-CN": "屏风上的衣物",
+                        "zh-TW": "屏風上的衣物"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名"
+                    }
+                },
+                {
+                    "id": "F1902.21",
+                    "title": "Blossoming Plum and Camellia in a Garden Landscape",
+                    "artist": "Kano Kōi",
+                    "year": "1615-1868, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7564_10.jpg",
+                    "view_url": "https://asia.si.edu/object/F1902.21/",
+                    "width": 6301,
+                    "height": 2851,
+                    "title_translations": {
+                        "zh-CN": "庭园梅花与山茶",
+                        "zh-TW": "庭園梅花與山茶"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野兴以",
+                        "zh-TW": "狩野興以",
+                        "ja": "狩野興以"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "nmaa_ukiyoe_rinpa",
+            "name": "Ukiyo-e and Rinpa Paintings",
+            "name_translations": {
+                "de": "Ukiyo-e und Rinpa",
+                "es": "Pintura ukiyo-e y Rinpa",
+                "fr": "Peintures ukiyo-e et Rinpa",
+                "it": "Pittura ukiyo-e e Rinpa",
+                "ja": "浮世絵と琳派",
+                "pt": "Pintura ukiyo-e e Rinpa",
+                "ru": "Укиё-э и римпа",
+                "uk": "Укійо-е та рімпа",
+                "zh-CN": "浮世绘与琳派",
+                "zh-TW": "浮世繪與琳派"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "F1898.56",
+                    "title": "Peonies and Lilies",
+                    "artist": "Tawaraya Sōtatsu",
+                    "year": "1568-1615, Momoyama or Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1898.56_001.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.56/",
+                    "width": 3152,
+                    "height": 7500,
+                    "title_translations": {
+                        "zh-CN": "芍药与百合图",
+                        "zh-TW": "芍藥與百合圖",
+                        "ja": "芍薬と百合図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "俵屋宗达",
+                        "zh-TW": "俵屋宗達",
+                        "ja": "俵屋宗達"
+                    }
+                },
+                {
+                    "id": "F1901.84",
+                    "title": "Snow-Laden Pine and Shrub",
+                    "artist": "Signed Ogata Kenzan",
+                    "year": "Dated 1741, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8040_23.jpg",
+                    "view_url": "https://asia.si.edu/object/F1901.84/",
+                    "width": 2642,
+                    "height": 6300,
+                    "title_translations": {
+                        "zh-CN": "雪松与灌木",
+                        "zh-TW": "雪松與灌木"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "落款尾形乾山",
+                        "zh-TW": "落款尾形乾山",
+                        "ja": "尾形乾山（款）"
+                    }
+                },
+                {
+                    "id": "F1906.50",
+                    "title": "Pine Tree and Autumn Vine",
+                    "artist": "Tawaraya Sōri I",
+                    "year": "late 18th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5609_12.jpg",
+                    "view_url": "https://asia.si.edu/object/F1906.50/",
+                    "width": 1447,
+                    "height": 4200,
+                    "title_translations": {
+                        "zh-CN": "松与秋蔓",
+                        "zh-TW": "松與秋蔓"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "初代俵屋宗理",
+                        "zh-TW": "初代俵屋宗理",
+                        "ja": "初代俵屋宗理"
+                    }
+                },
+                {
+                    "id": "F1904.32",
+                    "title": "Rose Mallow",
+                    "artist": "Style of Ogata Kenzan",
+                    "year": "Probably 19th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5612_05.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.32/",
+                    "width": 2725,
+                    "height": 3900,
+                    "title_translations": {
+                        "zh-CN": "芙蓉",
+                        "zh-TW": "芙蓉"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "尾形乾山风格",
+                        "zh-TW": "尾形乾山風格",
+                        "ja": "尾形乾山風"
+                    }
+                },
+                {
+                    "id": "F1901.27",
+                    "title": "White Hollyhocks",
+                    "artist": "Ogata Kōrin",
+                    "year": "late 17th-early 18th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7005_07.jpg",
+                    "view_url": "https://asia.si.edu/object/F1901.27/",
+                    "width": 1467,
+                    "height": 3600,
+                    "title_translations": {
+                        "zh-CN": "白蜀葵",
+                        "zh-TW": "白蜀葵"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "尾形光琳",
+                        "zh-TW": "尾形光琳",
+                        "ja": "尾形光琳"
+                    }
+                },
+                {
+                    "id": "F1907.138",
+                    "title": "Narihira Crossing the Sumida River",
+                    "artist": "Ogata Kōrin",
+                    "year": "late 17th-early 18th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5979_01.jpg",
+                    "view_url": "https://asia.si.edu/object/F1907.138/",
+                    "width": 1870,
+                    "height": 2537,
+                    "title_translations": {
+                        "zh-CN": "业平渡隅田川",
+                        "zh-TW": "業平渡隅田川"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "尾形光琳",
+                        "zh-TW": "尾形光琳",
+                        "ja": "尾形光琳"
+                    }
+                },
+                {
+                    "id": "F1902.92",
+                    "title": "Mimosa Tree, Poppies and Other Summer Flowers",
+                    "artist": "Tawaraya Sōsetsu",
+                    "year": "1630-1670, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1902.92_001.jpg",
+                    "view_url": "https://asia.si.edu/object/F1902.92/",
+                    "width": 8400,
+                    "height": 4194,
+                    "title_translations": {
+                        "zh-CN": "合欢树罂粟图屏风",
+                        "zh-TW": "合歡樹罌粟圖屏風",
+                        "ja": "合歓木芥子図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "俵屋宗雪",
+                        "zh-TW": "俵屋宗雪",
+                        "ja": "俵屋宗雪"
+                    }
+                },
+                {
+                    "id": "F1904.34",
+                    "title": "Uzume (Okame) and Flowers",
+                    "artist": "Signed Ogata Kenzan",
+                    "year": "18th-19th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8041_05.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.34/",
+                    "width": 6300,
+                    "height": 3999,
+                    "title_translations": {
+                        "zh-CN": "阿龟与花",
+                        "zh-TW": "阿龜與花"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "落款尾形乾山",
+                        "zh-TW": "落款尾形乾山",
+                        "ja": "尾形乾山（款）"
+                    }
+                },
+                {
+                    "id": "F1911.473",
+                    "title": "Wild Geese",
+                    "artist": "Tawaraya Sōtatsu",
+                    "year": "1568-1640, Momoyama or Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8348_04.jpg",
+                    "view_url": "https://asia.si.edu/object/F1911.473/",
+                    "width": 7201,
+                    "height": 3322,
+                    "title_translations": {
+                        "zh-CN": "群雁",
+                        "zh-TW": "群雁"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "俵屋宗达",
+                        "zh-TW": "俵屋宗達",
+                        "ja": "俵屋宗達"
+                    }
+                },
+                {
+                    "id": "F1904.27",
+                    "title": "Cranes and Chrysanthemums",
+                    "artist": "Tawaraya Sōtatsu",
+                    "year": "1568-1868, Momoyama or Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8347_04.jpg",
+                    "view_url": "https://asia.si.edu/object/F1904.27/",
+                    "width": 7200,
+                    "height": 3266,
+                    "title_translations": {
+                        "zh-CN": "鹤与菊",
+                        "zh-TW": "鶴與菊"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "俵屋宗达",
+                        "zh-TW": "俵屋宗達",
+                        "ja": "俵屋宗達"
+                    }
+                },
+                {
+                    "id": "F1905.229",
+                    "title": "Dragons and Clouds (left screen)",
+                    "artist": "Tawaraya Sōtatsu",
+                    "year": "1590-1640, Momoyama or Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1905.229_001.jpg",
+                    "view_url": "https://asia.si.edu/object/F1905.229/",
+                    "width": 9000,
+                    "height": 4050,
+                    "title_translations": {
+                        "zh-CN": "云龙图屏风（左屏）",
+                        "zh-TW": "雲龍圖屏風（左屏）",
+                        "ja": "雲龍図屏風（左隻）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "俵屋宗达",
+                        "zh-TW": "俵屋宗達",
+                        "ja": "俵屋宗達"
+                    }
+                },
+                {
+                    "id": "F1902.102-103",
+                    "title": "Ivy Vines, Bridges and Floating Fans",
+                    "artist": "Tawaraya Sōtatsu",
+                    "year": "early 17th century, Momoyama or Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1902.102-103_001.jpg",
+                    "view_url": "https://asia.si.edu/object/F1902.102-103/",
+                    "width": 8400,
+                    "height": 3756,
+                    "title_translations": {
+                        "zh-CN": "茑之细道扇面流水图屏风",
+                        "zh-TW": "蔦之細道扇面流水圖屏風",
+                        "ja": "蔦の細道扇面流図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "俵屋宗达",
+                        "zh-TW": "俵屋宗達",
+                        "ja": "俵屋宗達"
+                    }
+                },
+                {
+                    "id": "F1898.423",
+                    "title": "The Actor Ichikawa Ebizō III as Matsuōmaru",
+                    "artist": "Katsukawa Shunkō",
+                    "year": "18th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1898.423_002.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.423/",
+                    "width": 4328,
+                    "height": 9887,
+                    "title_translations": {
+                        "zh-CN": "市川海老藏三世饰松王丸",
+                        "zh-TW": "市川海老藏三世飾松王丸"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "胜川春好",
+                        "zh-TW": "勝川春好",
+                        "ja": "勝川春好"
+                    }
+                },
+                {
+                    "id": "F1898.113",
+                    "title": "Two Women and a Girl on the Seashore",
+                    "artist": "Utagawa Toyoharu",
+                    "year": "1735-1814, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7982_10.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.113/",
+                    "width": 2622,
+                    "height": 7001,
+                    "title_translations": {
+                        "zh-CN": "海边的两位女子与少女",
+                        "zh-TW": "海邊的兩位女子與少女"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川丰春",
+                        "zh-TW": "歌川豐春",
+                        "ja": "歌川豊春"
+                    }
+                },
+                {
+                    "id": "F1902.250",
+                    "title": "A Private Puppet Performance",
+                    "artist": "Okumura Masanobu",
+                    "year": "18th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5168_06.jpg",
+                    "view_url": "https://asia.si.edu/object/F1902.250/",
+                    "width": 4000,
+                    "height": 2509,
+                    "title_translations": {
+                        "zh-CN": "私邸木偶戏",
+                        "zh-TW": "私邸木偶戲"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "奥村政信",
+                        "zh-TW": "奧村政信",
+                        "ja": "奥村政信"
+                    }
+                },
+                {
+                    "id": "F1898.98",
+                    "title": "Two Courtesans Paying a New Year Call",
+                    "artist": "Kawamata Tsunemasa",
+                    "year": "18th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7738_10.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.98/",
+                    "width": 4200,
+                    "height": 3301,
+                    "title_translations": {
+                        "zh-CN": "新年拜访的游女",
+                        "zh-TW": "新年拜訪的遊女"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "川又常正",
+                        "zh-TW": "川又常正",
+                        "ja": "川又常正"
+                    }
+                },
+                {
+                    "id": "F1898.14",
+                    "title": "The Actors Ichikawa Danjūrō II and Ogawa Zengorō",
+                    "artist": "Torii Kiyonobu",
+                    "year": "ca. 1715, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-F1898.14_002.jpg",
+                    "view_url": "https://asia.si.edu/object/F1898.14/",
+                    "width": 3000,
+                    "height": 2680,
+                    "title_translations": {
+                        "zh-CN": "二代市川团十郎与小川善五郎",
+                        "zh-TW": "二代市川團十郎與小川善五郎"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "鸟居清信",
+                        "zh-TW": "鳥居清信",
+                        "ja": "鳥居清信"
+                    }
+                },
+                {
+                    "id": "F1906.47",
+                    "title": "The Chanting Teacher (Utai no Shishō)",
+                    "artist": "Numata Gessai",
+                    "year": "late 18th-early 19th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5609_09.jpg",
+                    "view_url": "https://asia.si.edu/object/F1906.47/",
+                    "width": 2537,
+                    "height": 2379,
+                    "title_translations": {
+                        "zh-CN": "谣曲师傅",
+                        "zh-TW": "謠曲師傅"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "沼田月斋",
+                        "zh-TW": "沼田月齋",
+                        "ja": "沼田月斎"
+                    }
+                },
+                {
+                    "id": "F1902.256",
+                    "title": "Garden; Interior and Seated Girl",
+                    "artist": "Furuyama Moroshige",
+                    "year": "1615-1868, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5599_05.jpg",
+                    "view_url": "https://asia.si.edu/object/F1902.256/",
+                    "width": 2537,
+                    "height": 2382,
+                    "title_translations": {
+                        "zh-CN": "庭院与室内少女",
+                        "zh-TW": "庭院與室內少女"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "古山师重",
+                        "zh-TW": "古山師重",
+                        "ja": "古山師重"
+                    }
+                },
+                {
+                    "id": "F1903.75",
+                    "title": "Emperor Minghuang and Yang Guifei",
+                    "artist": "Kano school",
+                    "year": "early 17th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-7228_12.jpg",
+                    "view_url": "https://asia.si.edu/object/F1903.75/",
+                    "width": 3600,
+                    "height": 3387,
+                    "title_translations": {
+                        "zh-CN": "唐明皇与杨贵妃",
+                        "zh-TW": "唐明皇與楊貴妃"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野派",
+                        "zh-TW": "狩野派",
+                        "ja": "狩野派"
+                    }
+                },
+                {
+                    "id": "F1906.46",
+                    "title": "Oiran",
+                    "artist": "Numata Gessai",
+                    "year": "late 18th-early19th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-5609_08.jpg",
+                    "view_url": "https://asia.si.edu/object/F1906.46/",
+                    "width": 2537,
+                    "height": 2397,
+                    "title_translations": {
+                        "zh-CN": "花魁",
+                        "zh-TW": "花魁",
+                        "ja": "花魁"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "沼田月斋",
+                        "zh-TW": "沼田月齋",
+                        "ja": "沼田月斎"
+                    }
+                },
+                {
+                    "id": "F1903.60",
+                    "title": "Boy Performing a Narihira Dance",
+                    "artist": "Style of Iwasa Matabei",
+                    "year": "late 17th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6727_02.jpg",
+                    "view_url": "https://asia.si.edu/object/F1903.60/",
+                    "width": 3300,
+                    "height": 3284,
+                    "title_translations": {
+                        "zh-CN": "少年跳业平舞",
+                        "zh-TW": "少年跳業平舞"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "岩佐又兵卫风格",
+                        "zh-TW": "岩佐又兵衛風格",
+                        "ja": "岩佐又兵衛風"
+                    }
+                },
+                {
+                    "id": "F1903.61",
+                    "title": "Monkey Trainer and Monkey Performing a Dance",
+                    "artist": "Style of Iwasa Matabei",
+                    "year": "late 17th century, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-6727_03.jpg",
+                    "view_url": "https://asia.si.edu/object/F1903.61/",
+                    "width": 3300,
+                    "height": 3325,
+                    "title_translations": {
+                        "zh-CN": "耍猴艺人与猴舞",
+                        "zh-TW": "耍猴藝人與猴舞"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "岩佐又兵卫风格",
+                        "zh-TW": "岩佐又兵衛風格",
+                        "ja": "岩佐又兵衛風"
+                    }
+                },
+                {
+                    "id": "F1903.136",
+                    "title": "Young Woman Reading a Letter",
+                    "artist": "Ishikawa Toyonobu",
+                    "year": "1711-1785, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8044_05.jpg",
+                    "view_url": "https://asia.si.edu/object/F1903.136/",
+                    "width": 2867,
+                    "height": 6300,
+                    "title_translations": {
+                        "zh-CN": "读信的少女",
+                        "zh-TW": "讀信的少女"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "石川丰信",
+                        "zh-TW": "石川豐信",
+                        "ja": "石川豊信"
+                    }
+                },
+                {
+                    "id": "F1903.67",
+                    "title": "Young Man and Young Woman on the Seashore",
+                    "artist": "Kawamata Tsuneyuki",
+                    "year": "1615-1868, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8041_04.jpg",
+                    "view_url": "https://asia.si.edu/object/F1903.67/",
+                    "width": 2620,
+                    "height": 6300,
+                    "title_translations": {
+                        "zh-CN": "海边的青年男女",
+                        "zh-TW": "海邊的青年男女"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "川又常行",
+                        "zh-TW": "川又常行",
+                        "ja": "川又常行"
+                    }
+                },
+                {
+                    "id": "F1901.9",
+                    "title": "Courtesan and Her Attendant (Kamuro)",
+                    "artist": "Miyagawa Chōki",
+                    "year": "1615-1868, Edo period",
+                    "image_url": "https://smithsonian-open-access.s3-us-west-2.amazonaws.com/media/fs/FS-8040_22.jpg",
+                    "view_url": "https://asia.si.edu/object/F1901.9/",
+                    "width": 2525,
+                    "height": 6300,
+                    "title_translations": {
+                        "zh-CN": "游女与秃",
+                        "zh-TW": "遊女與禿"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "宫川长龟",
+                        "zh-TW": "宮川長龜",
+                        "ja": "宮川長亀"
+                    }
+                }
+            ]
+        }
+    ]
+}

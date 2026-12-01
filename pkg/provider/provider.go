@@ -3,6 +3,7 @@ package provider
 import (
 	"context"
 	"encoding/json"
+	"image"
 	"net/http"
 	"time"
 
@@ -273,6 +274,17 @@ type Thumbnail struct {
 	// language code ("zh", "zh-Hant", "fr", ...), only where it differs from Title. The
 	// preview page shows Title and switches to these in those languages.
 	TitleTranslations map[string]string
+	// Credit is the credit line the museum's licence requires for the work, shown on the preview
+	// page under the title, artist and year. Optional.
+	Credit string
+}
+
+// PreviewLicenceProvider is an optional interface for museums whose images are licensed on
+// condition of credit (docs/ui_refresh.md F2): their preview pages end with this line instead of
+// the usual "public domain" one. Text is an English sentence that is also a translation key; URL
+// is the licence it links to.
+type PreviewLicenceProvider interface {
+	PreviewLicence() (text, url string)
 }
 
 // ThumbnailProvider defines the interface for providers that can resolve a batch of artwork IDs into thumbnail image URLs.
@@ -361,11 +373,76 @@ type ImageProvider interface {
 
 // (SchemaProvider removed as ImageProvider now returns schemas directly)
 
-// ResolutionAwareProvider is an optional interface for providers that can filter images based on screen resolution.
+// ResolutionAwareProvider is an optional interface for providers whose image server can send an
+// image at the screen's size: WithResolution rewrites one image's download URL (IIIF: SMK, NGA,
+// Yale). The downloader asks for it only when the screen_width/screen_height preferences are set,
+// and nothing sets them (upstream Spice neither), so it is not used today; the owner chose on
+// 2026-11-30 to keep it that way, since those sources download through the ~4K original cap
+// (ScaledDownloadProvider). Queries are narrowed by size with SizedQueryProvider instead.
 type ResolutionAwareProvider interface {
 	ImageProvider
-	// WithResolution returns a new API URL with resolution constraints added if they are missing.
+	// WithResolution returns the image URL asking for the given screen size.
 	WithResolution(apiURL string, width, height int) string
+}
+
+// SizeRule says which images are large enough to show on the displays: one that is large enough
+// for at least one display. With BothSides (smart crop, and photo sources), its width and height
+// must both reach that display's; otherwise one of them is enough, because the whole-picture
+// display modes scale the picture down into the screen and reaching one side means no enlarging
+// (owner, 2026-11-30, docs/upstream-spice-2.8.md §9).
+type SizeRule struct {
+	Displays  []image.Point // each distinct display's width and height, in pixels
+	BothSides bool
+}
+
+// Fits reports whether an image of w × h pixels is large enough. An image of unknown size, or a
+// rule without displays, fits.
+func (r SizeRule) Fits(w, h int) bool {
+	if len(r.Displays) == 0 || w <= 0 || h <= 0 {
+		return true
+	}
+	for _, d := range r.Displays {
+		if r.BothSides && w >= d.X && h >= d.Y {
+			return true
+		}
+		if !r.BothSides && (w >= d.X || h >= d.Y) {
+			return true
+		}
+	}
+	return false
+}
+
+// Smallest returns the smallest display width and the smallest display height (zero without
+// displays): with both sides required, an image that fits some display is at least this large, so
+// a source's API can be asked for this much and Fits checks the rest.
+func (r SizeRule) Smallest() (int, int) {
+	w, h := 0, 0
+	for i, d := range r.Displays {
+		if i == 0 || d.X < w {
+			w = d.X
+		}
+		if i == 0 || d.Y < h {
+			h = d.Y
+		}
+	}
+	return w, h
+}
+
+// WithBothSides is the rule with both sides required.
+func (r SizeRule) WithBothSides() SizeRule {
+	r.BothSides = true
+	return r
+}
+
+// SizedQueryProvider is an optional interface for sources whose queries return images of any
+// size (Wikimedia Commons, wallhaven, Pexels). The fetch asks them for images large enough for the
+// displays.
+type SizedQueryProvider interface {
+	ImageProvider
+	// QueryForSize returns the query to fetch with, narrowed as far as the source's API allows,
+	// and the check each fetched image must pass (its width and height as fetched). It returns the
+	// query unchanged and a nil check when the user's query names a size itself.
+	QueryForSize(query string, rule SizeRule) (sized string, keep func(width, height int) bool)
 }
 
 // ScaledDownloadProvider is an optional interface for providers whose image server can send an
@@ -388,6 +465,15 @@ type TitleLocalizer interface {
 	// LocalizedTitle returns img's title in the current interface language, or false when the
 	// provider does not know the work.
 	LocalizedTitle(img Image) (string, bool)
+}
+
+// ArtistLocalizer is the same for artists' names, for providers whose painters are written
+// differently in some languages (East Asian painters in Chinese characters in the Chinese
+// interfaces, romanized elsewhere).
+type ArtistLocalizer interface {
+	// LocalizedArtist returns img's artist in the current interface language, or false when the
+	// provider does not know the work.
+	LocalizedArtist(img Image) (string, bool)
 }
 
 // HeaderProvider is an optional interface for providers that need custom headers for image downloads.

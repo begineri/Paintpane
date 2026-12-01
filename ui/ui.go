@@ -197,7 +197,7 @@ func getInstance() *SpiceApp {
 				wp := wallpaper.GetInstance()
 				if wp != nil {
 					// Low-CPU check
-					wp.SyncMonitors(false)
+					syncMonitorsOnForeground(func() { wp.SyncMonitors(false) })
 				}
 			})
 			fmt.Fprintln(os.Stderr, "[Paintpane] getInstance: lifecycle hooks set")
@@ -337,6 +337,7 @@ func (sa *SpiceApp) setTrayMenu(items []schema.MenuItemSchema) {
 	}
 
 	sa.installTrayPopup()
+	sa.refreshTrayTooltip()
 	if sa.popup != nil {
 		sa.popup.setMenu(items, footer)
 	}

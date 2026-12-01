@@ -43,7 +43,8 @@ func (wp *Plugin) showTuneImagePopup(monitorID int) {
 	}
 
 	mc.mu.RLock()
-	resKey := fmt.Sprintf("%dx%d", mc.Monitor.Rect.Dx(), mc.Monitor.Rect.Dy())
+	screen := mc.Monitor.Rect // SyncMonitors replaces mc.Monitor under mc.mu
+	resKey := fmt.Sprintf("%dx%d", screen.Dx(), screen.Dy())
 	currentOpts := mc.State.CurrentImage.GetTuning(resKey)
 	mc.mu.RUnlock()
 
@@ -60,8 +61,9 @@ func (wp *Plugin) showTuneImagePopup(monitorID int) {
 	providerID := mc.State.CurrentImage.Provider
 	mc.mu.RUnlock()
 	preview := ui.TunePreview{
-		ScreenW: mc.Monitor.Rect.Dx(),
-		ScreenH: mc.Monitor.Rect.Dy(),
+		ScreenW: screen.Dx(),
+		ScreenH: screen.Dy(),
+		Screen:  screen,
 		Global:  displayOverride(wp.cfg.GetArtworkDisplayMode()),
 		Render: func(src image.Image, w, h int, opts provider.TuningOptions) image.Image {
 			ctx := context.WithValue(context.Background(), provider.ProviderIDKey, providerID)

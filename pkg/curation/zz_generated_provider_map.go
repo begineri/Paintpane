@@ -7,12 +7,18 @@ package curation
 var ProviderIDToFilename = map[string]string{
 	"ArtInstituteChicago": "artic.json",
 	"ClevelandMuseum": "cleveland.json",
+	"ColBase": "colbase.json",
+	"FinnishNationalGallery": "fng.json",
 	"Getty": "getty.json",
+	"LACMA": "lacma.json",
 	"MetMuseum": "metmuseum.json",
+	"Nasjonalmuseet": "nasjonalmuseet.json",
 	"NationalGalleryOfArt": "nga.json",
 	"NationalPalaceMuseum": "npm.json",
 	"ParisMusees": "parismusees.json",
+	"Pinakothek": "pinakothek.json",
 	"Rijksmuseum": "rijksmuseum.json",
+	"SmithsonianAsianArt": "smithsonian.json",
 	"StatensMuseumForKunst": "smk.json",
 	"YaleUniversityArtCollections": "yale.json",
 }

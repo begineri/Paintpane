@@ -1136,6 +1136,21 @@ func (c *Config) SetStaggerMonitorChanges(enable bool) {
 	c.SetBool(StaggerMonitorChangesPrefKey, enable)
 }
 
+// GetPauseInFullScreen reports whether automatic changes, downloads and image processing wait while
+// something runs full screen (S2-18, fullscreen_pause.go). On by default (owner, 2026-11-30).
+func (c *Config) GetPauseInFullScreen() bool {
+	c.mu.RLock()
+	defer c.mu.RUnlock()
+	return c.BoolWithFallback(PauseInFullScreenPrefKey, true)
+}
+
+// SetPauseInFullScreen sets the pause in full screen preference.
+func (c *Config) SetPauseInFullScreen(enable bool) {
+	c.mu.Lock()
+	defer c.mu.Unlock()
+	c.SetBool(PauseInFullScreenPrefKey, enable)
+}
+
 // GetHighResOriginals reports whether originals are kept at full size. Off by default: originals
 // are then capped at about 4K (master_cap.go). SMK reads it too, by name (docs/smk-download.md
 // §7). A config without preferences behind it (as in tests) reads off.

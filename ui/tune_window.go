@@ -116,7 +116,8 @@ func (sa *SpiceApp) ShowTuneImagePopup(monitorID int, previewPath string, _ prov
 	})
 	w.SetContent(content)
 	w.Resize(content.MinSize())
-	w.CenterOnScreen()
+	// In the middle of the display it adjusts, not of the primary display (U2).
+	centerOnDisplay(w, preview.Screen)
 
 	w.SetOnClosed(func() {
 		if sa.tuneWindow == w {

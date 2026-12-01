@@ -42,6 +42,7 @@ func TestPrototypeScreenshots(t *testing.T) {
 	sources := []string{
 		"Art Institute of Chicago", "Cleveland Museum of Art", "National Palace Museum", "Rijksmuseum",
 		"Statens Museum for Kunst", "The Getty", "The Metropolitan Museum of Art",
+		"National Gallery of Art", "Yale University Art Collections", "Paris Musées", "Finnish National Gallery", "Smithsonian National Museum of Asian Art", "National Museums of Japan", "National Museum of Norway", "Los Angeles County Museum of Art", "Bavarian State Painting Collections",
 		"Favorites", "Local folders", "Pexels", "wallhaven", "Wikimedia",
 	}
 	for _, lang := range []string{"zh", "en"} {

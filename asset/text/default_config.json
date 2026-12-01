@@ -82,6 +82,42 @@
       "provider": "ParisMusees"
     },
     {
+      "desc": "⭐ Finnish Golden Age",
+      "url": "fng_golden_age",
+      "active": true,
+      "provider": "FinnishNationalGallery"
+    },
+    {
+      "desc": "⭐ Best of the Freer",
+      "url": "nmaa_highlights",
+      "active": true,
+      "provider": "SmithsonianAsianArt"
+    },
+    {
+      "desc": "⭐ National Treasures",
+      "url": "colbase_highlights",
+      "active": true,
+      "provider": "ColBase"
+    },
+    {
+      "desc": "⭐ Masterpieces of the National Museum",
+      "url": "nm_highlights",
+      "active": true,
+      "provider": "Nasjonalmuseet"
+    },
+    {
+      "desc": "⭐ Masterpieces of LACMA",
+      "url": "lacma_highlights",
+      "active": true,
+      "provider": "LACMA"
+    },
+    {
+      "desc": "⭐ Masterpieces of the Pinakotheken",
+      "url": "pk_highlights",
+      "active": true,
+      "provider": "Pinakothek"
+    },
+    {
       "desc": "Wikimedia Featured Astronomy",
       "url": "page:Commons:Featured_pictures/Astronomy",
       "active": false,

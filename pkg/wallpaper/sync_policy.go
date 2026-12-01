@@ -10,6 +10,9 @@ const (
 	SyncActionCreate
 	SyncActionUpdate
 	SyncActionRemove
+	// SyncActionRefresh records new details for a monitor whose size did not change (it was
+	// moved on the desktop, or its name changed). Its picture stays.
+	SyncActionRefresh
 )
 
 // SyncAction represents a decision made by the policy for a specific monitor ID.
@@ -44,10 +47,19 @@ func (p *DefaultSyncPolicy) Evaluate(current []Monitor, existing map[int]*Monito
 		currentIDs[m.ID] = true
 
 		if mc, exists := existing[m.ID]; exists {
-			// Check for resolution change
-			if mc.Monitor.Rect != m.Rect {
+			// Check for resolution change. Rect is in desktop coordinates, so a monitor moved in
+			// the display settings has a new Rect of the same size; it needs no new picture.
+			// The caller holds the plugin's monMu, under which SyncMonitors writes mc.Monitor.
+			switch {
+			case mc.Monitor.Rect.Size() != m.Rect.Size():
 				actions = append(actions, SyncAction{
 					Type:      SyncActionUpdate,
+					MonitorID: m.ID,
+					Monitor:   m,
+				})
+			case mc.Monitor != m:
+				actions = append(actions, SyncAction{
+					Type:      SyncActionRefresh,
 					MonitorID: m.ID,
 					Monitor:   m,
 				})

@@ -561,3 +561,38 @@ func TestScenarioLayoutMetrics(t *testing.T) {
 		}
 	})
 }
+
+// S2-18 (docs/ui_refresh.md v52): Wallpaper › Rotation has “全屏时暂停换图” / "Pause in full screen",
+// between the change interval and the nightly refresh, on by default; turning it off is saved.
+func TestScenarioPauseInFullScreen(t *testing.T) {
+	inLanguages(t, func(t *testing.T, lang string) {
+		want := map[string]struct{ page, label, freq, nightly string }{
+			"en": {"Wallpaper", "Pause in full screen", "Change wallpaper", "Refresh wallpapers nightly"},
+			"zh": {"壁纸", "全屏时暂停换图", "换图频率", "每晚更新图库"},
+		}[lang]
+		s := newScenarioWith(t, wallpaper.GetInstance())
+		cfg := wallpaper.GetConfigInstance()
+		require.True(t, cfg.GetPauseInFullScreen(), "on by default")
+		t.Cleanup(func() { cfg.SetPauseInFullScreen(true) })
+		s.tapText(want.page)
+		require.True(t, s.shows(want.label), "the switch's label shows")
+		assert.True(t, s.switchOn("pauseInFullScreen"), "on by default")
+
+		// Between the change interval and the nightly refresh.
+		y := func(text string) float32 {
+			o := s.findShown(func(o fyne.CanvasObject) bool { got, ok := labelText(o); return ok && got == text })
+			require.NotNil(t, o, "no %q", text)
+			pos, _ := s.absRect(o)
+			return pos.Y
+		}
+		assert.Less(t, y(want.freq), y(want.label))
+		assert.Less(t, y(want.label), y(want.nightly))
+
+		s.toggle("pauseInFullScreen")
+		s.sa.prefsSM.FlushPending()
+		assert.False(t, cfg.GetPauseInFullScreen(), "off is saved")
+		s.toggle("pauseInFullScreen")
+		s.sa.prefsSM.FlushPending()
+		assert.True(t, cfg.GetPauseInFullScreen(), "and on again")
+	})
+}

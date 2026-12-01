@@ -1,0 +1,2958 @@
+{
+    "version": "v1.0.0",
+    "description": "Nasjonalmuseet (National Museum of Norway): Curated Collections (photographs CC BY 4.0)",
+    "collections": [
+        {
+            "key": "nm_highlights",
+            "name": "⭐ Masterpieces of the National Museum",
+            "name_translations": {
+                "de": "⭐ Meisterwerke des Nationalmuseums",
+                "es": "⭐ Obras maestras del Museo Nacional",
+                "fr": "⭐ Chefs-d'œuvre du Musée national",
+                "it": "⭐ Capolavori del Museo nazionale",
+                "ja": "⭐ ノルウェー国立美術館の名作",
+                "pt": "⭐ Obras-primas do Museu Nacional",
+                "ru": "⭐ Шедевры Национального музея",
+                "uk": "⭐ Шедеври Національного музею",
+                "zh-CN": "⭐ 挪威国家博物馆名作",
+                "zh-TW": "⭐ 挪威國家博物館名作"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "NG.M.00939",
+                    "title": "The Scream",
+                    "artist": "Edvard Munch",
+                    "year": "1893",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00939%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939",
+                    "width": 3105,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "呐喊",
+                        "zh-TW": "吶喊"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00839",
+                    "title": "The Sick Child",
+                    "artist": "Edvard Munch",
+                    "year": "1885–1886",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00839%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00839",
+                    "width": 3792,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "病孩",
+                        "zh-TW": "病孩"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00941",
+                    "title": "The Dance of Life",
+                    "artist": "Edvard Munch",
+                    "year": "1899–1900",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00941_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00941",
+                    "width": 3840,
+                    "height": 2501,
+                    "title_translations": {
+                        "zh-CN": "生命之舞",
+                        "zh-TW": "生命之舞"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00844",
+                    "title": "The Girls on the Bridge",
+                    "artist": "Edvard Munch",
+                    "year": "c. 1901",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113297.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00844",
+                    "width": 3513,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "桥上的少女们",
+                        "zh-TW": "橋上的少女們"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01060",
+                    "title": "View from Stalheim",
+                    "artist": "Johan Christian Dahl",
+                    "year": "1842",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/147710.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01060",
+                    "width": 3840,
+                    "height": 2958,
+                    "title_translations": {
+                        "zh-CN": "从斯塔尔海姆眺望",
+                        "zh-TW": "從斯塔爾海姆眺望"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00038",
+                    "title": "The Grindelwald Glacier",
+                    "artist": "Thomas Fearnley",
+                    "year": "1838",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00038%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00038",
+                    "width": 3840,
+                    "height": 3097,
+                    "title_translations": {
+                        "zh-CN": "格林德瓦冰川",
+                        "zh-TW": "格林德瓦冰川"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01028",
+                    "title": "The Tarn",
+                    "artist": "Lars Hertervig",
+                    "year": "1865",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01028%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01028",
+                    "width": 3840,
+                    "height": 2826,
+                    "title_translations": {
+                        "zh-CN": "山中小湖",
+                        "zh-TW": "山中小湖"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01323",
+                    "title": "Northern Lights over Coastal Landscape",
+                    "artist": "Peder Balke",
+                    "year": "1870s",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01323.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01323",
+                    "width": 3840,
+                    "height": 3357,
+                    "title_translations": {
+                        "zh-CN": "海岸上空的北极光",
+                        "zh-TW": "海岸上空的北極光"
+                    },
+                    "credit": "Foto: Andreas Harvik / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00269",
+                    "title": "Moonlight on the Norwegian Coast",
+                    "artist": "Knud Baade",
+                    "year": "1876",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00269%20Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00269",
+                    "width": 3840,
+                    "height": 2736,
+                    "title_translations": {
+                        "zh-CN": "挪威海岸的月光",
+                        "zh-TW": "挪威海岸的月光"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01185",
+                    "title": "Winter Night in the Mountains",
+                    "artist": "Harald Sohlberg",
+                    "year": "1914",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01185%20%2020251202-kopier.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01185",
+                    "width": 3840,
+                    "height": 3419,
+                    "title_translations": {
+                        "zh-CN": "山中冬夜",
+                        "zh-TW": "山中冬夜"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00961",
+                    "title": "Foxgloves",
+                    "artist": "Nikolai Astrup",
+                    "year": "1909",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00961_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00961",
+                    "width": 3840,
+                    "height": 2890,
+                    "title_translations": {
+                        "zh-CN": "毛地黄",
+                        "zh-TW": "毛地黃"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00546",
+                    "title": "Far, Far Away Soria Moria Palace Shimmered like Gold",
+                    "artist": "Theodor Kittelsen",
+                    "year": "1900",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/150159.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00546",
+                    "width": 3840,
+                    "height": 2539,
+                    "title_translations": {
+                        "zh-CN": "远方的索利亚莫利亚宫金光闪闪",
+                        "zh-TW": "遠方的索利亞莫利亞宮金光閃閃"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02582",
+                    "title": "Blue Interior",
+                    "artist": "Harriet Backer",
+                    "year": "1883",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02582%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02582",
+                    "width": 3011,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "蓝色室内",
+                        "zh-TW": "藍色室內"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00357",
+                    "title": "Summer Night",
+                    "artist": "Kitty Kielland",
+                    "year": "1886",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/136351.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00357",
+                    "width": 3840,
+                    "height": 2849,
+                    "title_translations": {
+                        "zh-CN": "夏夜",
+                        "zh-TW": "夏夜"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02745",
+                    "title": "Summer Night",
+                    "artist": "Eilif Peterssen",
+                    "year": "1886",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/121859.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02745",
+                    "width": 3840,
+                    "height": 3377,
+                    "title_translations": {
+                        "zh-CN": "夏夜",
+                        "zh-TW": "夏夜"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01711",
+                    "title": "Winter at the River Simoa",
+                    "artist": "Frits Thaulow",
+                    "year": "1883",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01711%20%2020250825.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01711",
+                    "width": 3840,
+                    "height": 2421,
+                    "title_translations": {
+                        "zh-CN": "西莫阿河的冬天",
+                        "zh-TW": "西莫阿河的冬天"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00320",
+                    "title": "Peasant Burial",
+                    "artist": "Erik Werenskiold",
+                    "year": "1883–1885",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113291.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00320",
+                    "width": 3840,
+                    "height": 2604,
+                    "title_translations": {
+                        "zh-CN": "农民的葬礼",
+                        "zh-TW": "農民的葬禮"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00348",
+                    "title": "Struggle for Existence",
+                    "artist": "Christian Krohg",
+                    "year": "1889",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00348%20PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00348",
+                    "width": 2878,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "生存之争",
+                        "zh-TW": "生存之爭"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00368",
+                    "title": "Étretat in the Rain",
+                    "artist": "Claude Monet",
+                    "year": "1886",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113243.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00368",
+                    "width": 3840,
+                    "height": 3180,
+                    "title_translations": {
+                        "zh-CN": "雨中的埃特勒塔",
+                        "zh-TW": "雨中的埃特勒塔"
+                    },
+                    "credit": "Foto: Jacques Lathion / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01007",
+                    "title": "At the Beach, Brittany",
+                    "artist": "Paul Gauguin",
+                    "year": "1889",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01007%20Publisering%2020240222.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01007",
+                    "width": 3840,
+                    "height": 3144,
+                    "title_translations": {
+                        "zh-CN": "布列塔尼海滩",
+                        "zh-TW": "布列塔尼海灘"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00467",
+                    "title": "Bridal Procession on the Hardangerfjord",
+                    "artist": "Hans Gude and Adolph Tidemand",
+                    "year": "1848",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00467%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00467",
+                    "width": 3840,
+                    "height": 2742,
+                    "title_translations": {
+                        "zh-CN": "哈当厄峡湾的婚礼船队",
+                        "zh-TW": "哈當厄峽灣的婚禮船隊"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                }
+            ]
+        },
+        {
+            "key": "nm_munch",
+            "name": "Edvard Munch",
+            "name_translations": {
+                "ja": "エドヴァルド・ムンク",
+                "ru": "Эдвард Мунк",
+                "uk": "Едвард Мунк",
+                "zh-CN": "爱德华·蒙克",
+                "zh-TW": "愛德華·孟克"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "NG.M.00394",
+                    "title": "Night in Nice",
+                    "artist": "Edvard Munch",
+                    "year": "1891",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/153539.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00394",
+                    "width": 3840,
+                    "height": 3429,
+                    "title_translations": {
+                        "zh-CN": "尼斯之夜",
+                        "zh-TW": "尼斯之夜"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00470",
+                    "title": "Self-Portrait with Cigarette",
+                    "artist": "Edvard Munch",
+                    "year": "1895",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00470%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00470",
+                    "width": 2986,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "叼烟的自画像",
+                        "zh-TW": "叼菸的自畫像"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00485",
+                    "title": "Hans Jæger",
+                    "artist": "Edvard Munch",
+                    "year": "1889",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00485%20Publisering%20%2020260619.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00485",
+                    "width": 2944,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "汉斯·耶格尔",
+                        "zh-TW": "漢斯·耶格爾"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00498",
+                    "title": "Spring",
+                    "artist": "Edvard Munch",
+                    "year": "1889",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/122411.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00498",
+                    "width": 3840,
+                    "height": 2457,
+                    "title_translations": {
+                        "zh-CN": "春",
+                        "zh-TW": "春"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00499",
+                    "title": "Inger in Black and Violet",
+                    "artist": "Edvard Munch",
+                    "year": "1892",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113110.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00499",
+                    "width": 2724,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "黑紫衣裳的英格尔",
+                        "zh-TW": "黑紫衣裳的英格爾"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00570",
+                    "title": "Winter in the Woods",
+                    "artist": "Edvard Munch",
+                    "year": "1899",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00570_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00570",
+                    "width": 3840,
+                    "height": 2588,
+                    "title_translations": {
+                        "zh-CN": "冬日森林",
+                        "zh-TW": "冬日森林"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00581",
+                    "title": "White Night",
+                    "artist": "Edvard Munch",
+                    "year": "1900–1901",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/114401.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00581",
+                    "width": 2885,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "白夜",
+                        "zh-TW": "白夜"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00810",
+                    "title": "On the Veranda",
+                    "artist": "Edvard Munch",
+                    "year": "1902",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00810%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00810",
+                    "width": 3840,
+                    "height": 2859,
+                    "title_translations": {
+                        "zh-CN": "阳台上",
+                        "zh-TW": "陽臺上"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00840",
+                    "title": "Mother and Daughter",
+                    "artist": "Edvard Munch",
+                    "year": "c. 1897",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/111252.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00840",
+                    "width": 3000,
+                    "height": 2477,
+                    "title_translations": {
+                        "zh-CN": "母与女",
+                        "zh-TW": "母與女"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00842",
+                    "title": "Moonlight by the Mediterranean",
+                    "artist": "Edvard Munch",
+                    "year": "1892",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/93896.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00842",
+                    "width": 3000,
+                    "height": 2528,
+                    "title_translations": {
+                        "zh-CN": "地中海的月光",
+                        "zh-TW": "地中海的月光"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01111",
+                    "title": "Night in Saint-Cloud",
+                    "artist": "Edvard Munch",
+                    "year": "1890",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113121.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01111",
+                    "width": 3188,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "圣克卢之夜",
+                        "zh-TW": "聖克盧之夜"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01725",
+                    "title": "Rue Lafayette",
+                    "artist": "Edvard Munch",
+                    "year": "1891",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113123.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01725",
+                    "width": 3030,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "拉法耶特街",
+                        "zh-TW": "拉法耶特街"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01862",
+                    "title": "Inger Munch in Black",
+                    "artist": "Edvard Munch",
+                    "year": "1884",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/152817.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01862",
+                    "width": 2618,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "穿黑衣的英格尔·蒙克",
+                        "zh-TW": "穿黑衣的英格爾·孟克"
+                    },
+                    "credit": "Foto: Jacques Lathion / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01863",
+                    "title": "Autumn Ploughing",
+                    "artist": "Edvard Munch",
+                    "year": "1919",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01863_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01863",
+                    "width": 3840,
+                    "height": 2901,
+                    "title_translations": {
+                        "zh-CN": "秋耕",
+                        "zh-TW": "秋耕"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01864",
+                    "title": "Winter on the Fjord",
+                    "artist": "Edvard Munch",
+                    "year": "1915",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01864%20Publisering%20%2020260811.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01864",
+                    "width": 3840,
+                    "height": 3084,
+                    "title_translations": {
+                        "zh-CN": "峡湾的冬天",
+                        "zh-TW": "峽灣的冬天"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01865",
+                    "title": "Man in the Cabbage Field",
+                    "artist": "Edvard Munch",
+                    "year": "1916",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01865_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01865",
+                    "width": 3840,
+                    "height": 2888,
+                    "title_translations": {
+                        "zh-CN": "白菜地里的人",
+                        "zh-TW": "白菜田裡的人"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01867",
+                    "title": "Self-Portrait with the Spanish Flu",
+                    "artist": "Edvard Munch",
+                    "year": "1919",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01867.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01867",
+                    "width": 3331,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "患西班牙流感的自画像",
+                        "zh-TW": "患西班牙流感的自畫像"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01894",
+                    "title": "House with Red Virginia Creeper",
+                    "artist": "Edvard Munch",
+                    "year": "c. 1898–1899",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01894_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01894",
+                    "width": 3840,
+                    "height": 2537,
+                    "title_translations": {
+                        "zh-CN": "爬满红色爬山虎的房子",
+                        "zh-TW": "爬滿紅色爬山虎的房子"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02237",
+                    "title": "The Fairytale Forest",
+                    "artist": "Edvard Munch",
+                    "year": "1901 or 1902",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02237%20Publisering%20%2020251205.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02237",
+                    "width": 3840,
+                    "height": 2851,
+                    "title_translations": {
+                        "zh-CN": "童话森林",
+                        "zh-TW": "童話森林"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02442",
+                    "title": "From Vestre Aker",
+                    "artist": "Edvard Munch",
+                    "year": "1881",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02442_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02442",
+                    "width": 3840,
+                    "height": 2566,
+                    "title_translations": {
+                        "zh-CN": "西阿克尔风景",
+                        "zh-TW": "西阿克爾風景"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02811",
+                    "title": "Around the Paraffin Lamp",
+                    "artist": "Edvard Munch",
+                    "year": "1883",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/157493.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02811",
+                    "width": 3840,
+                    "height": 2632,
+                    "title_translations": {
+                        "zh-CN": "煤油灯旁",
+                        "zh-TW": "煤油燈旁"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02812",
+                    "title": "The Kiss",
+                    "artist": "Edvard Munch",
+                    "year": "1892",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/106818.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02812",
+                    "width": 3000,
+                    "height": 2370,
+                    "title_translations": {
+                        "zh-CN": "吻",
+                        "zh-TW": "吻"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02813",
+                    "title": "Melancholy",
+                    "artist": "Edvard Munch",
+                    "year": "c. 1892",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02813%20Publisering%20%2020260129.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02813",
+                    "width": 3840,
+                    "height": 2579,
+                    "title_translations": {
+                        "zh-CN": "忧郁",
+                        "zh-TW": "憂鬱"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02815",
+                    "title": "Moonlight",
+                    "artist": "Edvard Munch",
+                    "year": "1895",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02815_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02815",
+                    "width": 3840,
+                    "height": 3229,
+                    "title_translations": {
+                        "zh-CN": "月光",
+                        "zh-TW": "月光"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02819",
+                    "title": "Workers Returning Home",
+                    "artist": "Edvard Munch",
+                    "year": "1920",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/72757.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02819",
+                    "width": 3000,
+                    "height": 1718,
+                    "title_translations": {
+                        "zh-CN": "下班回家的工人",
+                        "zh-TW": "下班回家的工人"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                }
+            ]
+        },
+        {
+            "key": "nm_fjords",
+            "name": "Fjords and Mountains",
+            "name_translations": {
+                "de": "Fjorde und Berge",
+                "es": "Fiordos y montañas",
+                "fr": "Fjords et montagnes",
+                "it": "Fiordi e montagne",
+                "ja": "フィヨルドと山",
+                "pt": "Fiordes e montanhas",
+                "ru": "Фьорды и горы",
+                "uk": "Фіорди й гори",
+                "zh-CN": "峡湾与群山",
+                "zh-TW": "峽灣與群山"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "NG.M.00035",
+                    "title": "Hellefossen near Hokksund",
+                    "artist": "Johan Christian Dahl",
+                    "year": "1838",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/151286.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00035",
+                    "width": 3840,
+                    "height": 2437,
+                    "title_translations": {
+                        "zh-CN": "霍克松德附近的赫勒瀑布",
+                        "zh-TW": "霍克松德附近的赫勒瀑布"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01205",
+                    "title": "View of Fortundalen",
+                    "artist": "Johan Christian Dahl",
+                    "year": "1836",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01205.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01205",
+                    "width": 3840,
+                    "height": 2859,
+                    "title_translations": {
+                        "zh-CN": "福尔通达伦山谷",
+                        "zh-TW": "福爾通達倫山谷"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01477",
+                    "title": "View of Nigardsbreen in Jostedalen",
+                    "artist": "Johan Christian Dahl",
+                    "year": "1847",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/154129.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01477",
+                    "width": 3840,
+                    "height": 2768,
+                    "title_translations": {
+                        "zh-CN": "约斯特达尔的尼高冰川",
+                        "zh-TW": "約斯特達爾的尼高冰川"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01906",
+                    "title": "Isdalen at Svartediket near Bergen",
+                    "artist": "Johan Christian Dahl",
+                    "year": "1842",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/144774.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01906",
+                    "width": 3840,
+                    "height": 2621,
+                    "title_translations": {
+                        "zh-CN": "卑尔根附近的伊斯达伦",
+                        "zh-TW": "卑爾根附近的伊斯達倫"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.03138",
+                    "title": "Winter at the Sognefjord",
+                    "artist": "Johan Christian Dahl",
+                    "year": "1827",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/151325.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.03138",
+                    "width": 3840,
+                    "height": 3100,
+                    "title_translations": {
+                        "zh-CN": "松恩峡湾的冬天",
+                        "zh-TW": "松恩峽灣的冬天"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NMK.2005.0353",
+                    "title": "The Watzmann",
+                    "artist": "Johan Christian Dahl",
+                    "year": "1825",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NMK.2005.0353_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NMK.2005.0353",
+                    "width": 3840,
+                    "height": 2872,
+                    "title_translations": {
+                        "zh-CN": "瓦茨曼山",
+                        "zh-TW": "瓦茨曼山"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00039",
+                    "title": "The Labro Falls at Kongsberg",
+                    "artist": "Thomas Fearnley",
+                    "year": "1837",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00039_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00039",
+                    "width": 3840,
+                    "height": 2566,
+                    "title_translations": {
+                        "zh-CN": "孔斯贝格的拉布罗瀑布",
+                        "zh-TW": "孔斯貝格的拉布羅瀑布"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00273",
+                    "title": "Lake Brienz in Stormy Weather",
+                    "artist": "Thomas Fearnley",
+                    "year": "1839",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00273%20%2020251006.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00273",
+                    "width": 3840,
+                    "height": 2863,
+                    "title_translations": {
+                        "zh-CN": "风暴中的布里恩茨湖",
+                        "zh-TW": "風暴中的布里恩茨湖"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00363",
+                    "title": "Old Birch Tree at the Sognefjord",
+                    "artist": "Thomas Fearnley",
+                    "year": "1839",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00363_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00363",
+                    "width": 3840,
+                    "height": 3193,
+                    "title_translations": {
+                        "zh-CN": "松恩峡湾畔的老桦树",
+                        "zh-TW": "松恩峽灣畔的老樺樹"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00804",
+                    "title": "The Mountain Jordalsnuten in Sogn",
+                    "artist": "Thomas Fearnley",
+                    "year": "1839",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00804%2020240725.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00804",
+                    "width": 3840,
+                    "height": 2786,
+                    "title_translations": {
+                        "zh-CN": "松恩的约达尔斯努滕山",
+                        "zh-TW": "松恩的約達爾斯努滕山"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01494",
+                    "title": "From Balestrand at the Sognefjord",
+                    "artist": "Thomas Fearnley",
+                    "year": "c. 1839",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01494_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01494",
+                    "width": 3840,
+                    "height": 2885,
+                    "title_translations": {
+                        "zh-CN": "松恩峡湾巴勒斯特兰",
+                        "zh-TW": "松恩峽灣巴勒斯特蘭"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01631",
+                    "title": "Steep Roads in Lærdal",
+                    "artist": "Thomas Fearnley",
+                    "year": "1839",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01631.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01631",
+                    "width": 3840,
+                    "height": 2735,
+                    "title_translations": {
+                        "zh-CN": "莱达尔的陡峭山路",
+                        "zh-TW": "萊達爾的陡峭山路"
+                    },
+                    "credit": "Foto: Morten Thorkildsen / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00212",
+                    "title": "Norwegian Highlands",
+                    "artist": "Hans Gude",
+                    "year": "1857",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/149081.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00212",
+                    "width": 3840,
+                    "height": 2891,
+                    "title_translations": {
+                        "zh-CN": "挪威高原",
+                        "zh-TW": "挪威高原"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00635-001",
+                    "title": "The Labro Falls",
+                    "artist": "Hans Gude",
+                    "year": "1862",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00635-001%20%2020260619.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00635-001",
+                    "width": 3840,
+                    "height": 3055,
+                    "title_translations": {
+                        "zh-CN": "拉布罗瀑布",
+                        "zh-TW": "拉布羅瀑布"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01979",
+                    "title": "Storm in the Highlands",
+                    "artist": "Hans Gude",
+                    "year": "1847",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01979%20Publisering%20%2020250328.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01979",
+                    "width": 3840,
+                    "height": 2573,
+                    "title_translations": {
+                        "zh-CN": "高原上的风暴",
+                        "zh-TW": "高原上的風暴"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.04186",
+                    "title": "Norwegian Highlands in Sunrise",
+                    "artist": "Hans Gude",
+                    "year": "1854",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.04186_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04186",
+                    "width": 3840,
+                    "height": 2346,
+                    "title_translations": {
+                        "zh-CN": "日出时的挪威高原",
+                        "zh-TW": "日出時的挪威高原"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NMK.2021.0108",
+                    "title": "Balestrand",
+                    "artist": "Hans Gude",
+                    "year": "1848",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NMK.2021.0108%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NMK.2021.0108",
+                    "width": 3840,
+                    "height": 3076,
+                    "title_translations": {
+                        "zh-CN": "巴勒斯特兰",
+                        "zh-TW": "巴勒斯特蘭"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.03335",
+                    "title": "Stetind in Fog",
+                    "artist": "Peder Balke",
+                    "year": "1864",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113346.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.03335",
+                    "width": 3143,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "雾中的斯特廷山",
+                        "zh-TW": "霧中的斯特廷山"
+                    },
+                    "credit": "Foto: Frode Larsen / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.04152",
+                    "title": "From North Cape",
+                    "artist": "Peder Balke",
+                    "year": "late 1840s",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.04152_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04152",
+                    "width": 3840,
+                    "height": 3110,
+                    "title_translations": {
+                        "zh-CN": "北角",
+                        "zh-TW": "北角"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01696",
+                    "title": "The Island Træna in Nordland",
+                    "artist": "Knud Baade",
+                    "year": "1838",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01696.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01696",
+                    "width": 3840,
+                    "height": 2608,
+                    "title_translations": {
+                        "zh-CN": "诺尔兰的特莱纳岛",
+                        "zh-TW": "諾爾蘭的特萊納島"
+                    },
+                    "credit": "Foto: Jacques Lathion / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00199",
+                    "title": "Tarn in Telemark",
+                    "artist": "August Cappelen",
+                    "year": "1852",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/143852.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00199",
+                    "width": 3840,
+                    "height": 2672,
+                    "title_translations": {
+                        "zh-CN": "泰勒马克的山中小湖",
+                        "zh-TW": "泰勒馬克的山中小湖"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00200",
+                    "title": "Dying Primeval Forest",
+                    "artist": "August Cappelen",
+                    "year": "1852",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113598.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00200",
+                    "width": 3840,
+                    "height": 3042,
+                    "title_translations": {
+                        "zh-CN": "枯朽的原始森林",
+                        "zh-TW": "枯朽的原始森林"
+                    },
+                    "credit": "Foto: Jacques Lathion / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00427",
+                    "title": "Waterfall in Telemark",
+                    "artist": "August Cappelen",
+                    "year": "1852",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00427%20Publisering%20%2020261009.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00427",
+                    "width": 3840,
+                    "height": 2897,
+                    "title_translations": {
+                        "zh-CN": "泰勒马克的瀑布",
+                        "zh-TW": "泰勒馬克的瀑布"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01026",
+                    "title": "View of Tysvær",
+                    "artist": "Lars Hertervig",
+                    "year": "1867",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01026%20Xpola%20%2020261005.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01026",
+                    "width": 3840,
+                    "height": 2773,
+                    "title_translations": {
+                        "zh-CN": "眺望蒂斯韦尔",
+                        "zh-TW": "眺望蒂斯韋爾"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01339",
+                    "title": "Summer Landscape, Thunder Looms",
+                    "artist": "Lars Hertervig",
+                    "year": "1856",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01339_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01339",
+                    "width": 3840,
+                    "height": 2834,
+                    "title_translations": {
+                        "zh-CN": "夏日风景，雷雨将至",
+                        "zh-TW": "夏日風景，雷雨將至"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00478",
+                    "title": "Sunset in the Mountains",
+                    "artist": "Johan Fredrik Eckersberg",
+                    "year": "1865",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/21737.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00478",
+                    "width": 3000,
+                    "height": 1999,
+                    "title_translations": {
+                        "zh-CN": "山中日落",
+                        "zh-TW": "山中日落"
+                    },
+                    "credit": "Foto: Vidar Ibenfeldt / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01535",
+                    "title": "Glacier",
+                    "artist": "Johan Fredrik Eckersberg",
+                    "year": "1851",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01535%20Publisering%2020240116.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01535",
+                    "width": 3840,
+                    "height": 2802,
+                    "title_translations": {
+                        "zh-CN": "冰川",
+                        "zh-TW": "冰川"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                }
+            ]
+        },
+        {
+            "key": "nm_coast_night_winter",
+            "name": "Coast, Moonlight and Snow",
+            "name_translations": {
+                "de": "Küste, Mondlicht und Schnee",
+                "es": "Costa, luz de luna y nieve",
+                "fr": "Côte, clair de lune et neige",
+                "it": "Costa, chiaro di luna e neve",
+                "ja": "海岸・月光・雪",
+                "pt": "Costa, luar e neve",
+                "ru": "Побережье, лунный свет и снег",
+                "uk": "Узбережжя, місячне світло і сніг",
+                "zh-CN": "海岸、月光与雪",
+                "zh-TW": "海岸、月光與雪"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "NG.M.00034",
+                    "title": "Larvik by Moonlight",
+                    "artist": "Johan Christian Dahl",
+                    "year": "1839",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113335.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00034",
+                    "width": 3840,
+                    "height": 2466,
+                    "title_translations": {
+                        "zh-CN": "月光下的拉尔维克",
+                        "zh-TW": "月光下的拉爾維克"
+                    },
+                    "credit": "Foto: Frode Larsen / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00208",
+                    "title": "Kronborg Castle in Moonlight",
+                    "artist": "Johan Christian Dahl",
+                    "year": "c. 1849",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00208.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00208",
+                    "width": 3746,
+                    "height": 2700,
+                    "title_translations": {
+                        "zh-CN": "月光下的克伦堡宫",
+                        "zh-TW": "月光下的克倫堡宮"
+                    },
+                    "credit": "Foto: Jacques Lathion / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00272",
+                    "title": "Danish Winter Landscape with Dolmen",
+                    "artist": "Johan Christian Dahl",
+                    "year": "1838",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00272%2020241028.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00272",
+                    "width": 3840,
+                    "height": 2932,
+                    "title_translations": {
+                        "zh-CN": "丹麦冬景与石桌坟",
+                        "zh-TW": "丹麥冬景與石桌墳"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01550",
+                    "title": "Dresden by Moonlight",
+                    "artist": "Johan Christian Dahl",
+                    "year": "1845",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01550_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01550",
+                    "width": 3840,
+                    "height": 2318,
+                    "title_translations": {
+                        "zh-CN": "月光下的德累斯顿",
+                        "zh-TW": "月光下的德勒斯登"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01626",
+                    "title": "Shipwreck on the Coast of Norway",
+                    "artist": "Johan Christian Dahl",
+                    "year": "1832",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/98956.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01626",
+                    "width": 3000,
+                    "height": 1948,
+                    "title_translations": {
+                        "zh-CN": "挪威海岸的海难",
+                        "zh-TW": "挪威海岸的海難"
+                    },
+                    "credit": "Foto: Frode Larsen / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01201",
+                    "title": "The Elbe on a Foggy Morning",
+                    "artist": "Johan Christian Dahl",
+                    "year": "1830",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01201.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01201",
+                    "width": 3840,
+                    "height": 2300,
+                    "title_translations": {
+                        "zh-CN": "雾晨的易北河",
+                        "zh-TW": "霧晨的易北河"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00262",
+                    "title": "From the Inlet of Oslo",
+                    "artist": "Hans Gude",
+                    "year": "1874",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/117042.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00262",
+                    "width": 3840,
+                    "height": 2683,
+                    "title_translations": {
+                        "zh-CN": "奥斯陆峡湾入口",
+                        "zh-TW": "奧斯陸峽灣入口"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00636-013",
+                    "title": "Pilot Boats",
+                    "artist": "Hans Gude",
+                    "year": "1875",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/153546.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00636-013",
+                    "width": 3840,
+                    "height": 2308,
+                    "title_translations": {
+                        "zh-CN": "领航船",
+                        "zh-TW": "領航船"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01487",
+                    "title": "Fresh Breeze",
+                    "artist": "Hans Gude",
+                    "year": "1876",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01487_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01487",
+                    "width": 3840,
+                    "height": 2434,
+                    "title_translations": {
+                        "zh-CN": "清风",
+                        "zh-TW": "清風"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01320",
+                    "title": "Lighthouse on the Norwegian Coast",
+                    "artist": "Peder Balke",
+                    "year": "1850–1860",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/164081.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01320",
+                    "width": 3840,
+                    "height": 3150,
+                    "title_translations": {
+                        "zh-CN": "挪威海岸的灯塔",
+                        "zh-TW": "挪威海岸的燈塔"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01321",
+                    "title": "Vardøhus Fortress",
+                    "artist": "Peder Balke",
+                    "year": "c. 1870",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01321.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01321",
+                    "width": 3840,
+                    "height": 3060,
+                    "title_translations": {
+                        "zh-CN": "瓦尔德胡斯要塞",
+                        "zh-TW": "瓦爾德胡斯要塞"
+                    },
+                    "credit": "Foto: Andreas Harvik / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01460",
+                    "title": "Snowfield",
+                    "artist": "Peder Balke",
+                    "year": "c. 1870",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01460.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01460",
+                    "width": 3103,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "雪原",
+                        "zh-TW": "雪原"
+                    },
+                    "credit": "Foto: Andreas Harvik / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02664",
+                    "title": "Shipwreck",
+                    "artist": "Knud Baade",
+                    "year": "1839",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02664%2020240308.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02664",
+                    "width": 3840,
+                    "height": 3155,
+                    "title_translations": {
+                        "zh-CN": "海难",
+                        "zh-TW": "海難"
+                    },
+                    "credit": "Foto: Andreas Harvik / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00324",
+                    "title": "Evening at Hvaler",
+                    "artist": "Amaldus Nielsen",
+                    "year": "1879",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/115794.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00324",
+                    "width": 3840,
+                    "height": 2318,
+                    "title_translations": {
+                        "zh-CN": "瓦勒尔的傍晚",
+                        "zh-TW": "瓦勒爾的傍晚"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00326",
+                    "title": "Morning in Ny-Hellesund",
+                    "artist": "Amaldus Nielsen",
+                    "year": "1885",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/160436.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00326",
+                    "width": 3840,
+                    "height": 2215,
+                    "title_translations": {
+                        "zh-CN": "新赫勒松德的早晨",
+                        "zh-TW": "新赫勒松德的早晨"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01004",
+                    "title": "Snowdrift",
+                    "artist": "Jacob Gløersen",
+                    "year": "1910",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/153000.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01004",
+                    "width": 3840,
+                    "height": 2727,
+                    "title_translations": {
+                        "zh-CN": "风雪",
+                        "zh-TW": "風雪"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01982",
+                    "title": "Snowdrift",
+                    "artist": "Jacob Gløersen",
+                    "year": "1889",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/158209.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01982",
+                    "width": 3840,
+                    "height": 2844,
+                    "title_translations": {
+                        "zh-CN": "风雪",
+                        "zh-TW": "風雪"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02335",
+                    "title": "Winter Day, Vågsli in Telemark",
+                    "artist": "Jacob Gløersen",
+                    "year": "1900",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/74831.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02335",
+                    "width": 3000,
+                    "height": 2263,
+                    "title_translations": {
+                        "zh-CN": "泰勒马克沃格斯利的冬日",
+                        "zh-TW": "泰勒馬克沃格斯利的冬日"
+                    },
+                    "credit": "Foto: Jacques Lathion / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NMK.2022.0384",
+                    "title": "Winter",
+                    "artist": "Knud Baade",
+                    "year": "1834",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NMK.2022.0384.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NMK.2022.0384",
+                    "width": 3840,
+                    "height": 2746,
+                    "title_translations": {
+                        "zh-CN": "冬",
+                        "zh-TW": "冬"
+                    },
+                    "credit": "Foto: Andreas Harvik / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02660",
+                    "title": "The Elbe River by Moonlight",
+                    "artist": "Knud Baade",
+                    "year": "1838",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02660%20Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02660",
+                    "width": 3840,
+                    "height": 3812,
+                    "title_translations": {
+                        "zh-CN": "月光下的易北河",
+                        "zh-TW": "月光下的易北河"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01795",
+                    "title": "Stockholm in Moonlight",
+                    "artist": "Peder Balke",
+                    "year": "1851",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01795.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01795",
+                    "width": 3840,
+                    "height": 2934,
+                    "title_translations": {
+                        "zh-CN": "月光下的斯德哥尔摩",
+                        "zh-TW": "月光下的斯德哥爾摩"
+                    },
+                    "credit": "Foto: Andreas Harvik / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01751",
+                    "title": "A Terrace in Amalfi in Moonlight",
+                    "artist": "Thomas Fearnley",
+                    "year": "c. 1834",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01751_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01751",
+                    "width": 3840,
+                    "height": 3315,
+                    "title_translations": {
+                        "zh-CN": "月光下的阿马尔菲露台",
+                        "zh-TW": "月光下的阿馬爾菲露臺"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                }
+            ]
+        },
+        {
+            "key": "nm_nordic_light",
+            "name": "Summer Nights and Nordic Light",
+            "name_translations": {
+                "de": "Sommernächte und nordisches Licht",
+                "es": "Noches de verano y luz nórdica",
+                "fr": "Nuits d'été et lumière nordique",
+                "it": "Notti d'estate e luce nordica",
+                "ja": "夏の夜と北欧の光",
+                "pt": "Noites de verão e luz nórdica",
+                "ru": "Летние ночи и северный свет",
+                "uk": "Літні ночі й північне світло",
+                "zh-CN": "夏夜与北欧之光",
+                "zh-TW": "夏夜與北歐之光"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "NG.M.00656",
+                    "title": "Summer Evening, Sandø",
+                    "artist": "Eilif Peterssen",
+                    "year": "1884",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00656%20%2020260114.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00656",
+                    "width": 3840,
+                    "height": 2770,
+                    "title_translations": {
+                        "zh-CN": "桑德岛的夏日傍晚",
+                        "zh-TW": "桑德島的夏日傍晚"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.03756",
+                    "title": "Evening at Skogstad in Valdres",
+                    "artist": "Eilif Peterssen",
+                    "year": "1902",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.03756.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.03756",
+                    "width": 3840,
+                    "height": 3064,
+                    "title_translations": {
+                        "zh-CN": "瓦尔德雷斯斯科格斯塔的傍晚",
+                        "zh-TW": "瓦爾德雷斯斯科格斯塔的傍晚"
+                    },
+                    "credit": "Foto: Annar Bjørgli / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00974",
+                    "title": "Peat Bog on Jæren",
+                    "artist": "Kitty Kielland",
+                    "year": "1882",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00974%20Publisering%2020240430.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00974",
+                    "width": 3840,
+                    "height": 2836,
+                    "title_translations": {
+                        "zh-CN": "耶伦的泥炭沼",
+                        "zh-TW": "耶倫的泥炭沼"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00975",
+                    "title": "View over the Sea from Ogna, Jæren",
+                    "artist": "Kitty Kielland",
+                    "year": "1878",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00975%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00975",
+                    "width": 3840,
+                    "height": 2346,
+                    "title_translations": {
+                        "zh-CN": "从耶伦奥格纳眺望大海",
+                        "zh-TW": "從耶倫奧格納眺望大海"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00299",
+                    "title": "Street in Kragerø",
+                    "artist": "Frits Thaulow",
+                    "year": "1882",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00299_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00299",
+                    "width": 3840,
+                    "height": 2796,
+                    "title_translations": {
+                        "zh-CN": "克拉格勒的街道",
+                        "zh-TW": "克拉格勒的街道"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01137",
+                    "title": "Winter in Vestre Aker",
+                    "artist": "Frits Thaulow",
+                    "year": "1887",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01137%20PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01137",
+                    "width": 3840,
+                    "height": 2356,
+                    "title_translations": {
+                        "zh-CN": "西阿克尔的冬天",
+                        "zh-TW": "西阿克爾的冬天"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00724",
+                    "title": "River in Northern France",
+                    "artist": "Frits Thaulow",
+                    "year": "c. 1898",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/116072.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00724",
+                    "width": 3840,
+                    "height": 3212,
+                    "title_translations": {
+                        "zh-CN": "法国北部的河流",
+                        "zh-TW": "法國北部的河流"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NMK.2022.0079",
+                    "title": "Winter, the Akerselva",
+                    "artist": "Frits Thaulow",
+                    "year": "c. 1897",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NMK.2022.0079%20Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NMK.2022.0079",
+                    "width": 3840,
+                    "height": 3334,
+                    "title_translations": {
+                        "zh-CN": "冬日的阿克尔河",
+                        "zh-TW": "冬日的阿克爾河"
+                    },
+                    "credit": "Foto: Andreas Harvik / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00737",
+                    "title": "Red Church Wall in Venice",
+                    "artist": "Frits Thaulow",
+                    "year": "1897 or 1899",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00737%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00737",
+                    "width": 3840,
+                    "height": 3157,
+                    "title_translations": {
+                        "zh-CN": "威尼斯的红色教堂墙",
+                        "zh-TW": "威尼斯的紅色教堂牆"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00825",
+                    "title": "At the Farm, Ulvin",
+                    "artist": "Gerhard Munthe",
+                    "year": "1889",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/157906.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00825",
+                    "width": 3840,
+                    "height": 3130,
+                    "title_translations": {
+                        "zh-CN": "乌尔文农庄",
+                        "zh-TW": "烏爾文農莊"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00831",
+                    "title": "Birch Trees in Autumn",
+                    "artist": "Gerhard Munthe",
+                    "year": "1880",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00831%20Publisering%2020240405.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00831",
+                    "width": 3840,
+                    "height": 2798,
+                    "title_translations": {
+                        "zh-CN": "秋日桦树",
+                        "zh-TW": "秋日樺樹"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01538",
+                    "title": "View from Bærum",
+                    "artist": "Gerhard Munthe",
+                    "year": "1886",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01538%20Publisering%2020240310.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01538",
+                    "width": 3840,
+                    "height": 2655,
+                    "title_translations": {
+                        "zh-CN": "从拜鲁姆眺望",
+                        "zh-TW": "從拜魯姆眺望"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02291",
+                    "title": "The Apple Tree",
+                    "artist": "Gerhard Munthe",
+                    "year": "1887",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/117052.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02291",
+                    "width": 3132,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "苹果树",
+                        "zh-TW": "蘋果樹"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02366",
+                    "title": "Green Fields",
+                    "artist": "Erik Werenskiold",
+                    "year": "1881",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02366%20Publisering%20%2020260512.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02366",
+                    "width": 3840,
+                    "height": 2905,
+                    "title_translations": {
+                        "zh-CN": "绿色田野",
+                        "zh-TW": "綠色田野"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00904",
+                    "title": "Summer Evening at Kviteseid",
+                    "artist": "Erik Werenskiold",
+                    "year": "1893",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00904%20PUBLISERING%2020240605.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00904",
+                    "width": 3840,
+                    "height": 3080,
+                    "title_translations": {
+                        "zh-CN": "克维特塞德的夏日傍晚",
+                        "zh-TW": "克維特塞德的夏日傍晚"
+                    },
+                    "credit": "Foto: Annar Bjørgli / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00525",
+                    "title": "Summer Night",
+                    "artist": "Harald Sohlberg",
+                    "year": "1899",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/144175.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00525",
+                    "width": 3840,
+                    "height": 3235,
+                    "title_translations": {
+                        "zh-CN": "夏夜",
+                        "zh-TW": "夏夜"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00882",
+                    "title": "Street in Røros in Winter",
+                    "artist": "Harald Sohlberg",
+                    "year": "1903",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/155645.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00882",
+                    "width": 3840,
+                    "height": 2548,
+                    "title_translations": {
+                        "zh-CN": "冬日的勒罗斯街道",
+                        "zh-TW": "冬日的勒羅斯街道"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02072",
+                    "title": "Courtyard in Slush at Røros",
+                    "artist": "Harald Sohlberg",
+                    "year": "1905",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/150033.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02072",
+                    "width": 3840,
+                    "height": 3311,
+                    "title_translations": {
+                        "zh-CN": "勒罗斯融雪的庭院",
+                        "zh-TW": "勒羅斯融雪的庭院"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.04322",
+                    "title": "Afternoon Sun",
+                    "artist": "Harald Sohlberg",
+                    "year": "1895",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.04322%20Publisering%2020240220.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04322",
+                    "width": 3840,
+                    "height": 3058,
+                    "title_translations": {
+                        "zh-CN": "午后阳光",
+                        "zh-TW": "午後陽光"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NMK.2021.0434",
+                    "title": "Winter on the Balcony",
+                    "artist": "Harald Sohlberg",
+                    "year": "1899",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NMK.2021.0434%20Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NMK.2021.0434",
+                    "width": 3840,
+                    "height": 2878,
+                    "title_translations": {
+                        "zh-CN": "阳台上的冬天",
+                        "zh-TW": "陽臺上的冬天"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02096",
+                    "title": "Autumn Rain in the Mountain Valley",
+                    "artist": "Nikolai Astrup",
+                    "year": "1899–1900",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02096%20%2020250203.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02096",
+                    "width": 3840,
+                    "height": 2523,
+                    "title_translations": {
+                        "zh-CN": "山谷秋雨",
+                        "zh-TW": "山谷秋雨"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02190",
+                    "title": "Landscape in Moonlight",
+                    "artist": "Nikolai Astrup",
+                    "year": "1907",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02190%20%2020250128.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02190",
+                    "width": 3840,
+                    "height": 2667,
+                    "title_translations": {
+                        "zh-CN": "月光风景",
+                        "zh-TW": "月光風景"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02743",
+                    "title": "The White Horse in Spring",
+                    "artist": "Nikolai Astrup",
+                    "year": "c. 1914–1915",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02743_Fkons.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02743",
+                    "width": 3840,
+                    "height": 3281,
+                    "title_translations": {
+                        "zh-CN": "春天的白马",
+                        "zh-TW": "春天的白馬"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.03609",
+                    "title": "Bonfire celebrating Midsummer Night",
+                    "artist": "Nikolai Astrup",
+                    "year": "1912 and 1926",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.03609_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.03609",
+                    "width": 3840,
+                    "height": 3258,
+                    "title_translations": {
+                        "zh-CN": "仲夏夜篝火",
+                        "zh-TW": "仲夏夜篝火"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00855",
+                    "title": "Snow",
+                    "artist": "Christian Skredsvig",
+                    "year": "1901",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00855%2020240926.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00855",
+                    "width": 3840,
+                    "height": 2912,
+                    "title_translations": {
+                        "zh-CN": "雪",
+                        "zh-TW": "雪"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00335",
+                    "title": "The Poet Vinje's Home Plassen in Telemark",
+                    "artist": "Christian Skredsvig",
+                    "year": "1887",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00335%20Publisering%2020240122.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00335",
+                    "width": 3840,
+                    "height": 3229,
+                    "title_translations": {
+                        "zh-CN": "诗人温耶在泰勒马克的故居",
+                        "zh-TW": "詩人溫耶在泰勒馬克的故居"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00506",
+                    "title": "Gathering Storm, Telemark",
+                    "artist": "Halfdan Egedius",
+                    "year": "1896",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/152996.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00506",
+                    "width": 3840,
+                    "height": 2988,
+                    "title_translations": {
+                        "zh-CN": "泰勒马克风雨欲来",
+                        "zh-TW": "泰勒馬克風雨欲來"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00661",
+                    "title": "From Juvrestolen, Telemark",
+                    "artist": "Halfdan Egedius",
+                    "year": "1895",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/109017.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00661",
+                    "width": 3000,
+                    "height": 1834,
+                    "title_translations": {
+                        "zh-CN": "泰勒马克尤夫勒斯托伦",
+                        "zh-TW": "泰勒馬克尤夫勒斯托倫"
+                    },
+                    "credit": "Foto: Frode Larsen / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00595",
+                    "title": "From Kviteseid in Telemark",
+                    "artist": "Thorvald Erichsen",
+                    "year": "1900",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/155640.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00595",
+                    "width": 3840,
+                    "height": 2944,
+                    "title_translations": {
+                        "zh-CN": "泰勒马克的克维特塞德",
+                        "zh-TW": "泰勒馬克的克維特塞德"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02331",
+                    "title": "The Valley in Sunshine",
+                    "artist": "Thorvald Erichsen",
+                    "year": "1907",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02331%20Publisering%20%2020261102.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02331",
+                    "width": 3840,
+                    "height": 3430,
+                    "title_translations": {
+                        "zh-CN": "阳光下的山谷",
+                        "zh-TW": "陽光下的山谷"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                }
+            ]
+        },
+        {
+            "key": "nm_everyday",
+            "name": "Norwegian Life",
+            "name_translations": {
+                "de": "Norwegisches Leben",
+                "es": "Vida noruega",
+                "fr": "Vie norvégienne",
+                "it": "Vita norvegese",
+                "ja": "ノルウェーの暮らし",
+                "pt": "Vida norueguesa",
+                "ru": "Норвежская жизнь",
+                "uk": "Норвезьке життя",
+                "zh-CN": "挪威生活",
+                "zh-TW": "挪威生活"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "NG.M.00967",
+                    "title": "Look Ahead, Bergen Harbour",
+                    "artist": "Christian Krohg",
+                    "year": "1884",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00967%20Publisering%20%2020250213.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00967",
+                    "width": 3840,
+                    "height": 2749,
+                    "title_translations": {
+                        "zh-CN": "瞭望，卑尔根港",
+                        "zh-TW": "瞭望，卑爾根港"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00991",
+                    "title": "Helm a-Lee!",
+                    "artist": "Christian Krohg",
+                    "year": "1882",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00991%20Publisering%2020241008.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00991",
+                    "width": 3840,
+                    "height": 3125,
+                    "title_translations": {
+                        "zh-CN": "转舵！",
+                        "zh-TW": "轉舵！"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01594",
+                    "title": "North Wind",
+                    "artist": "Christian Krohg",
+                    "year": "1887",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01594%201%20%2020250225.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01594",
+                    "width": 3840,
+                    "height": 3091,
+                    "title_translations": {
+                        "zh-CN": "北风",
+                        "zh-TW": "北風"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.04385",
+                    "title": "Interior from Brøndum Hotel, Skagen",
+                    "artist": "Christian Krohg",
+                    "year": "1888",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.04385%20Publisering%20%2020260227.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04385",
+                    "width": 3840,
+                    "height": 3219,
+                    "title_translations": {
+                        "zh-CN": "斯卡恩布伦杜姆旅馆室内",
+                        "zh-TW": "斯卡恩布倫杜姆旅館室內"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00430",
+                    "title": "Dance in Setesdal",
+                    "artist": "Gustav Wentzel",
+                    "year": "1891",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/160439.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00430",
+                    "width": 3840,
+                    "height": 2895,
+                    "title_translations": {
+                        "zh-CN": "塞特斯达尔的舞蹈",
+                        "zh-TW": "塞特斯達爾的舞蹈"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00610",
+                    "title": "Breakfast I: The Artist's Mother and Brother",
+                    "artist": "Gustav Wentzel",
+                    "year": "1882",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/148210.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00610",
+                    "width": 3840,
+                    "height": 2820,
+                    "title_translations": {
+                        "zh-CN": "早餐（画家的母亲和弟弟）",
+                        "zh-TW": "早餐（畫家的母親和弟弟）"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.04330",
+                    "title": "Chess Players",
+                    "artist": "Gustav Wentzel",
+                    "year": "1886",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/154147.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04330",
+                    "width": 3065,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "下棋的人",
+                        "zh-TW": "下棋的人"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00356",
+                    "title": "Chez moi",
+                    "artist": "Harriet Backer",
+                    "year": "1887",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00356%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00356",
+                    "width": 3840,
+                    "height": 3366,
+                    "title_translations": {
+                        "zh-CN": "我的家",
+                        "zh-TW": "我的家"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00489",
+                    "title": "Card Players",
+                    "artist": "Harriet Backer",
+                    "year": "1897",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00489%20Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00489",
+                    "width": 3840,
+                    "height": 3081,
+                    "title_translations": {
+                        "zh-CN": "玩纸牌的人",
+                        "zh-TW": "玩紙牌的人"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00905",
+                    "title": "Holy Communion in Stange Church",
+                    "artist": "Harriet Backer",
+                    "year": "1903",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00905%20Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00905",
+                    "width": 3840,
+                    "height": 2939,
+                    "title_translations": {
+                        "zh-CN": "斯坦格教堂的圣餐",
+                        "zh-TW": "斯坦格教堂的聖餐"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01049",
+                    "title": "Music, Interior from Kristiania",
+                    "artist": "Harriet Backer",
+                    "year": "1890",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01049%20Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01049",
+                    "width": 3840,
+                    "height": 3154,
+                    "title_translations": {
+                        "zh-CN": "音乐，克里斯蒂安尼亚的室内",
+                        "zh-TW": "音樂，克里斯蒂安尼亞的室內"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01050",
+                    "title": "At the Piano",
+                    "artist": "Harriet Backer",
+                    "year": "1894",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01050%20Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01050",
+                    "width": 3840,
+                    "height": 3105,
+                    "title_translations": {
+                        "zh-CN": "钢琴前",
+                        "zh-TW": "鋼琴前"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02465",
+                    "title": "Christening in Tanum Church",
+                    "artist": "Harriet Backer",
+                    "year": "1892",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02465%20Stor.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02465",
+                    "width": 3840,
+                    "height": 2962,
+                    "title_translations": {
+                        "zh-CN": "塔努姆教堂的洗礼",
+                        "zh-TW": "塔努姆教堂的洗禮"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.04439",
+                    "title": "Washing Day, Brittany",
+                    "artist": "Kitty Kielland",
+                    "year": "1882",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.04439%2020240425.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04439",
+                    "width": 3840,
+                    "height": 3327,
+                    "title_translations": {
+                        "zh-CN": "布列塔尼的洗衣日",
+                        "zh-TW": "布列塔尼的洗衣日"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00353",
+                    "title": "The Sisters",
+                    "artist": "Hans Heyerdahl",
+                    "year": "1887",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00353%20Publisering%20%2020260526.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00353",
+                    "width": 3840,
+                    "height": 3119,
+                    "title_translations": {
+                        "zh-CN": "姐妹",
+                        "zh-TW": "姐妹"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01937",
+                    "title": "At the Window",
+                    "artist": "Hans Heyerdahl",
+                    "year": "1881",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/153561.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01937",
+                    "width": 3081,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "窗前",
+                        "zh-TW": "窗前"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00488",
+                    "title": "The Twelve Wild Ducks",
+                    "artist": "Theodor Kittelsen",
+                    "year": "1897",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/151295.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00488",
+                    "width": 3840,
+                    "height": 2883,
+                    "title_translations": {
+                        "zh-CN": "十二只野鸭",
+                        "zh-TW": "十二隻野鴨"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00545",
+                    "title": "The Ash Lad",
+                    "artist": "Theodor Kittelsen",
+                    "year": "1900",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/149087.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00545",
+                    "width": 3840,
+                    "height": 2534,
+                    "title_translations": {
+                        "zh-CN": "灰小子",
+                        "zh-TW": "灰小子"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00550",
+                    "title": "The Ash Lad and the Troll",
+                    "artist": "Theodor Kittelsen",
+                    "year": "1900",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00550%20Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00550",
+                    "width": 3840,
+                    "height": 2551,
+                    "title_translations": {
+                        "zh-CN": "灰小子与巨魔",
+                        "zh-TW": "灰小子與巨魔"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00553",
+                    "title": "The Ash Lad and the Golden Bird",
+                    "artist": "Theodor Kittelsen",
+                    "year": "1900",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00553%20Publisdering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00553",
+                    "width": 3840,
+                    "height": 2522,
+                    "title_translations": {
+                        "zh-CN": "灰小子与金鸟",
+                        "zh-TW": "灰小子與金鳥"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00662",
+                    "title": "Play and Dance",
+                    "artist": "Halfdan Egedius",
+                    "year": "1896",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00662_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00662",
+                    "width": 3840,
+                    "height": 3326,
+                    "title_translations": {
+                        "zh-CN": "游戏与舞蹈",
+                        "zh-TW": "遊戲與舞蹈"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00887",
+                    "title": "Summer Dresses, Interior from Seljord",
+                    "artist": "Thorvald Erichsen",
+                    "year": "1905",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00887%20PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00887",
+                    "width": 3813,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "夏裙，塞尔约尔的室内",
+                        "zh-TW": "夏裙，塞爾約爾的室內"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00186",
+                    "title": "Old Age Solitude",
+                    "artist": "Adolph Tidemand",
+                    "year": "1849",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00186_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00186",
+                    "width": 3840,
+                    "height": 3198,
+                    "title_translations": {
+                        "zh-CN": "孤独的晚年",
+                        "zh-TW": "孤獨的晚年"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00364",
+                    "title": "Service in a Norwegian Country Church",
+                    "artist": "Adolph Tidemand",
+                    "year": "1845",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00364_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00364",
+                    "width": 3840,
+                    "height": 3375,
+                    "title_translations": {
+                        "zh-CN": "挪威乡村教堂的礼拜",
+                        "zh-TW": "挪威鄉村教堂的禮拜"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00640",
+                    "title": "The Return of the Bear Hunter",
+                    "artist": "Adolph Tidemand",
+                    "year": "1862",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00640_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00640",
+                    "width": 3840,
+                    "height": 3166,
+                    "title_translations": {
+                        "zh-CN": "猎熊人归来",
+                        "zh-TW": "獵熊人歸來"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00302-081",
+                    "title": "Funeral Feast",
+                    "artist": "Adolph Tidemand",
+                    "year": "c. 1854",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00302-081%20Publisering%20%2020260128.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00302-081",
+                    "width": 3840,
+                    "height": 2887,
+                    "title_translations": {
+                        "zh-CN": "葬礼宴",
+                        "zh-TW": "葬禮宴"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.04419",
+                    "title": "Low Church Devotion",
+                    "artist": "Adolph Tidemand",
+                    "year": "1848",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113287.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04419",
+                    "width": 3840,
+                    "height": 3045,
+                    "title_translations": {
+                        "zh-CN": "平信徒礼拜",
+                        "zh-TW": "平信徒禮拜"
+                    },
+                    "credit": "Foto: Jacques Lathion / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00302-075",
+                    "title": "Woman at the Loom, Gulsvik",
+                    "artist": "Adolph Tidemand",
+                    "year": "1874",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00302-075_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00302-075",
+                    "width": 3840,
+                    "height": 3056,
+                    "title_translations": {
+                        "zh-CN": "古尔斯维克的织布女",
+                        "zh-TW": "古爾斯維克的織布女"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                }
+            ]
+        },
+        {
+            "key": "nm_international",
+            "name": "International Masters",
+            "name_translations": {
+                "de": "Internationale Meister",
+                "es": "Maestros internacionales",
+                "fr": "Maîtres internationaux",
+                "it": "Maestri internazionali",
+                "ja": "海外の巨匠",
+                "pt": "Mestres internacionais",
+                "ru": "Зарубежные мастера",
+                "uk": "Зарубіжні майстри",
+                "zh-CN": "国际名家",
+                "zh-TW": "國際名家"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "NG.M.02128",
+                    "title": "Young Woman",
+                    "artist": "Amedeo Modigliani",
+                    "year": "1918",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113354.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02128",
+                    "width": 2632,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "年轻女子",
+                        "zh-TW": "年輕女子"
+                    },
+                    "credit": "Foto: Dag Andre Ivarsøy / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01544",
+                    "title": "On the Banks of the Seine at Bougival",
+                    "artist": "Berthe Morisot",
+                    "year": "1883",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113307.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01544",
+                    "width": 3200,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "布吉瓦尔的塞纳河畔",
+                        "zh-TW": "布吉瓦爾的塞納河畔"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01290",
+                    "title": "Springtime on the Île de la Grande Jatte",
+                    "artist": "Claude Monet",
+                    "year": "1878",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113329.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01290",
+                    "width": 3840,
+                    "height": 3103,
+                    "title_translations": {
+                        "zh-CN": "大碗岛的春天",
+                        "zh-TW": "大碗島的春天"
+                    },
+                    "credit": "Foto: Anne Hansteen Jarre / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NMK.DEP.2019.0010",
+                    "title": "Mount Kolsås",
+                    "artist": "Claude Monet",
+                    "year": "1895",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NMK.DEP.2019.0010_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NMK.DEP.2019.0010",
+                    "width": 3840,
+                    "height": 2492,
+                    "title_translations": {
+                        "zh-CN": "科尔索斯山",
+                        "zh-TW": "科爾索斯山"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01170",
+                    "title": "Woman with a Dog",
+                    "artist": "Edgar Degas",
+                    "year": "1875–1880",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/128307.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01170",
+                    "width": 3840,
+                    "height": 3181,
+                    "title_translations": {
+                        "zh-CN": "牵狗的女人",
+                        "zh-TW": "牽狗的女人"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01165",
+                    "title": "Landscape from Jura",
+                    "artist": "Gustave Courbet",
+                    "year": "1868",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/53179.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01165",
+                    "width": 3000,
+                    "height": 2412,
+                    "title_translations": {
+                        "zh-CN": "汝拉风景",
+                        "zh-TW": "汝拉風景"
+                    },
+                    "credit": "Foto: Dag Andre Ivarsøy / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02170",
+                    "title": "The Fisherman",
+                    "artist": "Gustave Courbet",
+                    "year": "1862–1877",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/92007.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02170",
+                    "width": 3000,
+                    "height": 2377,
+                    "title_translations": {
+                        "zh-CN": "渔夫",
+                        "zh-TW": "漁夫"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.03059",
+                    "title": "A Brook in the Forest, Jura",
+                    "artist": "Gustave Courbet",
+                    "year": "1872",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113313.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.03059",
+                    "width": 3840,
+                    "height": 3124,
+                    "title_translations": {
+                        "zh-CN": "汝拉森林中的小溪",
+                        "zh-TW": "汝拉森林中的小溪"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01160",
+                    "title": "Albert Marquet",
+                    "artist": "Henri Matisse",
+                    "year": "c. 1905",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/54873.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01160",
+                    "width": 2241,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "阿尔贝·马尔凯",
+                        "zh-TW": "阿爾貝·馬爾凱"
+                    },
+                    "credit": "Foto: Anne Hansteen / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00770",
+                    "title": "Basket of Flowers",
+                    "artist": "Paul Gauguin",
+                    "year": "1884",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/54764.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00770",
+                    "width": 3000,
+                    "height": 2128,
+                    "title_translations": {
+                        "zh-CN": "花篮",
+                        "zh-TW": "花籃"
+                    },
+                    "credit": "Foto: Jacques Lathion / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00771",
+                    "title": "Mette Gauguin in Evening Dress",
+                    "artist": "Paul Gauguin",
+                    "year": "1884",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00771_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00771",
+                    "width": 3194,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "穿晚礼服的梅特·高更",
+                        "zh-TW": "穿晚禮服的梅特·高更"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01006",
+                    "title": "Landscape from Brittany",
+                    "artist": "Paul Gauguin",
+                    "year": "1889",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/149271.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01006",
+                    "width": 3061,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "布列塔尼风景",
+                        "zh-TW": "布列塔尼風景"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01153",
+                    "title": "Flowers, Still Life",
+                    "artist": "Paul Gauguin",
+                    "year": "1881",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/133817.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01153",
+                    "width": 3840,
+                    "height": 3090,
+                    "title_translations": {
+                        "zh-CN": "花卉静物",
+                        "zh-TW": "花卉靜物"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01167",
+                    "title": "Still Life",
+                    "artist": "Paul Gauguin",
+                    "year": "1899",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01167%20Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01167",
+                    "width": 3840,
+                    "height": 3182,
+                    "title_translations": {
+                        "zh-CN": "静物",
+                        "zh-TW": "靜物"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00943",
+                    "title": "Self-Portrait",
+                    "artist": "Vincent van Gogh",
+                    "year": "1889",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00943%20Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00943",
+                    "width": 3372,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "自画像",
+                        "zh-TW": "自畫像"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01286",
+                    "title": "Madame Manet in the Conservatory",
+                    "artist": "Édouard Manet",
+                    "year": "1879",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113302.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01286",
+                    "width": 3840,
+                    "height": 3088,
+                    "title_translations": {
+                        "zh-CN": "温室里的马奈夫人",
+                        "zh-TW": "溫室裡的馬奈夫人"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01293",
+                    "title": "View of the 1867 Exposition Universelle",
+                    "artist": "Édouard Manet",
+                    "year": "1867",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01293%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01293",
+                    "width": 3840,
+                    "height": 2124,
+                    "title_translations": {
+                        "zh-CN": "1867 年世界博览会全景",
+                        "zh-TW": "1867 年世界博覽會全景"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                }
+            ]
+        },
+        {
+            "key": "nm_artistic_nudes",
+            "name": "Artistic Nudes",
+            "name_translations": {
+                "de": "Künstlerische Akte",
+                "es": "Desnudos Artísticos",
+                "fr": "Nus Artistiques",
+                "it": "Nudi Artistici",
+                "ja": "芸術的なヌード",
+                "pt": "Nus Artísticos",
+                "ru": "Художественные Ню",
+                "uk": "Художні ню",
+                "zh-CN": "艺术裸体",
+                "zh-TW": "藝術裸體"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "NG.M.00841",
+                    "title": "Madonna",
+                    "artist": "Edvard Munch",
+                    "year": "1894",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00841%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00841",
+                    "width": 2987,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "麦当娜",
+                        "zh-TW": "瑪丹娜"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00843",
+                    "title": "Young Woman Washing Herself",
+                    "artist": "Edvard Munch",
+                    "year": "1896",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00843%20Xpola%20%2020260929.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00843",
+                    "width": 3051,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "沐浴的年轻女子",
+                        "zh-TW": "沐浴的年輕女子"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01159",
+                    "title": "Midsummer",
+                    "artist": "Edvard Munch",
+                    "year": "1915",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/157508.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01159",
+                    "width": 3840,
+                    "height": 3832,
+                    "title_translations": {
+                        "zh-CN": "仲夏",
+                        "zh-TW": "仲夏"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01699",
+                    "title": "Bathing Man",
+                    "artist": "Edvard Munch",
+                    "year": "1918",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/115722.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01699",
+                    "width": 2623,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "沐浴的男人",
+                        "zh-TW": "沐浴的男人"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01868",
+                    "title": "Two Nudes",
+                    "artist": "Edvard Munch",
+                    "year": "1902–1903",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01868_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01868",
+                    "width": 3840,
+                    "height": 2601,
+                    "title_translations": {
+                        "zh-CN": "两个裸体",
+                        "zh-TW": "兩個裸體"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02816",
+                    "title": "Parisian Model",
+                    "artist": "Edvard Munch",
+                    "year": "1896",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02816%20%2020260928.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02816",
+                    "width": 2885,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "巴黎模特",
+                        "zh-TW": "巴黎模特"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02818",
+                    "title": "Seated Nude",
+                    "artist": "Edvard Munch",
+                    "year": "1913",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02818_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02818",
+                    "width": 2712,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "坐着的裸女",
+                        "zh-TW": "坐著的裸女"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00808",
+                    "title": "The Day After",
+                    "artist": "Edvard Munch",
+                    "year": "1894",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00808_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00808",
+                    "width": 3840,
+                    "height": 2892,
+                    "title_translations": {
+                        "zh-CN": "翌日",
+                        "zh-TW": "翌日"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00848",
+                    "title": "Nocturne",
+                    "artist": "Eilif Peterssen",
+                    "year": "1887",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.00848_PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00848",
+                    "width": 3840,
+                    "height": 3817,
+                    "title_translations": {
+                        "zh-CN": "夜曲",
+                        "zh-TW": "夜曲"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.00723",
+                    "title": "Wood Nymph",
+                    "artist": "Hans Heyerdahl",
+                    "year": "1889",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/36758.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00723",
+                    "width": 1973,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "林中仙女",
+                        "zh-TW": "林中仙女"
+                    },
+                    "credit": "Foto: Jacques Lathion / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01283",
+                    "title": "Female Nude",
+                    "artist": "Hans Heyerdahl",
+                    "year": "1879",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01283-Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01283",
+                    "width": 1791,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "女性裸体",
+                        "zh-TW": "女性裸體"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02207",
+                    "title": "The Expulsion from Paradise",
+                    "artist": "Hans Heyerdahl",
+                    "year": "1877",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02207%20PUBLISERING.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02207",
+                    "width": 2735,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "逐出乐园",
+                        "zh-TW": "逐出樂園"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01166",
+                    "title": "After the Bath",
+                    "artist": "Auguste Renoir",
+                    "year": "1883",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01166%20Publisering.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01166",
+                    "width": 3457,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "浴后",
+                        "zh-TW": "浴後"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01644",
+                    "title": "Bathing Women",
+                    "artist": "Auguste Renoir",
+                    "year": "1916",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/124683.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01644",
+                    "width": 3068,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "沐浴的女人",
+                        "zh-TW": "沐浴的女人"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01292",
+                    "title": "Morning Toilet",
+                    "artist": "Edgar Degas",
+                    "year": "1890s",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/113303.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01292",
+                    "width": 3840,
+                    "height": 3610,
+                    "title_translations": {
+                        "zh-CN": "晨妆",
+                        "zh-TW": "晨妝"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.02244",
+                    "title": "Woman Putting on Her Stockings",
+                    "artist": "Edgar Degas",
+                    "year": "c. 1883",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.02244%20Publisering%2020231206.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02244",
+                    "width": 2895,
+                    "height": 3840,
+                    "title_translations": {
+                        "zh-CN": "穿袜子的女人",
+                        "zh-TW": "穿襪子的女人"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                },
+                {
+                    "id": "NG.M.01182",
+                    "title": "Surprised Nymph",
+                    "artist": "Édouard Manet",
+                    "year": "c. 1861",
+                    "image_url": "https://ms01.nasjonalmuseet.no/iip/?iiif=/tif/NG.M.01182%20GP.tif/full/!3840,3840/0/default.jpg",
+                    "view_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01182",
+                    "width": 3840,
+                    "height": 2924,
+                    "title_translations": {
+                        "zh-CN": "受惊的宁芙",
+                        "zh-TW": "受驚的寧芙"
+                    },
+                    "credit": "Foto: Børre Høstland / Nasjonalmuseet · CC BY 4.0"
+                }
+            ]
+        }
+    ]
+}

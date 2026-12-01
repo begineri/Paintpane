@@ -97,6 +97,7 @@ func GenerateGalleryForProvider(ctx context.Context, prov provider.ImageProvider
 			items[index].TitleTranslations = thumb.TitleTranslations
 			items[index].Artist = thumb.Artist
 			items[index].Year = thumb.Year
+			items[index].Credit = thumb.Credit
 
 			req, err := http.NewRequestWithContext(ctx, "GET", thumb.URL, nil)
 			if err != nil {
@@ -203,7 +204,12 @@ func GenerateGalleryForProvider(ctx context.Context, prov provider.ImageProvider
 
 	packedItems, wallAspect := gallery.PackSalon(validItems)
 
-	htmlContent, err := gallery.GenerateHTML(entry.Name, entry.NameTranslations, packedItems, wallAspect, false)
+	var licence *gallery.Licence
+	if lp, ok := prov.(provider.PreviewLicenceProvider); ok {
+		text, url := lp.PreviewLicence()
+		licence = &gallery.Licence{Text: text, URL: url}
+	}
+	htmlContent, err := gallery.GenerateHTMLWithLicence(entry.Name, entry.NameTranslations, packedItems, wallAspect, false, licence)
 	if err != nil {
 		return fmt.Errorf("failed to generate HTML for %s: %w", entry.Name, err)
 	}

@@ -31,6 +31,21 @@ Copyright (C) 2018 Fyne.io developers, licensed under the BSD 3-Clause License i
 [third_party/fyne/LICENSE](third_party/fyne/LICENSE). That notice also applies to the binaries
 built from this repository.
 
+## Museum images in the preview pages
+
+The preview pages built into Paintpane (`asset/galleries/`) carry small, resized copies of museum
+photographs. Most collections are public domain or CC0. Where a museum's licence asks for credit
+(the National Palace Museum, ColBase, the National Museum of Norway), each page names the licence
+at the end, and the Norwegian and Munich pages also credit every work under it.
+
+The photographs of the **Bayerische Staatsgemäldesammlungen** (Bavarian State Painting
+Collections, Munich), used in `asset/galleries/pinakothek/`, are licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), © Bayerische
+Staatsgemäldesammlungen. The resized thumbnails are adaptations of them and are offered under
+CC BY-SA 4.0 as well; the PolyForm Noncommercial licence of Paintpane does not apply to them.
+
+The museums do not endorse Paintpane.
+
 ## Fonts
 
 Paintpane bundles a subset of **Noto Sans SC** (Regular and Bold), Copyright © 2014-2021 Adobe

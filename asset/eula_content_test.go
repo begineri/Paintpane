@@ -66,3 +66,38 @@ func TestEULAChineseMatchesEnglish(t *testing.T) {
 	assert.Contains(t, zh, npmCreditZh)
 	assert.Contains(t, zh, "以英文版")
 }
+
+// ColBase's terms require the source and a note that the images are edited (section 2.7, F2).
+func TestEULAColBaseCredit(t *testing.T) {
+	for _, name := range []string{"eula.txt", "eula.zh.txt"} {
+		text, err := NewManager().GetText(name)
+		require.NoError(t, err, name)
+		assert.Contains(t, text, "### 2.7 ", name)
+		assert.Contains(t, text, "出典：ColBase（https://colbase.nich.go.jp/）", name)
+	}
+}
+
+// The National Museum of Norway's photographs are CC BY 4.0, so section 2.8 names the licence and
+// how works are credited (F2).
+func TestEULANasjonalmuseetCredit(t *testing.T) {
+	for _, name := range []string{"eula.txt", "eula.zh.txt"} {
+		text, err := NewManager().GetText(name)
+		require.NoError(t, err, name)
+		assert.Contains(t, text, "### 2.8 ", name)
+		assert.Contains(t, text, "Nasjonalmuseet", name)
+		assert.Contains(t, text, "https://creativecommons.org/licenses/by/4.0/", name)
+	}
+}
+
+// The Munich photographs are CC BY-SA 4.0, so section 2.9 names the licence, the credit and that
+// the thumbnails stay CC BY-SA (F2, batch 3 Q2).
+func TestEULAPinakothekShareAlike(t *testing.T) {
+	for _, name := range []string{"eula.txt", "eula.zh.txt"} {
+		text, err := NewManager().GetText(name)
+		require.NoError(t, err, name)
+		assert.Contains(t, text, "### 2.9 ", name)
+		assert.Contains(t, text, "© Bayerische Staatsgemäldesammlungen", name)
+		assert.Contains(t, text, "https://creativecommons.org/licenses/by-sa/4.0/", name)
+		assert.Contains(t, text, "PolyForm", name)
+	}
+}

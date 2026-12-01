@@ -369,24 +369,8 @@ func (mc *MonitorController) next(manual bool) {
 	mc.State.WaitingForImages = false
 	mc.State.ManualRecovery = false
 
-	// 3. Reconcile Shuffle with Bucket
-	// Incremental strategy: when the pool grows, scatter new images into the
-	// unplayed portion of the deck. This prevents provider clustering when
-	// images arrive in same-provider bursts. Full rebuilds only happen on
-	// deck exhaustion or pool shrinkage.
-	if deckHasStaleIDs(mc.State.ShuffleIDs, bucketIDs) {
-		// Invalidation can leave a deck the same size as the bucket but holding different images.
-		log.Debugf("[Monitor %d] Shuffle rebuild: deck has images no longer in the bucket.", mc.ID)
-		mc.rebuildShuffle(bucketIDs)
-	} else if len(mc.State.ShuffleIDs) != len(bucketIDs) {
-		if len(bucketIDs) > len(mc.State.ShuffleIDs) && len(mc.State.ShuffleIDs) > 0 {
-			mc.growShuffle(bucketIDs)
-		} else {
-			// Pool shrank or was empty — full rebuild
-			log.Debugf("[Monitor %d] Shuffle full rebuild (Bucket: %d, Current: %d).", mc.ID, len(bucketIDs), len(mc.State.ShuffleIDs))
-			mc.rebuildShuffle(bucketIDs)
-		}
-	}
+	// 3. Reconcile Shuffle with Bucket, keeping the images already shown where they are.
+	mc.reconcileShuffle(bucketIDs)
 	mc.pendingUpdate = false // Always consume the pending update
 
 	// 4. Pick Next (with Skip/Retry Logic for Blocked/Missing images)
@@ -420,6 +404,16 @@ func (mc *MonitorController) next(manual bool) {
 				continue
 			}
 
+			switch mc.applyImage(img) {
+			case applyMissing:
+				// Its file is gone (applyImage dropped the stale copy and asked for a fetch). Showing
+				// nothing would make this Next do nothing; go on to the next image.
+				continue
+			case applyFailed:
+				// Windows refused it and the desktop is unchanged; another image would fail the same way.
+				return
+			}
+
 			mc.State.CurrentID = nextID
 			mc.State.History = append(mc.State.History, nextID)
 
@@ -427,8 +421,6 @@ func (mc *MonitorController) next(manual bool) {
 			if len(mc.State.History) > 100 {
 				mc.State.History = mc.State.History[1:]
 			}
-
-			mc.applyImage(img)
 			return // Successfully found and applied an image
 		} else {
 			log.Debugf("[Monitor %d] Skipping image missing from store (likely recently deleted): %s", mc.ID, nextID)
@@ -444,18 +436,66 @@ func (mc *MonitorController) next(manual bool) {
 	mc.State.ManualRecovery = manual
 }
 
-// deckHasStaleIDs reports whether the shuffle deck holds an ID that is not in the bucket.
-func deckHasStaleIDs(deck, bucket []string) bool {
-	inBucket := make(map[string]bool, len(bucket))
-	for _, id := range bucket {
+// reconcileShuffle brings the deck in line with the bucket without starting it over. Images that
+// left the bucket (evicted at the cache limit, blocked, hidden, their file gone) are dropped, the
+// images already shown keep their order, and new images are scattered among the ones not shown
+// yet. Starting the deck over brought back pictures shown minutes ago. Only an empty deck is
+// built afresh; a used-up deck is reshuffled in next().
+func (mc *MonitorController) reconcileShuffle(bucketIDs []string) {
+	if len(mc.State.ShuffleIDs) == 0 {
+		if len(bucketIDs) > 0 {
+			log.Debugf("[Monitor %d] Shuffle full rebuild (Bucket: %d).", mc.ID, len(bucketIDs))
+		}
+		mc.rebuildShuffle(bucketIDs)
+		return
+	}
+	inBucket := make(map[string]bool, len(bucketIDs))
+	for _, id := range bucketIDs {
 		inBucket[id] = true
 	}
-	for _, id := range deck {
+	stale := false
+	for _, id := range mc.State.ShuffleIDs {
 		if !inBucket[id] {
-			return true
+			stale = true
+			break
 		}
 	}
-	return false
+	if !stale {
+		if len(bucketIDs) > len(mc.State.ShuffleIDs) {
+			mc.growShuffle(bucketIDs)
+		}
+		return
+	}
+
+	pos := min(mc.State.RandomPos, len(mc.State.ShuffleIDs))
+	kept := make(map[string]bool, len(bucketIDs))
+	keep := func(out, ids []string) []string {
+		for _, id := range ids {
+			if inBucket[id] && !kept[id] {
+				kept[id] = true
+				out = append(out, id)
+			}
+		}
+		return out
+	}
+	played := keep(make([]string, 0, pos), mc.State.ShuffleIDs[:pos])
+	unplayed := keep(nil, mc.State.ShuffleIDs[pos:])
+	removed := len(mc.State.ShuffleIDs) - len(played) - len(unplayed)
+	added := 0
+	for _, id := range bucketIDs {
+		if !kept[id] {
+			kept[id] = true
+			unplayed = append(unplayed, id)
+			added++
+		}
+	}
+	rand.Shuffle(len(unplayed), func(i, j int) {
+		unplayed[i], unplayed[j] = unplayed[j], unplayed[i]
+	})
+	mc.State.ShuffleIDs = append(played, unplayed...)
+	mc.State.RandomPos = len(played)
+	log.Debugf("[Monitor %d] Shuffle reconciled: dropped %d, added %d (Pos: %d, Total: %d)",
+		mc.ID, removed, added, mc.State.RandomPos, len(mc.State.ShuffleIDs))
 }
 
 // rebuildShuffle performs a full shuffle of all IDs and resets position to 0.
@@ -634,12 +674,23 @@ func (mc *MonitorController) resolveImagePath(img provider.Image) string {
 	return path
 }
 
-func (mc *MonitorController) applyImage(img provider.Image) {
+// applyResult is what applyImage did.
+type applyResult int
+
+const (
+	applied      applyResult = iota
+	applyMissing             // no file for this monitor: this image cannot be shown, another may
+	applyFailed              // Windows refused it; the desktop still shows the previous picture
+)
+
+// applyImage sets img as this monitor's wallpaper. next() records the image as shown only when
+// this returns applied.
+func (mc *MonitorController) applyImage(img provider.Image) applyResult {
 	path := mc.resolveImagePath(img)
 
 	if path == "" {
 		log.Printf("[ERROR] [Monitor %d] Cannot apply image %s: Path is empty (Derivatives: %v)", mc.ID, img.ID, img.DerivativePaths)
-		return
+		return applyMissing
 	}
 
 	// Check if file physically exists before calling OS to avoid generic errors
@@ -650,7 +701,7 @@ func (mc *MonitorController) applyImage(img provider.Image) {
 		if mc.OnFetchRequest != nil {
 			mc.OnFetchRequest()
 		}
-		return
+		return applyMissing
 	}
 
 	log.Printf("[Monitor %d] Setting wallpaper: %s", mc.ID, path)
@@ -661,11 +712,11 @@ func (mc *MonitorController) applyImage(img provider.Image) {
 		if mc.State.CurrentImage.ID != "" {
 			mc.State.CurrentID = mc.State.CurrentImage.ID
 		}
-		// next() recorded the image in the history before applying it; it was never shown.
+		// prev() moved the history to the image before applying it; it was never shown.
 		if n := len(mc.State.History); n > 0 && mc.State.History[n-1] == img.ID && img.ID != mc.State.CurrentImage.ID {
 			mc.State.History = mc.State.History[:n-1]
 		}
-		return
+		return applyFailed
 	}
 	mc.State.LastSetError = ""
 	mc.State.CurrentImage = img
@@ -678,6 +729,7 @@ func (mc *MonitorController) applyImage(img provider.Image) {
 		log.Debugf("[Monitor %d] Triggering async UI refresh for %s", mc.ID, path)
 		mc.OnWallpaperChanged(img, mc.ID)
 	}
+	return applied
 }
 
 // reprocessWithTuning updates the tuning options on the current image, re-runs FitImage,

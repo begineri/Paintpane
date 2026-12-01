@@ -74,6 +74,27 @@ after it closes, so it is expected to take about as much longer.
 **Why it is safe:** Every GL path in the GLFW driver either runs only for visible windows
 (`repaintWindow`, `doShow`) or goes through `RunWithContext`. The monitor window is never shown.
 
+### 3. A window can be centred on a chosen monitor
+
+| File | Where | Change |
+| :--- | :--- | :--- |
+| `internal/driver/glfw/window_desktop.go` | `window` fields | `centerOnSet`, `centerOnX`, `centerOnY`: the desktop point (pixels) whose monitor the window is centred on. |
+| `internal/driver/glfw/window_desktop.go` | new `CenterOnMonitorAt`, `centerInArea` | Like `CenterOnScreen`, but on the monitor that holds the point: centred in that monitor's work area (`glfw.Monitor.GetWorkarea`, so without the taskbar) and kept inside it. |
+| `internal/driver/glfw/window_desktop.go` | `doCenterOnScreen` | Uses that monitor when `CenterOnMonitorAt` was called; otherwise unchanged. |
+| `internal/driver/glfw/center_area_test.go` | new file | Test for `centerInArea`. Run with `cd third_party/fyne && go test ./internal/driver/glfw/ -run CenterInArea`. |
+
+**Why:** Tune Image for display 2 opened on the primary display, because Fyne 2.7.4 centres a new
+window on the monitor under its own position, which is (0, 0) before the first show. Paintpane
+calls `CenterOnMonitorAt` through an interface check (`ui/window_place.go`), so Fyne's public
+`Window` interface is unchanged (U2, 2026-11-30).
+
+**Why it is safe:** Only windows that call `CenterOnMonitorAt` behave differently, and only where
+`CenterOnScreen` would have run. Without a monitor at the point, they are centred as before.
+
+**When updating:** Fyne 2.8 has `Window.RequestPosition`. Upstream Spice 2.8 uses it to move a
+window onto its monitor before `CenterOnScreen`, which centres on the whole monitor, not its work
+area. Keep this change, or rewrite `ui/window_place.go` on top of `RequestPosition`.
+
 ## Updating Fyne
 
 1. `go mod download fyne.io/fyne/v2@<new>` and replace this folder with the new module, leaving

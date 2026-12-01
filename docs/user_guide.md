@@ -290,7 +290,7 @@ Wikimedia Commons is a vast, dynamic repository of freely-licensed media from mi
 
 #### Museum Sources (Online)
  
-Art has no borders. Spice integrates with the world’s leading cultural institutions to transform your screen into a rotating gallery of historical masterpieces, all provided under Open Access (CC0) licenses.
+Art has no borders. Spice integrates with the world’s leading cultural institutions to transform your screen into a rotating gallery of historical masterpieces, almost all public domain or CC0; the few museums that ask for credit are credited on each work's page and in the preview pages.
 
 **Available Museums:**
 - **Metropolitan Museum of Art** (New York City, USA)
@@ -303,6 +303,12 @@ Art has no borders. Spice integrates with the world’s leading cultural institu
 - **National Gallery of Art** (Washington, DC, USA)
 - **Yale University Art Collections** (New Haven, CT, USA)
 - **Paris Musées** (Paris, France)
+- **Finnish National Gallery** (Helsinki, Finland)
+- **Smithsonian National Museum of Asian Art** (Washington, DC, USA)
+- **National Museums of Japan** (Tokyo, Kyoto, Nara and Dazaifu, Japan)
+- **National Museum of Norway** (Oslo, Norway)
+- **Los Angeles County Museum of Art** (Los Angeles, CA, USA)
+- **Bavarian State Painting Collections** (Munich, Germany)
 
 **The "Director's Cut" Collections:**
 Each museum provides curated collections designed to showcase institutional highlights:

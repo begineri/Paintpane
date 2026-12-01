@@ -130,3 +130,33 @@ func TestNowShowingAsksForTheTitleInTheCurrentLanguage(t *testing.T) {
 	unknown := provider.Image{ID: "ParisMusees_gone", Provider: "ParisMusees", Title: "Le Pont", Artist: "X"}
 	assert.Equal(t, "Le Pont — X", wp.nowShowingLabel(unknown), "a work the provider does not know keeps its stored title")
 }
+
+type localizedArtists struct {
+	localizedTitles
+	artists map[string]string
+}
+
+func (l localizedArtists) LocalizedArtist(img provider.Image) (string, bool) {
+	a, ok := l.artists[img.ID]
+	return a, ok
+}
+
+// An East Asian painter listed in English shows in Chinese characters once the interface is
+// Chinese: the tray asks an ArtistLocalizer for the name too.
+func TestNowShowingAsksForTheArtistInTheCurrentLanguage(t *testing.T) {
+	wp := &Plugin{providers: map[string]provider.ImageProvider{
+		"Smithsonian": localizedArtists{
+			localizedTitles: localizedTitles{titles: map[string]string{"Smithsonian_F1916.591": "游鹅图"}},
+			artists:         map[string]string{"Smithsonian_F1916.591": "林良"},
+		},
+	}}
+	img := provider.Image{ID: "Smithsonian_F1916.591", Provider: "Smithsonian", Title: "Swimming Geese",
+		Artist: "Lin Liang", Attribution: "Lin Liang - Swimming Geese"}
+	assert.Equal(t, "游鹅图 — 林良", wp.nowShowingLabel(img))
+	title, artist := wp.nowShowingLines(img)
+	assert.Equal(t, "游鹅图", title)
+	assert.Equal(t, "林良", artist)
+
+	unknown := provider.Image{ID: "Smithsonian_gone", Provider: "Smithsonian", Title: "Geese", Artist: "Lin Liang"}
+	assert.Equal(t, "Geese — Lin Liang", wp.nowShowingLabel(unknown))
+}

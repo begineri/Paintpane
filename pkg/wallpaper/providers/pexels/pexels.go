@@ -208,29 +208,35 @@ func (p *Provider) NormalizeURL(webURL string) string {
 	return webURL
 }
 
-// WithResolution adds resolution constraints to the Pexels API URL.
-func (p *Provider) WithResolution(apiURL string, width, height int) string {
+// QueryForSize implements provider.SizedQueryProvider: Pexels photos are cropped to the screen, so
+// both sides must reach a display's (owner, 2026-11-30). The search asks for Pexels' smallest
+// "size" class whose minimum (4, 12 or 24 megapixels) does not exceed the smallest display, and
+// each photo is checked by its original size. A query that names a size itself (size, res,
+// resolution, min_width) is left as it is. Collections ignore "size"; the check still applies.
+func (p *Provider) QueryForSize(apiURL string, rule provider.SizeRule) (string, func(width, height int) bool) {
 	u, err := url.Parse(apiURL)
-	if err != nil {
-		return apiURL
+	if err != nil || len(rule.Displays) == 0 {
+		return apiURL, nil
 	}
 	q := u.Query()
-
-	// Only set if not already present or if we want to override
-	q.Set("res", fmt.Sprintf("%dx%d", width, height))
-
-	// Re-map size based on new resolution
-	mp := (float64(width) * float64(height)) / 1000000.0
-	size := "small"
-	if mp > 12 {
-		size = "large"
-	} else if mp > 4 {
-		size = "medium"
+	if q.Has("size") || q.Has("res") || q.Has("resolution") || q.Has("min_width") {
+		return apiURL, nil
 	}
-	q.Set("size", size)
-
+	w, h := rule.Smallest()
+	mp := float64(w) * float64(h) / 1e6
+	switch {
+	case mp >= 24:
+		q.Set("size", "large")
+	case mp >= 12:
+		q.Set("size", "medium")
+	case mp >= 4:
+		q.Set("size", "small")
+	default:
+		// Below 4 MP (1920x1080 is 2.1 MP) even "small" would leave out photos that fit.
+		return apiURL, rule.WithBothSides().Fits
+	}
 	u.RawQuery = q.Encode()
-	return u.String()
+	return u.String(), rule.WithBothSides().Fits
 }
 
 // FetchImages fetches images from the Pexels API.
@@ -357,8 +363,10 @@ func (p *Provider) EnrichImage(ctx context.Context, img provider.Image) (provide
 func (p *Provider) mapPexelsImage(photo PexelsPhoto) provider.Image {
 	// Prefer 'original' or 'large2x' depending on need. 'original' is best for wallpapers.
 	imagePath := photo.Src.Original
+	width, height := photo.Width, photo.Height // the original's size, checked by QueryForSize's rule
 	if imagePath == "" {
 		imagePath = photo.Src.Large2x
+		width, height = 0, 0 // a smaller copy of unknown size
 	}
 
 	return provider.Image{
@@ -368,6 +376,8 @@ func (p *Provider) mapPexelsImage(photo PexelsPhoto) provider.Image {
 		Attribution: photo.Photographer,
 		Provider:    p.ID(),
 		FileType:    "image/jpeg", // Pexels primarily serves JPEGs
+		Width:       width,
+		Height:      height,
 	}
 }
 

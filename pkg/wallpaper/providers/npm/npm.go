@@ -80,9 +80,9 @@ func (p *Provider) GetAPIPacing() time.Duration { return 1000 * time.Millisecond
 // GetProcessPacing implements PacedProvider.
 func (p *Provider) GetProcessPacing() time.Duration { return 1500 * time.Millisecond }
 
-// ParseURL checks if a URL matches.
+// ParseURL claims no address: the National Palace Museum takes no user collections.
 func (p *Provider) ParseURL(url string) (string, error) {
-	return url, nil
+	return "", fmt.Errorf("user collections are not supported for the National Palace Museum")
 }
 
 // FetchImages fetches wallpaper candidates.

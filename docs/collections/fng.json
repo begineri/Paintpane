@@ -1,0 +1,2972 @@
+{
+    "version": "v1.0.0",
+    "description": "Finnish National Gallery: Curated Collections (CC0 open data)",
+    "collections": [
+        {
+            "key": "fng_golden_age",
+            "name": "⭐ Finnish Golden Age",
+            "name_translations": {
+                "de": "⭐ Das Goldene Zeitalter Finnlands",
+                "es": "⭐ La Edad de Oro finlandesa",
+                "fr": "⭐ L'âge d'or finlandais",
+                "it": "⭐ L'età dell'oro finlandese",
+                "ja": "⭐ フィンランド絵画の黄金時代",
+                "pt": "⭐ A Idade de Ouro finlandesa",
+                "ru": "⭐ Золотой век финской живописи",
+                "uk": "⭐ Золота доба фінського живопису",
+                "zh-CN": "⭐ 芬兰艺术黄金时代",
+                "zh-TW": "⭐ 芬蘭藝術黃金時代"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "396251",
+                    "accession_id": "A II 1703",
+                    "title": "The Wounded Angel",
+                    "artist": "Hugo Simberg",
+                    "year": "1903",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2656639.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/396251",
+                    "width": 4000,
+                    "height": 3247,
+                    "title_translations": {
+                        "zh-CN": "受伤的天使",
+                        "zh-TW": "受傷的天使",
+                        "fi": "Haavoittunut enkeli"
+                    }
+                },
+                {
+                    "id": "431018",
+                    "accession_id": "A III 1755",
+                    "title": "Boys Playing on the Shore",
+                    "artist": "Albert Edelfelt",
+                    "year": "1884",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1231336.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/431018",
+                    "width": 4000,
+                    "height": 3342,
+                    "title_translations": {
+                        "zh-CN": "海边嬉戏的男孩",
+                        "zh-TW": "海邊嬉戲的男孩",
+                        "fi": "Leikkiviä poikia rannalla"
+                    }
+                },
+                {
+                    "id": "429935",
+                    "accession_id": "A III 1960",
+                    "title": "Girls in a Rowing Boat",
+                    "artist": "Albert Edelfelt",
+                    "year": "1883",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3748768.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/429935",
+                    "width": 4000,
+                    "height": 2768,
+                    "title_translations": {
+                        "zh-CN": "船上的少女",
+                        "zh-TW": "船上的少女",
+                        "fi": "Tyttöjä veneessä (Kesä saaristossa)"
+                    }
+                },
+                {
+                    "id": "387173",
+                    "accession_id": "A II 835",
+                    "title": "The Luxembourg Gardens, Paris",
+                    "artist": "Albert Edelfelt",
+                    "year": "1887",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1767420.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/387173",
+                    "width": 4000,
+                    "height": 3019,
+                    "title_translations": {
+                        "zh-CN": "巴黎卢森堡公园",
+                        "zh-TW": "巴黎盧森堡公園",
+                        "fi": "Pariisin Luxembourgin puistossa"
+                    }
+                },
+                {
+                    "id": "625138",
+                    "accession_id": "A I 217",
+                    "title": "Women of Ruokolahti on the Church Hill",
+                    "artist": "Albert Edelfelt",
+                    "year": "1887",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/4023910.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/625138",
+                    "width": 4000,
+                    "height": 3227,
+                    "title_translations": {
+                        "zh-CN": "鲁奥科拉赫蒂教堂山上的妇女",
+                        "zh-TW": "魯奧科拉赫蒂教堂山上的婦女",
+                        "fi": "Ruokolahden eukkoja kirkonmäellä"
+                    }
+                },
+                {
+                    "id": "389518",
+                    "accession_id": "A I 536",
+                    "title": "Parisienne Reading",
+                    "artist": "Albert Edelfelt",
+                    "year": "1880",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1231069.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/389518",
+                    "width": 4000,
+                    "height": 3246,
+                    "title_translations": {
+                        "zh-CN": "读书的巴黎女子",
+                        "zh-TW": "讀書的巴黎女子",
+                        "fi": "Lukeva pariisitar"
+                    }
+                },
+                {
+                    "id": "430731",
+                    "accession_id": "A III 1966",
+                    "title": "Haikko Villa in Moonlight",
+                    "artist": "Albert Edelfelt",
+                    "year": "1880",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1463620.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/430731",
+                    "width": 4000,
+                    "height": 2904,
+                    "title_translations": {
+                        "zh-CN": "月光下的海科别墅",
+                        "zh-TW": "月光下的海科別墅",
+                        "fi": "Haikon huvila kuutamossa"
+                    }
+                },
+                {
+                    "id": "2864045",
+                    "accession_id": "A-2021-143",
+                    "title": "Larin Paraske's Lamentations",
+                    "artist": "Albert Edelfelt",
+                    "year": "1893",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2653680.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/2864045",
+                    "width": 4000,
+                    "height": 2960,
+                    "title_translations": {
+                        "zh-CN": "拉林·帕拉斯克的哀歌",
+                        "zh-TW": "拉林·帕拉斯克的哀歌",
+                        "fi": "Larin Paraske laulaa itkuvirsiä"
+                    }
+                },
+                {
+                    "id": "392378",
+                    "accession_id": "A I 514",
+                    "title": "Under the Yoke (Burning the Brushwood)",
+                    "artist": "Eero Järnefelt",
+                    "year": "1893",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/228460.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/392378",
+                    "width": 4000,
+                    "height": 3197,
+                    "title_translations": {
+                        "zh-CN": "重负之下（烧垦）",
+                        "zh-TW": "重負之下（燒墾）",
+                        "fi": "Raatajat rahanalaiset / Kaski"
+                    }
+                },
+                {
+                    "id": "483767",
+                    "accession_id": "A V 4372",
+                    "title": "Summer Night Moon",
+                    "artist": "Eero Järnefelt",
+                    "year": "1889",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1459314.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/483767",
+                    "width": 4000,
+                    "height": 3142,
+                    "title_translations": {
+                        "zh-CN": "夏夜之月",
+                        "zh-TW": "夏夜之月",
+                        "fi": "Kesäyön kuu"
+                    }
+                },
+                {
+                    "id": "424705",
+                    "accession_id": "A-2012-319",
+                    "title": "Chimneyless Sauna",
+                    "artist": "Eero Järnefelt",
+                    "year": "1888",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3468691.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/424705",
+                    "width": 4000,
+                    "height": 2398,
+                    "title_translations": {
+                        "zh-CN": "烟熏桑拿房",
+                        "zh-TW": "煙燻桑拿房",
+                        "fi": "Savusauna"
+                    }
+                },
+                {
+                    "id": "405183",
+                    "accession_id": "A II 1278",
+                    "title": "French Wine Bar",
+                    "artist": "Eero Järnefelt",
+                    "year": "1888",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3533482.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/405183",
+                    "width": 4000,
+                    "height": 3236,
+                    "title_translations": {
+                        "zh-CN": "法国小酒馆",
+                        "zh-TW": "法國小酒館",
+                        "fi": "Ranskalainen viinikapakka"
+                    }
+                },
+                {
+                    "id": "410093",
+                    "accession_id": "A II 1585",
+                    "title": "The Village Shop",
+                    "artist": "Eero Järnefelt",
+                    "year": "1905",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3520768.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/410093",
+                    "width": 4000,
+                    "height": 2654,
+                    "title_translations": {
+                        "zh-CN": "乡村小店",
+                        "zh-TW": "鄉村小店",
+                        "fi": "Maalaispuodissa"
+                    }
+                },
+                {
+                    "id": "613760",
+                    "accession_id": "A I 696",
+                    "title": "Pioneers in Karelia",
+                    "artist": "Pekka Halonen",
+                    "year": "1900",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3872162.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/613760",
+                    "width": 4000,
+                    "height": 3350,
+                    "title_translations": {
+                        "zh-CN": "卡累利阿的拓荒者",
+                        "zh-TW": "卡累利阿的拓荒者",
+                        "fi": "Tienraivaajia Karjalassa"
+                    }
+                },
+                {
+                    "id": "438346",
+                    "accession_id": "A III 2071",
+                    "title": "The Violinist",
+                    "artist": "Pekka Halonen",
+                    "year": "1900",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3857459.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/438346",
+                    "width": 4000,
+                    "height": 3407,
+                    "title_translations": {
+                        "zh-CN": "小提琴手",
+                        "zh-TW": "小提琴手",
+                        "fi": "Viulunsoittaja"
+                    }
+                },
+                {
+                    "id": "504765",
+                    "accession_id": "A-1991-71",
+                    "title": "Churchgoers (Easter Morning)",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1895–1900",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3311875.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/504765",
+                    "width": 4000,
+                    "height": 2939,
+                    "title_translations": {
+                        "zh-CN": "去教堂的人们（复活节早晨）",
+                        "zh-TW": "去教堂的人們（復活節早晨）",
+                        "fi": "Kirkkoväkeä"
+                    }
+                },
+                {
+                    "id": "421535",
+                    "accession_id": "A II 968:16",
+                    "title": "The Garden of Death",
+                    "artist": "Hugo Simberg",
+                    "year": "1896",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3037881.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/421535",
+                    "width": 4000,
+                    "height": 3580,
+                    "title_translations": {
+                        "zh-CN": "死亡花园",
+                        "zh-TW": "死亡花園",
+                        "fi": "Kuoleman puutarha"
+                    }
+                },
+                {
+                    "id": "490808",
+                    "accession_id": "A-1991-216",
+                    "title": "Summer Night",
+                    "artist": "Elin Danielson-Gambogi",
+                    "year": "1890",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/4099899.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/490808",
+                    "width": 4000,
+                    "height": 2416,
+                    "title_translations": {
+                        "zh-CN": "夏夜",
+                        "zh-TW": "夏夜",
+                        "fi": "Kesäyö"
+                    }
+                },
+                {
+                    "id": "617515",
+                    "accession_id": "A II 1253",
+                    "title": "Spring Night",
+                    "artist": "Ellen Thesleff",
+                    "year": "1894",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1225482.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/617515",
+                    "width": 4000,
+                    "height": 3259,
+                    "title_translations": {
+                        "zh-CN": "春夜",
+                        "zh-TW": "春夜",
+                        "fi": "Kevätyö"
+                    }
+                },
+                {
+                    "id": "6091967",
+                    "accession_id": "A-2025-317",
+                    "title": "In the Smithy",
+                    "artist": "Maria Wiik",
+                    "year": "1894",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/4017957.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/6091967",
+                    "width": 4000,
+                    "height": 3296,
+                    "title_translations": {
+                        "zh-CN": "铁匠铺里",
+                        "zh-TW": "鐵匠鋪裡",
+                        "fi": "Pajassa"
+                    }
+                },
+                {
+                    "id": "406863",
+                    "accession_id": "A II 913",
+                    "title": "The Fortune-Teller",
+                    "artist": "Juho Rissanen",
+                    "year": "1899",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3934564.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/406863",
+                    "width": 4000,
+                    "height": 3656,
+                    "title_translations": {
+                        "zh-CN": "算命人",
+                        "zh-TW": "算命人",
+                        "fi": "Povarissa"
+                    }
+                },
+                {
+                    "id": "433685",
+                    "accession_id": "A III 2068",
+                    "title": "Tranquil Sunday",
+                    "artist": "Albert Gebhard",
+                    "year": "1896",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/308530.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/433685",
+                    "width": 4000,
+                    "height": 2494,
+                    "title_translations": {
+                        "zh-CN": "宁静的星期日",
+                        "zh-TW": "寧靜的星期日",
+                        "fi": "Sunnuntairauha"
+                    }
+                },
+                {
+                    "id": "505167",
+                    "accession_id": "A-1994-144",
+                    "title": "Ruissalo Bridge",
+                    "artist": "Elin Danielson-Gambogi",
+                    "year": "1891",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/4099898.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/505167",
+                    "width": 4000,
+                    "height": 2536,
+                    "title_translations": {
+                        "zh-CN": "鲁伊萨洛桥",
+                        "zh-TW": "魯伊薩洛橋",
+                        "fi": "Ruissalon silta"
+                    }
+                },
+                {
+                    "id": "509705",
+                    "accession_id": "A-1995-64",
+                    "title": "Woman under a Tree",
+                    "artist": "Juho Rissanen",
+                    "year": "1913",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/4092899.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/509705",
+                    "width": 4000,
+                    "height": 2974,
+                    "title_translations": {
+                        "zh-CN": "树下的女人",
+                        "zh-TW": "樹下的女人",
+                        "fi": "Nainen puun alla"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "fng_winter",
+            "name": "Winter and Snow",
+            "name_translations": {
+                "de": "Winter und Schnee",
+                "es": "Invierno y nieve",
+                "fr": "Hiver et neige",
+                "it": "Inverno e neve",
+                "ja": "冬と雪",
+                "pt": "Inverno e neve",
+                "ru": "Зима и снег",
+                "uk": "Зима і сніг",
+                "zh-CN": "冬日雪景",
+                "zh-TW": "冬日雪景"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "392208",
+                    "accession_id": "A I 576",
+                    "title": "Imatra in Winter",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1893",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1829806.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/392208",
+                    "width": 4000,
+                    "height": 3150,
+                    "title_translations": {
+                        "zh-CN": "冬日的伊马特拉",
+                        "zh-TW": "冬日的伊馬特拉",
+                        "fi": "Imatra talvella"
+                    }
+                },
+                {
+                    "id": "396100",
+                    "accession_id": "A II 1138",
+                    "title": "Winter Landscape",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1887",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1463471.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/396100",
+                    "width": 4000,
+                    "height": 3143,
+                    "title_translations": {
+                        "zh-CN": "冬景",
+                        "zh-TW": "冬景",
+                        "fi": "Talvimaisema"
+                    }
+                },
+                {
+                    "id": "394264",
+                    "accession_id": "A II 1141",
+                    "title": "Path on the Ice",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1887",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1463485.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/394264",
+                    "width": 4000,
+                    "height": 3189,
+                    "title_translations": {
+                        "zh-CN": "冰上的路",
+                        "zh-TW": "冰上的路",
+                        "fi": "Viittatie jäällä"
+                    }
+                },
+                {
+                    "id": "470412",
+                    "accession_id": "A III 2609",
+                    "title": "Early Spring",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1883",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1463592.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/470412",
+                    "width": 4000,
+                    "height": 3401,
+                    "title_translations": {
+                        "zh-CN": "早春",
+                        "zh-TW": "早春",
+                        "fi": "Kevättalvi"
+                    }
+                },
+                {
+                    "id": "472551",
+                    "accession_id": "A III 2615",
+                    "title": "Snowy Farmyard",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1882",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/307897.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/472551",
+                    "width": 4000,
+                    "height": 3286,
+                    "title_translations": {
+                        "zh-CN": "积雪的农家院",
+                        "zh-TW": "積雪的農家院",
+                        "fi": "Luminen pihamaa"
+                    }
+                },
+                {
+                    "id": "397257",
+                    "accession_id": "A II 1006",
+                    "title": "Rock Covered in Ice and Snow",
+                    "artist": "Pekka Halonen",
+                    "year": "1911",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3386290.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/397257",
+                    "width": 4000,
+                    "height": 2474,
+                    "title_translations": {
+                        "zh-CN": "冰雪覆盖的岩石",
+                        "zh-TW": "冰雪覆蓋的岩石",
+                        "fi": "Jään ja lumen peittämä kallio"
+                    }
+                },
+                {
+                    "id": "470469",
+                    "accession_id": "A II 782:12",
+                    "title": "The Lynx Hunter",
+                    "artist": "Pekka Halonen",
+                    "year": "1900",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3878292.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/470469",
+                    "width": 4000,
+                    "height": 2832,
+                    "title_translations": {
+                        "zh-CN": "猎猞猁的人",
+                        "zh-TW": "獵猞猁的人",
+                        "fi": "Ilveksenhiihtäjä"
+                    }
+                },
+                {
+                    "id": "472646",
+                    "accession_id": "A II 782:11",
+                    "title": "Washing on the Ice",
+                    "artist": "Pekka Halonen",
+                    "year": "1900",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3827888.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/472646",
+                    "width": 4000,
+                    "height": 2826,
+                    "title_translations": {
+                        "zh-CN": "冰上洗衣",
+                        "zh-TW": "冰上洗衣",
+                        "fi": "Avannolla"
+                    }
+                },
+                {
+                    "id": "421927",
+                    "accession_id": "A II 932",
+                    "title": "Sunlit Winter Landscape",
+                    "artist": "Pekka Halonen",
+                    "year": "1911",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/3457951.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/421927",
+                    "width": 2000,
+                    "height": 2810,
+                    "title_translations": {
+                        "zh-CN": "阳光下的冬景",
+                        "zh-TW": "陽光下的冬景",
+                        "fi": "Aurinkoinen talvimaisema"
+                    }
+                },
+                {
+                    "id": "388687",
+                    "accession_id": "A-2007-127",
+                    "title": "Winter Landscape",
+                    "artist": "Pekka Halonen",
+                    "year": "1932",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/3857465.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/388687",
+                    "width": 2000,
+                    "height": 2460,
+                    "title_translations": {
+                        "zh-CN": "冬景",
+                        "zh-TW": "冬景",
+                        "fi": "Talvimaisema"
+                    }
+                },
+                {
+                    "id": "458338",
+                    "accession_id": "A III 2367",
+                    "title": "Winter Landscape",
+                    "artist": "Fanny Churberg",
+                    "year": "c. 1880",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3624294.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/458338",
+                    "width": 4000,
+                    "height": 2683,
+                    "title_translations": {
+                        "zh-CN": "冬景",
+                        "zh-TW": "冬景",
+                        "fi": "Talvimaisema"
+                    }
+                },
+                {
+                    "id": "456378",
+                    "accession_id": "A III 2366",
+                    "title": "Winter Evening",
+                    "artist": "Fanny Churberg",
+                    "year": "1880",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1228090.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/456378",
+                    "width": 4000,
+                    "height": 2386,
+                    "title_translations": {
+                        "zh-CN": "冬日傍晚",
+                        "zh-TW": "冬日傍晚",
+                        "fi": "Talvi-ilta"
+                    }
+                },
+                {
+                    "id": "455337",
+                    "accession_id": "A III 2358",
+                    "title": "Winter Landscape, Sunset",
+                    "artist": "Fanny Churberg",
+                    "year": "1878",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1359997.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/455337",
+                    "width": 4000,
+                    "height": 2545,
+                    "title_translations": {
+                        "zh-CN": "冬景，夕照",
+                        "zh-TW": "冬景，夕照",
+                        "fi": "Talvimaisema, iltarusko"
+                    }
+                },
+                {
+                    "id": "455802",
+                    "accession_id": "A III 2368",
+                    "title": "The Ice in March",
+                    "artist": "Fanny Churberg",
+                    "year": "1880",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3526779.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/455802",
+                    "width": 4000,
+                    "height": 2637,
+                    "title_translations": {
+                        "zh-CN": "三月的冰",
+                        "zh-TW": "三月的冰",
+                        "fi": "Maaliskuun jää"
+                    }
+                },
+                {
+                    "id": "457691",
+                    "accession_id": "A III 2359",
+                    "title": "Winter Landscape",
+                    "artist": "Fanny Churberg",
+                    "year": "1878",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3807119.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/457691",
+                    "width": 4000,
+                    "height": 2785,
+                    "title_translations": {
+                        "zh-CN": "冬景",
+                        "zh-TW": "冬景",
+                        "fi": "Talvimaisema"
+                    }
+                },
+                {
+                    "id": "470335",
+                    "accession_id": "A II 782:9",
+                    "title": "Winter Fishing",
+                    "artist": "Juho Rissanen",
+                    "year": "1900",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/4042518.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/470335",
+                    "width": 4000,
+                    "height": 2876,
+                    "title_translations": {
+                        "zh-CN": "冰上垂钓",
+                        "zh-TW": "冰上垂釣",
+                        "fi": "Avannolla onkijat"
+                    }
+                },
+                {
+                    "id": "414552",
+                    "accession_id": "A II 782:10",
+                    "title": "Icebreaker",
+                    "artist": "Juho Rissanen",
+                    "year": "1900",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/332736.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/414552",
+                    "width": 4000,
+                    "height": 2838,
+                    "title_translations": {
+                        "zh-CN": "破冰",
+                        "zh-TW": "破冰",
+                        "fi": "Jäänmurtaja"
+                    }
+                },
+                {
+                    "id": "422762",
+                    "accession_id": "A II 885",
+                    "title": "Winter Sun",
+                    "artist": "Victor Westerholm",
+                    "year": "1909",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/4061235.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/422762",
+                    "width": 4000,
+                    "height": 2573,
+                    "title_translations": {
+                        "zh-CN": "冬日阳光",
+                        "zh-TW": "冬日陽光",
+                        "fi": "Talviaurinkoa"
+                    }
+                },
+                {
+                    "id": "406756",
+                    "accession_id": "A II 1718",
+                    "title": "Winter Landscape from Karjaa",
+                    "artist": "Victor Westerholm",
+                    "year": "1909",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3748747.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/406756",
+                    "width": 4000,
+                    "height": 2542,
+                    "title_translations": {
+                        "zh-CN": "卡里亚的冬景",
+                        "zh-TW": "卡里亞的冬景",
+                        "fi": "Talvimaisema Karjaalta"
+                    }
+                },
+                {
+                    "id": "523842",
+                    "accession_id": "A-2002-595",
+                    "title": "Winter Morning",
+                    "artist": "Hjalmar Munsterhjelm",
+                    "year": "1860–1905",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1231394.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/523842",
+                    "width": 4000,
+                    "height": 2731,
+                    "title_translations": {
+                        "zh-CN": "冬日清晨",
+                        "zh-TW": "冬日清晨",
+                        "fi": "Talviaamu"
+                    }
+                },
+                {
+                    "id": "610462",
+                    "accession_id": "A I 166",
+                    "title": "Winter Landscape with Farmhouse in Häme",
+                    "artist": "Hjalmar Munsterhjelm",
+                    "year": "1866",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1231047.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/610462",
+                    "width": 4000,
+                    "height": 2584,
+                    "title_translations": {
+                        "zh-CN": "冬日的海梅农舍",
+                        "zh-TW": "冬日的海梅農舍",
+                        "fi": "Hämäläistalo talvella"
+                    }
+                },
+                {
+                    "id": "496194",
+                    "accession_id": "A V 4650",
+                    "title": "Winter Landscape at Sunset",
+                    "artist": "Ferdinand von Wright",
+                    "year": "1867",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/312553.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/496194",
+                    "width": 4000,
+                    "height": 2957,
+                    "title_translations": {
+                        "zh-CN": "日落时的冬景",
+                        "zh-TW": "日落時的冬景",
+                        "fi": "Talvimaisema auringonlaskun aikaan"
+                    }
+                },
+                {
+                    "id": "624519",
+                    "accession_id": "A I 36:3",
+                    "title": "Winter Landscape from Savo",
+                    "artist": "Magnus von Wright",
+                    "year": "1840–1849",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/310270.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/624519",
+                    "width": 4000,
+                    "height": 3045,
+                    "title_translations": {
+                        "zh-CN": "萨沃的冬景",
+                        "zh-TW": "薩沃的冬景",
+                        "fi": "Talvimaisema Savosta"
+                    }
+                },
+                {
+                    "id": "464741",
+                    "accession_id": "A IV 3488",
+                    "title": "The Liljenstrand House in Winter",
+                    "artist": "Magnus von Wright",
+                    "year": "1860",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/306950.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/464741",
+                    "width": 4000,
+                    "height": 3073,
+                    "title_translations": {
+                        "zh-CN": "冬日的利连斯特兰德宅邸",
+                        "zh-TW": "冬日的利連斯特蘭德宅邸",
+                        "fi": "Liljenstrandin talo talvella"
+                    }
+                },
+                {
+                    "id": "473244",
+                    "accession_id": "A II 782:2",
+                    "title": "Lake with Snow on the Shore",
+                    "artist": "Väinö Blomstedt",
+                    "year": "1899–1900",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3884826.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/473244",
+                    "width": 4000,
+                    "height": 2828,
+                    "title_translations": {
+                        "zh-CN": "雪岸湖景",
+                        "zh-TW": "雪岸湖景",
+                        "fi": "Järvi lumisine rantoineen"
+                    }
+                },
+                {
+                    "id": "548929",
+                    "accession_id": "A-2005-192",
+                    "title": "Winter Landscape",
+                    "artist": "Sulho Sipilä",
+                    "year": "1917–1923",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1225531.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/548929",
+                    "width": 4000,
+                    "height": 3212,
+                    "title_translations": {
+                        "zh-CN": "冬景",
+                        "zh-TW": "冬景",
+                        "fi": "Talvimaisema"
+                    }
+                },
+                {
+                    "id": "429574",
+                    "accession_id": "A III 2430",
+                    "title": "Winter Day at Helsinki Market Square, Study",
+                    "artist": "Albert Edelfelt",
+                    "year": "1889",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2914791.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/429574",
+                    "width": 4000,
+                    "height": 3076,
+                    "title_translations": {
+                        "zh-CN": "赫尔辛基集市广场的冬日（习作）",
+                        "zh-TW": "赫爾辛基集市廣場的冬日（習作）",
+                        "fi": "Talvipäivä Kauppatorilla, harjoitelma"
+                    }
+                },
+                {
+                    "id": "439875",
+                    "accession_id": "A III 1857",
+                    "title": "The Skating Rink",
+                    "artist": "Sulho Sipilä",
+                    "year": "1932",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/3074097.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/439875",
+                    "width": 2000,
+                    "height": 2462,
+                    "title_translations": {
+                        "zh-CN": "溜冰场",
+                        "zh-TW": "溜冰場",
+                        "fi": "Luistinrata"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "fng_lakes",
+            "name": "Lakes, Shores and Archipelago",
+            "name_translations": {
+                "de": "Seen, Ufer und Schären",
+                "es": "Lagos, orillas y archipiélago",
+                "fr": "Lacs, rivages et archipel",
+                "it": "Laghi, rive e arcipelago",
+                "ja": "湖と岸辺と群島",
+                "pt": "Lagos, margens e arquipélago",
+                "ru": "Озёра, берега и шхеры",
+                "uk": "Озера, береги й шхери",
+                "zh-CN": "湖岸与群岛",
+                "zh-TW": "湖岸與群島"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "611731",
+                    "accession_id": "A I 587",
+                    "title": "Finnish Landscape",
+                    "artist": "Werner Holmberg",
+                    "year": "1855",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3526670.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/611731",
+                    "width": 4000,
+                    "height": 2752,
+                    "title_translations": {
+                        "zh-CN": "芬兰风景",
+                        "zh-TW": "芬蘭風景",
+                        "fi": "Suomalainen maisema"
+                    }
+                },
+                {
+                    "id": "431283",
+                    "accession_id": "A II 810",
+                    "title": "Storm on Lake Näsijärvi",
+                    "artist": "Werner Holmberg",
+                    "year": "1860",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1227985.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/431283",
+                    "width": 4000,
+                    "height": 2857,
+                    "title_translations": {
+                        "zh-CN": "纳西湖上的暴风雨",
+                        "zh-TW": "納西湖上的暴風雨",
+                        "fi": "Myrsky Näsijärvellä"
+                    }
+                },
+                {
+                    "id": "394484",
+                    "accession_id": "A II 1163",
+                    "title": "View of a Lake and Ridges",
+                    "artist": "Eero Järnefelt",
+                    "year": "1883",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3647090.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/394484",
+                    "width": 4000,
+                    "height": 2501,
+                    "title_translations": {
+                        "zh-CN": "湖泊与山脊",
+                        "zh-TW": "湖泊與山脊",
+                        "fi": "Järvimaisema ja harjuja"
+                    }
+                },
+                {
+                    "id": "395478",
+                    "accession_id": "A II 1165",
+                    "title": "Lake Landscape, Cloudy Sky",
+                    "artist": "Eero Järnefelt",
+                    "year": "1886",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1425650.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/395478",
+                    "width": 4000,
+                    "height": 2943,
+                    "title_translations": {
+                        "zh-CN": "湖景，多云的天空",
+                        "zh-TW": "湖景，多雲的天空",
+                        "fi": "Järvimaisema, pilvinen taivas"
+                    }
+                },
+                {
+                    "id": "529264",
+                    "accession_id": "A-2003-931",
+                    "title": "Koli",
+                    "artist": "Eero Järnefelt",
+                    "year": "1911",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3468670.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/529264",
+                    "width": 4000,
+                    "height": 3105,
+                    "title_translations": {
+                        "zh-CN": "科利山",
+                        "zh-TW": "科利山"
+                    }
+                },
+                {
+                    "id": "398380",
+                    "accession_id": "A II 1161",
+                    "title": "After Sunset",
+                    "artist": "Eero Järnefelt",
+                    "year": "1887",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3467841.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/398380",
+                    "width": 4000,
+                    "height": 2424,
+                    "title_translations": {
+                        "zh-CN": "日落之后",
+                        "zh-TW": "日落之後",
+                        "fi": "Auringonlaskun jälkeen"
+                    }
+                },
+                {
+                    "id": "397485",
+                    "accession_id": "A II 1140",
+                    "title": "Rain Clouds over a Lake Landscape",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1883",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/305043.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/397485",
+                    "width": 4000,
+                    "height": 2456,
+                    "title_translations": {
+                        "zh-CN": "湖上的雨云",
+                        "zh-TW": "湖上的雨雲",
+                        "fi": "Sadepilviä järvimaiseman yllä"
+                    }
+                },
+                {
+                    "id": "611025",
+                    "accession_id": "A II 1135",
+                    "title": "Boats on the Shore",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1884",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3624282.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/611025",
+                    "width": 4000,
+                    "height": 3111,
+                    "title_translations": {
+                        "zh-CN": "岸边的船",
+                        "zh-TW": "岸邊的船",
+                        "fi": "Veneranta"
+                    }
+                },
+                {
+                    "id": "396263",
+                    "accession_id": "A II 1137",
+                    "title": "The Rushes",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1884",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3531338.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/396263",
+                    "width": 4000,
+                    "height": 2485,
+                    "title_translations": {
+                        "zh-CN": "芦苇",
+                        "zh-TW": "蘆葦",
+                        "fi": "Kaislikko"
+                    }
+                },
+                {
+                    "id": "394177",
+                    "accession_id": "A I 625",
+                    "title": "Riverside",
+                    "artist": "Pekka Halonen",
+                    "year": "1897",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3872163.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/394177",
+                    "width": 4000,
+                    "height": 2806,
+                    "title_translations": {
+                        "zh-CN": "河岸",
+                        "zh-TW": "河岸",
+                        "fi": "Virran ranta"
+                    }
+                },
+                {
+                    "id": "473415",
+                    "accession_id": "A II 782:8",
+                    "title": "View over Haikko",
+                    "artist": "Albert Edelfelt",
+                    "year": "1899",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/314565.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/473415",
+                    "width": 4000,
+                    "height": 2838,
+                    "title_translations": {
+                        "zh-CN": "远眺海科",
+                        "zh-TW": "遠眺海科",
+                        "fi": "Näköala Haikon yli"
+                    }
+                },
+                {
+                    "id": "397304",
+                    "accession_id": "A I 622",
+                    "title": "In the Outer Archipelago",
+                    "artist": "Albert Edelfelt",
+                    "year": "1898",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2063829.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/397304",
+                    "width": 4000,
+                    "height": 2352,
+                    "title_translations": {
+                        "zh-CN": "外群岛",
+                        "zh-TW": "外群島",
+                        "fi": "Ulkosaaristossa"
+                    }
+                },
+                {
+                    "id": "429113",
+                    "accession_id": "A III 1959",
+                    "title": "Särkkä Island, Helsinki",
+                    "artist": "Albert Edelfelt",
+                    "year": "1894",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2200731.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/429113",
+                    "width": 4000,
+                    "height": 2663,
+                    "title_translations": {
+                        "zh-CN": "赫尔辛基的萨尔卡岛",
+                        "zh-TW": "赫爾辛基的薩爾卡島",
+                        "fi": "Särkkä"
+                    }
+                },
+                {
+                    "id": "464541",
+                    "accession_id": "A IV 2825",
+                    "title": "Log Raft",
+                    "artist": "Albert Edelfelt",
+                    "year": "1886",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2975162.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/464541",
+                    "width": 4000,
+                    "height": 2515,
+                    "title_translations": {
+                        "zh-CN": "木排",
+                        "zh-TW": "木排",
+                        "fi": "Tukkilautta"
+                    }
+                },
+                {
+                    "id": "455967",
+                    "accession_id": "A III 2351",
+                    "title": "Landscape in August",
+                    "artist": "Fanny Churberg",
+                    "year": "1877",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3807117.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/455967",
+                    "width": 4000,
+                    "height": 2871,
+                    "title_translations": {
+                        "zh-CN": "八月的风景",
+                        "zh-TW": "八月的風景",
+                        "fi": "Elokuun maisema Parikkalasta"
+                    }
+                },
+                {
+                    "id": "408239",
+                    "accession_id": "A II 1343",
+                    "title": "Birches by the Water",
+                    "artist": "Fanny Churberg",
+                    "year": "1877",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3807114.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/408239",
+                    "width": 4000,
+                    "height": 2218,
+                    "title_translations": {
+                        "zh-CN": "水边的白桦",
+                        "zh-TW": "水邊的白樺",
+                        "fi": "Koivuja veden varrella"
+                    }
+                },
+                {
+                    "id": "455513",
+                    "accession_id": "A III 2350",
+                    "title": "Waterfall",
+                    "artist": "Fanny Churberg",
+                    "year": "1877",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1571869.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/455513",
+                    "width": 4000,
+                    "height": 2550,
+                    "title_translations": {
+                        "zh-CN": "瀑布",
+                        "zh-TW": "瀑布",
+                        "fi": "Vesiputous"
+                    }
+                },
+                {
+                    "id": "429949",
+                    "accession_id": "A II 845",
+                    "title": "Morning Mood (Island View)",
+                    "artist": "Hjalmar Munsterhjelm",
+                    "year": "1884",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/263977.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/429949",
+                    "width": 4000,
+                    "height": 2222,
+                    "title_translations": {
+                        "zh-CN": "晨光（群岛风景）",
+                        "zh-TW": "晨光（群島風景）",
+                        "fi": "Aamutunnelma (Saaristomaisema)"
+                    }
+                },
+                {
+                    "id": "401272",
+                    "accession_id": "A II 1044",
+                    "title": "Ships in the Moonlight",
+                    "artist": "Hjalmar Munsterhjelm",
+                    "year": "1872",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3074336.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/401272",
+                    "width": 4000,
+                    "height": 2555,
+                    "title_translations": {
+                        "zh-CN": "月光下的船",
+                        "zh-TW": "月光下的船",
+                        "fi": "Laivoja kuutamossa"
+                    }
+                },
+                {
+                    "id": "395711",
+                    "accession_id": "A II 1174",
+                    "title": "Lakeside Landscape",
+                    "artist": "Hjalmar Munsterhjelm",
+                    "year": "1877",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1227986.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/395711",
+                    "width": 4000,
+                    "height": 2382,
+                    "title_translations": {
+                        "zh-CN": "湖畔风景",
+                        "zh-TW": "湖畔風景",
+                        "fi": "Järvimaisema"
+                    }
+                },
+                {
+                    "id": "455724",
+                    "accession_id": "A III 2392",
+                    "title": "A Savo Boat on a Lake",
+                    "artist": "Ferdinand von Wright",
+                    "year": "1879",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/235570.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/455724",
+                    "width": 4000,
+                    "height": 3017,
+                    "title_translations": {
+                        "zh-CN": "湖上的萨沃小船",
+                        "zh-TW": "湖上的薩沃小船",
+                        "fi": "Savolaisvene järvellä"
+                    }
+                },
+                {
+                    "id": "470562",
+                    "accession_id": "A II 782:13",
+                    "title": "Archipelago View",
+                    "artist": "Venny Soldan-Brofeldt",
+                    "year": "1900",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3532731.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/470562",
+                    "width": 4000,
+                    "height": 2872,
+                    "title_translations": {
+                        "zh-CN": "群岛风景",
+                        "zh-TW": "群島風景",
+                        "fi": "Saaristomaisema"
+                    }
+                },
+                {
+                    "id": "1902772",
+                    "accession_id": "A-2020-180",
+                    "title": "Coastal Cliffs at Villinki",
+                    "artist": "Helmi Biese",
+                    "year": "",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1522440.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/1902772",
+                    "width": 4000,
+                    "height": 2739,
+                    "title_translations": {
+                        "zh-CN": "维林基的海边岩崖",
+                        "zh-TW": "維林基的海邊岩崖",
+                        "fi": "Villingin kallioita"
+                    }
+                },
+                {
+                    "id": "614144",
+                    "accession_id": "A I 657",
+                    "title": "View from Pyynikki Ridge",
+                    "artist": "Helmi Biese",
+                    "year": "1900",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3748664.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/614144",
+                    "width": 4000,
+                    "height": 3163,
+                    "title_translations": {
+                        "zh-CN": "从皮尼基山脊远眺",
+                        "zh-TW": "從皮尼基山脊遠眺",
+                        "fi": "Näköala Pyynikiltä"
+                    }
+                },
+                {
+                    "id": "552266",
+                    "accession_id": "A-1999-64",
+                    "title": "Sunset",
+                    "artist": "Väinö Blomstedt",
+                    "year": "1898",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3858509.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/552266",
+                    "width": 4000,
+                    "height": 2705,
+                    "title_translations": {
+                        "zh-CN": "日落",
+                        "zh-TW": "日落",
+                        "fi": "Auringonlasku"
+                    }
+                },
+                {
+                    "id": "402613",
+                    "accession_id": "A II 1255",
+                    "title": "The Island",
+                    "artist": "Einar Ilmoni",
+                    "year": "1910–1911",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1344900.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/402613",
+                    "width": 4000,
+                    "height": 2851,
+                    "title_translations": {
+                        "zh-CN": "小岛",
+                        "zh-TW": "小島",
+                        "fi": "Saari"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "fng_schjerfbeck",
+            "name": "Helene Schjerfbeck",
+            "name_translations": {
+                "ja": "ヘレン・シャルフベック",
+                "ru": "Хелена Шерфбек",
+                "uk": "Гелена Шерфбек",
+                "zh-CN": "海伦·谢尔夫贝克",
+                "zh-TW": "海倫·謝爾夫貝克"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "624337",
+                    "accession_id": "A I 223",
+                    "title": "The Convalescent",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1888",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3258601.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/624337",
+                    "width": 4000,
+                    "height": 3424,
+                    "title_translations": {
+                        "zh-CN": "康复期病人",
+                        "zh-TW": "康復期病人",
+                        "fi": "Toipilas"
+                    }
+                },
+                {
+                    "id": "418351",
+                    "accession_id": "A II 963",
+                    "title": "Girls Reading",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1907",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1202535.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/418351",
+                    "width": 4000,
+                    "height": 3349,
+                    "title_translations": {
+                        "zh-CN": "读书的女孩们",
+                        "zh-TW": "讀書的女孩們",
+                        "fi": "Lukevat tytöt"
+                    }
+                },
+                {
+                    "id": "409402",
+                    "accession_id": "A-2012-308",
+                    "title": "Maria",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1909",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1449727.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/409402",
+                    "width": 4000,
+                    "height": 3133,
+                    "title_translations": {
+                        "zh-CN": "玛丽亚",
+                        "zh-TW": "瑪麗亞"
+                    }
+                },
+                {
+                    "id": "413274",
+                    "accession_id": "A II 1539",
+                    "title": "Mother and Child",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1886",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1225450.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/413274",
+                    "width": 4000,
+                    "height": 3166,
+                    "title_translations": {
+                        "zh-CN": "母与子",
+                        "zh-TW": "母與子",
+                        "fi": "Äiti ja lapsi"
+                    }
+                },
+                {
+                    "id": "455196",
+                    "accession_id": "A III 2309",
+                    "title": "Mother and Child",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1917",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2140360.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/455196",
+                    "width": 4000,
+                    "height": 3995,
+                    "title_translations": {
+                        "zh-CN": "母与子",
+                        "zh-TW": "母與子",
+                        "fi": "Äiti ja lapsi"
+                    }
+                },
+                {
+                    "id": "1963228",
+                    "accession_id": "A-2020-227",
+                    "title": "Girl from Barösund",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1885–1890",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1522426.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/1963228",
+                    "width": 4000,
+                    "height": 2999,
+                    "title_translations": {
+                        "zh-CN": "巴勒松的女孩",
+                        "zh-TW": "巴勒松的女孩",
+                        "fi": "Tyttö Barösundista"
+                    }
+                },
+                {
+                    "id": "622654",
+                    "accession_id": "A II 1023",
+                    "title": "Costume Picture I",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1908–1909",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1238282.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/622654",
+                    "width": 4000,
+                    "height": 3198,
+                    "title_translations": {
+                        "zh-CN": "服饰画 I",
+                        "zh-TW": "服飾畫 I",
+                        "fi": "Pukukuva I"
+                    }
+                },
+                {
+                    "id": "510536",
+                    "accession_id": "A-1995-68",
+                    "title": "Little Liisa",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1879",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2801130.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/510536",
+                    "width": 4000,
+                    "height": 3615,
+                    "title_translations": {
+                        "zh-CN": "小莉萨",
+                        "zh-TW": "小莉薩",
+                        "fi": "Pikku Liisa"
+                    }
+                },
+                {
+                    "id": "5791501",
+                    "accession_id": "A-2024-38",
+                    "title": "Head of a Girl",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1882",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3643438.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/5791501",
+                    "width": 4000,
+                    "height": 2876,
+                    "title_translations": {
+                        "zh-CN": "少女头像",
+                        "zh-TW": "少女頭像",
+                        "fi": "Tytön pää"
+                    }
+                },
+                {
+                    "id": "485794",
+                    "accession_id": "A IV 3650",
+                    "title": "Two Profiles",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1881",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3891927.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/485794",
+                    "width": 4000,
+                    "height": 2577,
+                    "title_translations": {
+                        "zh-CN": "两个侧影",
+                        "zh-TW": "兩個側影",
+                        "fi": "Kaksi naisprofiilia (etualalla Marianne Preindelsberger)"
+                    }
+                },
+                {
+                    "id": "511292",
+                    "accession_id": "A-1995-73",
+                    "title": "Tammisaari Church",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1890–1891",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2801162.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/511292",
+                    "width": 4000,
+                    "height": 2522,
+                    "title_translations": {
+                        "zh-CN": "塔米萨里教堂",
+                        "zh-TW": "塔米薩里教堂",
+                        "fi": "Tammisaaren kirkko"
+                    }
+                },
+                {
+                    "id": "596746",
+                    "accession_id": "A-2005-135",
+                    "title": "Sjundby Manor",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1927",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1226351.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/596746",
+                    "width": 4000,
+                    "height": 3346,
+                    "title_translations": {
+                        "zh-CN": "雄德比庄园",
+                        "zh-TW": "雄德比莊園",
+                        "fi": "Sjundbyn kartano"
+                    }
+                },
+                {
+                    "id": "468325",
+                    "accession_id": "A IV 3382",
+                    "title": "Still Life in Green",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "c. 1930",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1353888.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/468325",
+                    "width": 4000,
+                    "height": 2567,
+                    "title_translations": {
+                        "zh-CN": "绿色静物",
+                        "zh-TW": "綠色靜物",
+                        "fi": "Vihreä asetelma"
+                    }
+                },
+                {
+                    "id": "612160",
+                    "accession_id": "A-2008-647",
+                    "title": "Red Apples",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1915",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1493477.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/612160",
+                    "width": 4000,
+                    "height": 3997,
+                    "title_translations": {
+                        "zh-CN": "红苹果",
+                        "zh-TW": "紅蘋果",
+                        "fi": "Punaiset omenat"
+                    }
+                },
+                {
+                    "id": "473298",
+                    "accession_id": "A IV 2994",
+                    "title": "The Seamstress (The Working Woman)",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1905",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/3882257.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/473298",
+                    "width": 2000,
+                    "height": 2262,
+                    "title_translations": {
+                        "zh-CN": "女裁缝（劳动妇女）",
+                        "zh-TW": "女裁縫（勞動婦女）",
+                        "fi": "Ompelijatar (Työläisnainen)"
+                    }
+                },
+                {
+                    "id": "596778",
+                    "accession_id": "A-2005-138",
+                    "title": "Granny",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1907",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/246364.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/596778",
+                    "width": 2000,
+                    "height": 2234,
+                    "title_translations": {
+                        "zh-CN": "祖母",
+                        "zh-TW": "祖母",
+                        "fi": "Mummo (\"Mommo\")"
+                    }
+                },
+                {
+                    "id": "450933",
+                    "accession_id": "A III 2634",
+                    "title": "Girl on the Sand",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1912",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/331345.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/450933",
+                    "width": 2000,
+                    "height": 2313,
+                    "title_translations": {
+                        "zh-CN": "沙坑里的女孩",
+                        "zh-TW": "沙坑裡的女孩",
+                        "fi": "Tyttö hiekkakuopassa"
+                    }
+                },
+                {
+                    "id": "399658",
+                    "accession_id": "A II 1065",
+                    "title": "Self-Portrait, Black Background",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1915",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/1225302.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/399658",
+                    "width": 2000,
+                    "height": 2564,
+                    "title_translations": {
+                        "zh-CN": "黑色背景的自画像",
+                        "zh-TW": "黑色背景的自畫像",
+                        "fi": "Mustataustainen omakuva"
+                    }
+                },
+                {
+                    "id": "546361",
+                    "accession_id": "A-2005-107",
+                    "title": "Girl from California I",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1919",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1202564.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/546361",
+                    "width": 4000,
+                    "height": 4151,
+                    "title_translations": {
+                        "zh-CN": "加州女孩 I",
+                        "zh-TW": "加州女孩 I",
+                        "fi": "Kalifornialainen I"
+                    }
+                },
+                {
+                    "id": "422394",
+                    "accession_id": "A-2016-51",
+                    "title": "Self-Portrait",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1912",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/243443.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/422394",
+                    "width": 4000,
+                    "height": 4189,
+                    "title_translations": {
+                        "zh-CN": "自画像",
+                        "zh-TW": "自畫像",
+                        "fi": "Omakuva"
+                    }
+                },
+                {
+                    "id": "594229",
+                    "accession_id": "A-2005-132",
+                    "title": "Annuli Reading",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1923",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/1290974.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/594229",
+                    "width": 2000,
+                    "height": 2477,
+                    "title_translations": {
+                        "zh-CN": "读书的安努莉",
+                        "zh-TW": "讀書的安努莉",
+                        "fi": "Annuli lukee"
+                    }
+                },
+                {
+                    "id": "521022",
+                    "accession_id": "A-2002-454",
+                    "title": "Shadow on the Wall II (Green Bench)",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1928",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/235006.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/521022",
+                    "width": 2000,
+                    "height": 2454,
+                    "title_translations": {
+                        "zh-CN": "墙上的影子 II（绿色长椅）",
+                        "zh-TW": "牆上的影子 II（綠色長椅）",
+                        "fi": "Varjo muurilla II (Vihreä penkki)"
+                    }
+                },
+                {
+                    "id": "485483",
+                    "accession_id": "A IV 3680",
+                    "title": "The Door",
+                    "artist": "Helene Schjerfbeck",
+                    "year": "1884",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/331267.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/485483",
+                    "width": 2000,
+                    "height": 2499,
+                    "title_translations": {
+                        "zh-CN": "门",
+                        "zh-TW": "門",
+                        "fi": "Ovi (Vanha luostarinsali)"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "fng_gallen_kallela",
+            "name": "Akseli Gallen-Kallela",
+            "name_translations": {
+                "ja": "アクセリ・ガッレン＝カッレラ",
+                "ru": "Аксели Галлен-Каллела",
+                "uk": "Аксель Галлен-Каллела",
+                "zh-CN": "阿克塞利·加伦-卡勒拉",
+                "zh-TW": "阿克塞利·加倫-卡勒拉"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "438877",
+                    "accession_id": "A III 2151",
+                    "title": "The Giant Pike",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1904",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1739094.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/438877",
+                    "width": 4000,
+                    "height": 4232,
+                    "title_translations": {
+                        "zh-CN": "巨型梭子鱼",
+                        "zh-TW": "巨型梭子魚",
+                        "fi": "Suuri hauki"
+                    }
+                },
+                {
+                    "id": "611596",
+                    "accession_id": "A III 2147",
+                    "title": "The Lamenting Boat",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1906",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1738906.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/611596",
+                    "width": 4000,
+                    "height": 2729,
+                    "title_translations": {
+                        "zh-CN": "哀叹的小船",
+                        "zh-TW": "哀嘆的小船",
+                        "fi": "Purren valitus"
+                    }
+                },
+                {
+                    "id": "398201",
+                    "accession_id": "A II 1144",
+                    "title": "Cow and Boy",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1885",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3917728.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/398201",
+                    "width": 4000,
+                    "height": 2559,
+                    "title_translations": {
+                        "zh-CN": "母牛与男孩",
+                        "zh-TW": "母牛與男孩",
+                        "fi": "Lehmä ja poika"
+                    }
+                },
+                {
+                    "id": "611104",
+                    "accession_id": "A III 2144",
+                    "title": "Kullervo Sets off for Battle",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1901",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1653616.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/611104",
+                    "width": 4000,
+                    "height": 2739,
+                    "title_translations": {
+                        "zh-CN": "库勒沃出征",
+                        "zh-TW": "庫勒沃出征",
+                        "fi": "Kullervon sotaanlähtö"
+                    }
+                },
+                {
+                    "id": "613286",
+                    "accession_id": "A III 2146",
+                    "title": "Kullervo Herding his Wild Flocks",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1917",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1857972.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/613286",
+                    "width": 4000,
+                    "height": 4070,
+                    "title_translations": {
+                        "zh-CN": "库勒沃与野兽",
+                        "zh-TW": "庫勒沃與野獸",
+                        "fi": "Kullervo petokarjoineen"
+                    }
+                },
+                {
+                    "id": "389724",
+                    "accession_id": "A I 513",
+                    "title": "The Forging of the Sampo",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1893",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/2140465.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/389724",
+                    "width": 2000,
+                    "height": 2665,
+                    "title_translations": {
+                        "zh-CN": "锻造三宝",
+                        "zh-TW": "鍛造三寶",
+                        "fi": "Sammon taonta"
+                    }
+                },
+                {
+                    "id": "430076",
+                    "accession_id": "A III 1924:78",
+                    "title": "A House of Stout Logs",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1906",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/248681.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/430076",
+                    "width": 4000,
+                    "height": 2474,
+                    "title_translations": {
+                        "zh-CN": "结实的木屋",
+                        "zh-TW": "結實的木屋",
+                        "fi": "Pirtin salvoksella"
+                    }
+                },
+                {
+                    "id": "524858",
+                    "accession_id": "A-2002-585",
+                    "title": "Lakeside Landscape",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1911",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1226510.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/524858",
+                    "width": 4000,
+                    "height": 3750,
+                    "title_translations": {
+                        "zh-CN": "湖畔风景",
+                        "zh-TW": "湖畔風景",
+                        "fi": "Järvimaisema"
+                    }
+                },
+                {
+                    "id": "394739",
+                    "accession_id": "A II 1139",
+                    "title": "Light behind the Clouds",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1899",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1225473.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/394739",
+                    "width": 4000,
+                    "height": 3968,
+                    "title_translations": {
+                        "zh-CN": "云后的光",
+                        "zh-TW": "雲後的光",
+                        "fi": "Valoa pilvien välistä"
+                    }
+                },
+                {
+                    "id": "470662",
+                    "accession_id": "A III 2607",
+                    "title": "Evening Landscape",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1899",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1425591.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/470662",
+                    "width": 4000,
+                    "height": 3227,
+                    "title_translations": {
+                        "zh-CN": "黄昏风景",
+                        "zh-TW": "黃昏風景",
+                        "fi": "Iltamaisema"
+                    }
+                },
+                {
+                    "id": "613434",
+                    "accession_id": "A II 1133",
+                    "title": "Landscape with Sheep",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1884",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1459287.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/613434",
+                    "width": 4000,
+                    "height": 2539,
+                    "title_translations": {
+                        "zh-CN": "有羊群的村景",
+                        "zh-TW": "有羊群的村景",
+                        "fi": "Kylämaisema lampaineen"
+                    }
+                },
+                {
+                    "id": "616549",
+                    "accession_id": "A II 1248",
+                    "title": "Spruces in a Farmyard",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1887",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/1765233.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/616549",
+                    "width": 2000,
+                    "height": 2343,
+                    "title_translations": {
+                        "zh-CN": "农家院里的云杉",
+                        "zh-TW": "農家院裡的雲杉",
+                        "fi": "Kuusia karjapihassa"
+                    }
+                },
+                {
+                    "id": "431404",
+                    "accession_id": "A II 857",
+                    "title": "First Lesson",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1887–1889",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/1652623.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/431404",
+                    "width": 2000,
+                    "height": 2390,
+                    "title_translations": {
+                        "zh-CN": "第一课",
+                        "zh-TW": "第一課",
+                        "fi": "Ensi opetus"
+                    }
+                },
+                {
+                    "id": "448509",
+                    "accession_id": "A III 2224",
+                    "title": "Lost",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1886",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/1739139.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/448509",
+                    "width": 2000,
+                    "height": 2292,
+                    "title_translations": {
+                        "zh-CN": "迷路",
+                        "zh-TW": "迷路",
+                        "fi": "Eksynyt"
+                    }
+                },
+                {
+                    "id": "469534",
+                    "accession_id": "A III 2605",
+                    "title": "Portrait of Edvard Munch",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1895",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3872821.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/469534",
+                    "width": 4000,
+                    "height": 4300,
+                    "title_translations": {
+                        "zh-CN": "爱德华·蒙克像",
+                        "zh-TW": "愛德華·孟克像",
+                        "fi": "Edvard Munchin muotokuva"
+                    }
+                },
+                {
+                    "id": "444113",
+                    "accession_id": "A III 2223",
+                    "title": "Portrait of Maxim Gorky",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1906",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1859895.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/444113",
+                    "width": 4000,
+                    "height": 3153,
+                    "title_translations": {
+                        "zh-CN": "马克西姆·高尔基像",
+                        "zh-TW": "馬克西姆·高爾基像",
+                        "fi": "Maksim Gorkin muotokuva"
+                    }
+                },
+                {
+                    "id": "440907",
+                    "accession_id": "A III 2167",
+                    "title": "Mount Donia Sabuk",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1909",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1653606.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/440907",
+                    "width": 4000,
+                    "height": 3073,
+                    "title_translations": {
+                        "zh-CN": "多尼亚萨布克山",
+                        "zh-TW": "多尼亞薩布克山",
+                        "fi": "Donia Sabuk -vuori"
+                    }
+                },
+                {
+                    "id": "432394",
+                    "accession_id": "A III 2177",
+                    "title": "Mount Kenya",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1909–1910",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1718886.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/432394",
+                    "width": 4000,
+                    "height": 3116,
+                    "title_translations": {
+                        "zh-CN": "肯尼亚山",
+                        "zh-TW": "肯亞山"
+                    }
+                },
+                {
+                    "id": "431458",
+                    "accession_id": "A III 2176",
+                    "title": "Sunset on the Savannah",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1909",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1420614.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/431458",
+                    "width": 4000,
+                    "height": 3051,
+                    "title_translations": {
+                        "zh-CN": "草原上的日落",
+                        "zh-TW": "草原上的日落",
+                        "fi": "Auringonlasku aavikolla"
+                    }
+                },
+                {
+                    "id": "442466",
+                    "accession_id": "A III 2164",
+                    "title": "Zebras",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1909",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1425602.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/442466",
+                    "width": 4000,
+                    "height": 3023,
+                    "title_translations": {
+                        "zh-CN": "斑马",
+                        "zh-TW": "斑馬",
+                        "fi": "Seeproja"
+                    }
+                },
+                {
+                    "id": "443382",
+                    "accession_id": "A III 2169",
+                    "title": "Red Sea",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1910",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3531355.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/443382",
+                    "width": 4000,
+                    "height": 3118,
+                    "title_translations": {
+                        "zh-CN": "红海之滨",
+                        "zh-TW": "紅海之濱",
+                        "fi": "Punaisen meren rantaa"
+                    }
+                },
+                {
+                    "id": "443300",
+                    "accession_id": "A III 2157",
+                    "title": "Taos Home in Moonlight",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1925",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1653651.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/443300",
+                    "width": 4000,
+                    "height": 2549,
+                    "title_translations": {
+                        "zh-CN": "月光下的陶斯住所",
+                        "zh-TW": "月光下的陶斯住所",
+                        "fi": "Taoskoti kuutamossa"
+                    }
+                },
+                {
+                    "id": "440363",
+                    "accession_id": "A III 2161",
+                    "title": "Taos Mountains Shrouded in Clouds",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1924",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1739133.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/440363",
+                    "width": 4000,
+                    "height": 2993,
+                    "title_translations": {
+                        "zh-CN": "云中的陶斯群山",
+                        "zh-TW": "雲中的陶斯群山",
+                        "fi": "Taos-vuoret pilvien peitossa"
+                    }
+                },
+                {
+                    "id": "5954461",
+                    "accession_id": "A-2024-198",
+                    "title": "The Gate in Taos",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1925",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3872932.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/5954461",
+                    "width": 4000,
+                    "height": 3247,
+                    "title_translations": {
+                        "zh-CN": "陶斯的大门",
+                        "zh-TW": "陶斯的大門",
+                        "fi": "Taoksen portti"
+                    }
+                },
+                {
+                    "id": "388496",
+                    "accession_id": "A IV 2962",
+                    "title": "Spring, Study for the Jusélius Mausoleum Frescoes",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1903",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2206275.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/388496",
+                    "width": 4000,
+                    "height": 2121,
+                    "title_translations": {
+                        "zh-CN": "春（尤塞利乌斯陵墓壁画习作）",
+                        "zh-TW": "春（尤塞利烏斯陵墓壁畫習作）",
+                        "fi": "Kevät, esityö Juséliuksen mausoleumin freskoa varten"
+                    }
+                },
+                {
+                    "id": "428955",
+                    "accession_id": "A II 797",
+                    "title": "Winter, Study for the Jusélius Mausoleum Frescoes",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1902",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3795373.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/428955",
+                    "width": 4000,
+                    "height": 2091,
+                    "title_translations": {
+                        "zh-CN": "冬（尤塞利乌斯陵墓壁画习作）",
+                        "zh-TW": "冬（尤塞利烏斯陵墓壁畫習作）",
+                        "fi": "Talvi, esityö Juséliuksen mausoleumin freskoa varten"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "fng_sinebrychoff",
+            "name": "Old Masters at the Sinebrychoff",
+            "name_translations": {
+                "de": "Alte Meister im Sinebrychoff",
+                "es": "Maestros antiguos del Sinebrychoff",
+                "fr": "Maîtres anciens du Sinebrychoff",
+                "it": "Antichi maestri al Sinebrychoff",
+                "ja": "シネブリュコフ美術館の古典絵画",
+                "pt": "Velhos mestres no Sinebrychoff",
+                "ru": "Старые мастера в Синебрюхове",
+                "uk": "Старі майстри в Синебрюхові",
+                "zh-CN": "西内布吕科夫美术馆的古典绘画",
+                "zh-TW": "西內布呂科夫美術館的古典繪畫"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "386563",
+                    "accession_id": "S-1998-166",
+                    "title": "Sailing Ships in a Storm",
+                    "artist": "Pieter Jansz. van der Croos",
+                    "year": "1609–1670",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3555274.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/386563",
+                    "width": 4000,
+                    "height": 2604,
+                    "title_translations": {
+                        "zh-CN": "暴风雨中的帆船",
+                        "zh-TW": "暴風雨中的帆船",
+                        "fi": "Purjealuksia myrskyssä"
+                    }
+                },
+                {
+                    "id": "386228",
+                    "accession_id": "S-1998-508",
+                    "title": "Landscape with Ruins",
+                    "artist": "Bartholomeus Breenbergh",
+                    "year": "1598–1657",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/4040715.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/386228",
+                    "width": 4000,
+                    "height": 2950,
+                    "title_translations": {
+                        "zh-CN": "废墟风景",
+                        "zh-TW": "廢墟風景",
+                        "fi": "Rauniomaisema"
+                    }
+                },
+                {
+                    "id": "388398",
+                    "accession_id": "A II 868",
+                    "title": "Street in Stockholm (Drottninggatan)",
+                    "artist": "Elias Martin",
+                    "year": "1808",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/332074.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/388398",
+                    "width": 4000,
+                    "height": 2715,
+                    "title_translations": {
+                        "zh-CN": "斯德哥尔摩街景（女王街）",
+                        "zh-TW": "斯德哥爾摩街景（女王街）",
+                        "fi": "Katu Tukholmassa (Drottninggatan)"
+                    }
+                },
+                {
+                    "id": "392848",
+                    "accession_id": "A I 673",
+                    "title": "A Dutch Townscape",
+                    "artist": "Aert van der Neer",
+                    "year": "c. 1640–1649",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3933003.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/392848",
+                    "width": 4000,
+                    "height": 3021,
+                    "title_translations": {
+                        "zh-CN": "荷兰城镇风光",
+                        "zh-TW": "荷蘭城鎮風光",
+                        "fi": "Kaupunkinäkymä Hollannista"
+                    }
+                },
+                {
+                    "id": "388924",
+                    "accession_id": "S 118",
+                    "title": "River in Moonlight",
+                    "artist": "Aert van der Neer",
+                    "year": "c. 1640–1649",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/4031199.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/388924",
+                    "width": 4000,
+                    "height": 3242,
+                    "title_translations": {
+                        "zh-CN": "月光下的河",
+                        "zh-TW": "月光下的河",
+                        "fi": "Kuutamo joella"
+                    }
+                },
+                {
+                    "id": "390013",
+                    "accession_id": "A I 683",
+                    "title": "A Wooded Hill",
+                    "artist": "Attributed to Jacob van Ruisdael",
+                    "year": "1645–1682",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1635721.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/390013",
+                    "width": 4000,
+                    "height": 2678,
+                    "title_translations": {
+                        "zh-CN": "林木山坡",
+                        "zh-TW": "林木山坡",
+                        "fi": "Metsäinen rinne"
+                    }
+                },
+                {
+                    "id": "393158",
+                    "accession_id": "S 117",
+                    "title": "River Landscape with the Ruins of Egmond Castle",
+                    "artist": "Salomon Jacobsz. van Ruysdael",
+                    "year": "1641",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/307513.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/393158",
+                    "width": 4000,
+                    "height": 2911,
+                    "title_translations": {
+                        "zh-CN": "埃格蒙德城堡废墟河景",
+                        "zh-TW": "埃格蒙德城堡廢墟河景",
+                        "fi": "Jokimaisema, Egmondin linnan raunio"
+                    }
+                },
+                {
+                    "id": "386735",
+                    "accession_id": "S-2002-50",
+                    "title": "A Southern Port in France",
+                    "artist": "Joseph Vernet",
+                    "year": "1738–1739",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1639631.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/386735",
+                    "width": 4000,
+                    "height": 2715,
+                    "title_translations": {
+                        "zh-CN": "法国南部港口",
+                        "zh-TW": "法國南部港口",
+                        "fi": "Satama Etelä-Ranskassa"
+                    }
+                },
+                {
+                    "id": "528163",
+                    "accession_id": "A-2002-576",
+                    "title": "The Bay of Naples",
+                    "artist": "Ivan Aivazovski",
+                    "year": "1844",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3949895.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/528163",
+                    "width": 4000,
+                    "height": 2640,
+                    "title_translations": {
+                        "zh-CN": "那不勒斯湾",
+                        "zh-TW": "那不勒斯灣",
+                        "fi": "Napolinlahti"
+                    }
+                },
+                {
+                    "id": "612065",
+                    "accession_id": "A I 306",
+                    "title": "Landscape, Evening Mood",
+                    "artist": "Jean-Baptiste-Camille Corot",
+                    "year": "1830–1875",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3555043.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/612065",
+                    "width": 4000,
+                    "height": 3080,
+                    "title_translations": {
+                        "zh-CN": "风景，黄昏",
+                        "zh-TW": "風景，黃昏",
+                        "fi": "Maisema, iltatunnelma"
+                    }
+                },
+                {
+                    "id": "625981",
+                    "accession_id": "A I 309",
+                    "title": "The Rising Moon on the River Bank",
+                    "artist": "Charles-François Daubigny",
+                    "year": "1874",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3550414.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/625981",
+                    "width": 4000,
+                    "height": 2240,
+                    "title_translations": {
+                        "zh-CN": "河岸月出",
+                        "zh-TW": "河岸月出",
+                        "fi": "Joenranta kuun noustessa"
+                    }
+                },
+                {
+                    "id": "392920",
+                    "accession_id": "A I 521",
+                    "title": "Moonlight by the Sea",
+                    "artist": "Charles-François Daubigny",
+                    "year": "1840–1878",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3535909.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/392920",
+                    "width": 4000,
+                    "height": 2437,
+                    "title_translations": {
+                        "zh-CN": "海边月色",
+                        "zh-TW": "海邊月色",
+                        "fi": "Kuutamo meren rannalla"
+                    }
+                },
+                {
+                    "id": "441534",
+                    "accession_id": "A III 1789",
+                    "title": "Alpine Landscape",
+                    "artist": "Alexandre Calame",
+                    "year": "1830–1864",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3555202.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/441534",
+                    "width": 4000,
+                    "height": 2964,
+                    "title_translations": {
+                        "zh-CN": "阿尔卑斯山风景",
+                        "zh-TW": "阿爾卑斯山風景",
+                        "fi": "Alppimaisema"
+                    }
+                },
+                {
+                    "id": "410834",
+                    "accession_id": "A II 1412",
+                    "title": "Fête Champêtre",
+                    "artist": "Jean-Baptiste Pater",
+                    "year": "1715–1736",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2510340.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/410834",
+                    "width": 4000,
+                    "height": 3267,
+                    "title_translations": {
+                        "zh-CN": "田园游乐会",
+                        "zh-TW": "田園遊樂會"
+                    }
+                },
+                {
+                    "id": "390547",
+                    "accession_id": "A I 544",
+                    "title": "Village Feast",
+                    "artist": "David Teniers the Younger",
+                    "year": "",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/258569.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/390547",
+                    "width": 4000,
+                    "height": 2990,
+                    "title_translations": {
+                        "zh-CN": "乡村节庆",
+                        "zh-TW": "鄉村節慶",
+                        "fi": "Kyläjuhla"
+                    }
+                },
+                {
+                    "id": "442302",
+                    "accession_id": "A III 1838",
+                    "title": "Harbour Scene",
+                    "artist": "Johannes Storck",
+                    "year": "1673",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3555207.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/442302",
+                    "width": 4000,
+                    "height": 2970,
+                    "title_translations": {
+                        "zh-CN": "港口风景",
+                        "zh-TW": "港口風景",
+                        "fi": "Satamakuva"
+                    }
+                },
+                {
+                    "id": "1882239",
+                    "accession_id": "S-2019-491",
+                    "title": "John the Baptist Gathering Flowers for his Parents",
+                    "artist": "Jacopo Bassano",
+                    "year": "1559–1560",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1639664.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/1882239",
+                    "width": 4000,
+                    "height": 3036,
+                    "title_translations": {
+                        "zh-CN": "施洗约翰为父母采花",
+                        "zh-TW": "施洗約翰為父母採花",
+                        "fi": "Johannes Kastaja kerää kukkia vanhemmilleen"
+                    }
+                },
+                {
+                    "id": "431317",
+                    "accession_id": "A III 2444",
+                    "title": "Still Life",
+                    "artist": "Bartolomé Pérez",
+                    "year": "1654–1693",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2516380.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/431317",
+                    "width": 4000,
+                    "height": 3275,
+                    "title_translations": {
+                        "zh-CN": "静物",
+                        "zh-TW": "靜物",
+                        "fi": "Asetelma"
+                    }
+                },
+                {
+                    "id": "445896",
+                    "accession_id": "A III 2246",
+                    "title": "Still Life",
+                    "artist": "Pieter de Ring",
+                    "year": "1641–1660",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/329820.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/445896",
+                    "width": 4000,
+                    "height": 3762,
+                    "title_translations": {
+                        "zh-CN": "静物",
+                        "zh-TW": "靜物",
+                        "fi": "Asetelma"
+                    }
+                },
+                {
+                    "id": "388090",
+                    "accession_id": "S-2004-64",
+                    "title": "Still Life with Fruit",
+                    "artist": "Gertrud Metz",
+                    "year": "1750–1793",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2517082.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/388090",
+                    "width": 4000,
+                    "height": 3210,
+                    "title_translations": {
+                        "zh-CN": "水果静物",
+                        "zh-TW": "水果靜物",
+                        "fi": "Hedelmäasetelma"
+                    }
+                },
+                {
+                    "id": "618490",
+                    "accession_id": "A I 390",
+                    "title": "The Park of the Palace Huis ten Bosch",
+                    "artist": "Antonie Jansz. van der Croos",
+                    "year": "1650",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2516328.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/618490",
+                    "width": 4000,
+                    "height": 3202,
+                    "title_translations": {
+                        "zh-CN": "豪斯登堡宫花园",
+                        "zh-TW": "豪斯登堡宮花園",
+                        "fi": "Huis ten Bosch -linnan puisto"
+                    }
+                },
+                {
+                    "id": "616452",
+                    "accession_id": "A II 1254:11",
+                    "title": "The Sognefjord Meets the Sea",
+                    "artist": "Wilhelm Maximilian Carpelan",
+                    "year": "1819",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3292475.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/616452",
+                    "width": 4000,
+                    "height": 2413,
+                    "title_translations": {
+                        "zh-CN": "松恩峡湾入海处",
+                        "zh-TW": "松恩峽灣入海處",
+                        "fi": "Sognevuono yhtyy mereen"
+                    }
+                },
+                {
+                    "id": "623109",
+                    "accession_id": "S 98",
+                    "title": "Two Sisters",
+                    "artist": "Attributed to Cornelis de Vos",
+                    "year": "c. 1610–1615",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1628507.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/623109",
+                    "width": 4000,
+                    "height": 3324,
+                    "title_translations": {
+                        "zh-CN": "两姐妹",
+                        "zh-TW": "兩姐妹",
+                        "fi": "Kaksi sisarta"
+                    }
+                },
+                {
+                    "id": "384023",
+                    "accession_id": "S-2005-65",
+                    "title": "A Musical Company",
+                    "artist": "Dirck Barendsz.",
+                    "year": "1615",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/247198.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/384023",
+                    "width": 4000,
+                    "height": 2738,
+                    "title_translations": {
+                        "zh-CN": "奏乐的人们",
+                        "zh-TW": "奏樂的人們",
+                        "fi": "Musisoiva seurue"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "fng_artistic_nudes",
+            "name": "Artistic Nudes",
+            "name_translations": {
+                "de": "Künstlerische Akte",
+                "es": "Desnudos Artísticos",
+                "fr": "Nus Artistiques",
+                "it": "Nudi Artistici",
+                "ja": "芸術的なヌード",
+                "pt": "Nus Artísticos",
+                "ru": "Художественные Ню",
+                "uk": "Художні ню",
+                "zh-CN": "艺术裸体",
+                "zh-TW": "藝術裸體"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "388700",
+                    "accession_id": "A I 535",
+                    "title": "Girls Bathing in the Open Air",
+                    "artist": "Anders Zorn",
+                    "year": "1890",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3892392.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/388700",
+                    "width": 4000,
+                    "height": 2693,
+                    "title_translations": {
+                        "zh-CN": "露天沐浴的少女",
+                        "zh-TW": "露天沐浴的少女",
+                        "fi": "Kylpeviä tyttöjä ulkosalla (Ulkona)"
+                    }
+                },
+                {
+                    "id": "501754",
+                    "accession_id": "A-1995-96",
+                    "title": "Oceanides",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1909",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3884822.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/501754",
+                    "width": 4000,
+                    "height": 2970,
+                    "title_translations": {
+                        "zh-CN": "海洋仙女",
+                        "zh-TW": "海洋仙女",
+                        "fi": "Aallottaria"
+                    }
+                },
+                {
+                    "id": "392351",
+                    "accession_id": "A I 518",
+                    "title": "Aino Myth, Triptych",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1891",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3783660.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/392351",
+                    "width": 4000,
+                    "height": 1930,
+                    "title_translations": {
+                        "zh-CN": "艾诺传说（三联画）",
+                        "zh-TW": "艾諾傳說（三聯畫）",
+                        "fi": "Aino-taru, triptyykki"
+                    }
+                },
+                {
+                    "id": "404770",
+                    "accession_id": "A II 911",
+                    "title": "Väinämöinen's Voyage",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1909",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1652633.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/404770",
+                    "width": 4000,
+                    "height": 2022,
+                    "title_translations": {
+                        "zh-CN": "万奈摩宁的航行",
+                        "zh-TW": "萬奈摩寧的航行",
+                        "fi": "Väinämöisen venematka"
+                    }
+                },
+                {
+                    "id": "406099",
+                    "accession_id": "A II 1335",
+                    "title": "The Nude",
+                    "artist": "Valle Rosenberg",
+                    "year": "1913",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3264457.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/406099",
+                    "width": 4000,
+                    "height": 2563,
+                    "title_translations": {
+                        "zh-CN": "裸体",
+                        "zh-TW": "裸體",
+                        "fi": "Alaston"
+                    }
+                },
+                {
+                    "id": "399606",
+                    "accession_id": "A II 1034",
+                    "title": "Nude",
+                    "artist": "Tyko Sallinen",
+                    "year": "1911",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/3309004.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/399606",
+                    "width": 2000,
+                    "height": 2544,
+                    "title_translations": {
+                        "zh-CN": "裸体",
+                        "zh-TW": "裸體",
+                        "fi": "Alaston"
+                    }
+                },
+                {
+                    "id": "486808",
+                    "accession_id": "A V 4377",
+                    "title": "The Nude",
+                    "artist": "Tyko Sallinen",
+                    "year": "1910",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/1225848.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/486808",
+                    "width": 2000,
+                    "height": 2298,
+                    "title_translations": {
+                        "zh-CN": "裸体",
+                        "zh-TW": "裸體",
+                        "fi": "Alaston"
+                    }
+                },
+                {
+                    "id": "412492",
+                    "accession_id": "A II 1608:59",
+                    "title": "The Nude",
+                    "artist": "Magnus Enckell",
+                    "year": "1890–1925",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/1458421.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/412492",
+                    "width": 2000,
+                    "height": 2652,
+                    "title_translations": {
+                        "zh-CN": "裸体",
+                        "zh-TW": "裸體",
+                        "fi": "Alaston"
+                    }
+                },
+                {
+                    "id": "421285",
+                    "accession_id": "A II 882",
+                    "title": "Nude Model",
+                    "artist": "Magnus Enckell",
+                    "year": "1909",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/1458812.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/421285",
+                    "width": 2000,
+                    "height": 2631,
+                    "title_translations": {
+                        "zh-CN": "裸体模特",
+                        "zh-TW": "裸體模特",
+                        "fi": "Alaston malli"
+                    }
+                },
+                {
+                    "id": "529826",
+                    "accession_id": "A-2006-44",
+                    "title": "Diana and Endymion I",
+                    "artist": "Magnus Enckell",
+                    "year": "1921",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1466461.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/529826",
+                    "width": 4000,
+                    "height": 3705,
+                    "title_translations": {
+                        "zh-CN": "狄安娜与恩底弥翁 I",
+                        "zh-TW": "狄安娜與恩底彌翁 I",
+                        "fi": "Diana ja Endymion I"
+                    }
+                },
+                {
+                    "id": "485331",
+                    "accession_id": "A IV 3687",
+                    "title": "Model with Mirror",
+                    "artist": "Ellen Thesleff",
+                    "year": "1924",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/1231608.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/485331",
+                    "width": 4000,
+                    "height": 4005,
+                    "title_translations": {
+                        "zh-CN": "持镜的模特",
+                        "zh-TW": "持鏡的模特",
+                        "fi": "Malli ja peili"
+                    }
+                },
+                {
+                    "id": "430967",
+                    "accession_id": "A II 855",
+                    "title": "Model",
+                    "artist": "Henri-Edmond Cross",
+                    "year": "1900–1909",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/3298516.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/430967",
+                    "width": 2000,
+                    "height": 2400,
+                    "title_translations": {
+                        "zh-CN": "模特",
+                        "zh-TW": "模特",
+                        "fi": "Malli"
+                    }
+                },
+                {
+                    "id": "401710",
+                    "accession_id": "A II 1427",
+                    "title": "Female Nude",
+                    "artist": "Georges Lemmen",
+                    "year": "",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/3279756.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/401710",
+                    "width": 2000,
+                    "height": 2584,
+                    "title_translations": {
+                        "zh-CN": "女性裸体",
+                        "zh-TW": "女性裸體",
+                        "fi": "Alaston naismalli"
+                    }
+                },
+                {
+                    "id": "384792",
+                    "accession_id": "A II 763",
+                    "title": "Model",
+                    "artist": "Pierre Puvis de Chavannes",
+                    "year": "1875–1889",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/3298479.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/384792",
+                    "width": 2000,
+                    "height": 3223,
+                    "title_translations": {
+                        "zh-CN": "女模特",
+                        "zh-TW": "女模特",
+                        "fi": "Naismalli"
+                    }
+                },
+                {
+                    "id": "402557",
+                    "accession_id": "A II 907",
+                    "title": "Ulysses with Calypso",
+                    "artist": "Maurice Denis",
+                    "year": "1905",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3308975.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/402557",
+                    "width": 4000,
+                    "height": 2802,
+                    "title_translations": {
+                        "zh-CN": "尤利西斯与卡吕普索",
+                        "zh-TW": "尤利西斯與卡呂普索",
+                        "fi": "Odysseus ja Kalypso"
+                    }
+                },
+                {
+                    "id": "392536",
+                    "accession_id": "A I 561",
+                    "title": "Odalisque",
+                    "artist": "Richard Hall",
+                    "year": "1883",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2724921.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/392536",
+                    "width": 4000,
+                    "height": 2571,
+                    "title_translations": {
+                        "zh-CN": "宫女",
+                        "zh-TW": "宮女",
+                        "fi": "Odaliski"
+                    }
+                },
+                {
+                    "id": "672971",
+                    "accession_id": "A-2018-51",
+                    "title": "Reclining Nude",
+                    "artist": "Santeri Salokivi",
+                    "year": "",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2629535.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/672971",
+                    "width": 4000,
+                    "height": 2346,
+                    "title_translations": {
+                        "zh-CN": "斜卧的裸女",
+                        "zh-TW": "斜臥的裸女",
+                        "fi": "Lepäävä alaston"
+                    }
+                },
+                {
+                    "id": "400012",
+                    "accession_id": "A II 1048",
+                    "title": "Female Nude, Academy Study",
+                    "artist": "Albert Edelfelt",
+                    "year": "1874",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/1877973.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/400012",
+                    "width": 2000,
+                    "height": 2477,
+                    "title_translations": {
+                        "zh-CN": "女性裸体（学院习作）",
+                        "zh-TW": "女性裸體（學院習作）",
+                        "fi": "Naismalli, akatemiaharjoitelma"
+                    }
+                },
+                {
+                    "id": "624321",
+                    "accession_id": "A I 215 A",
+                    "title": "Male Model, Academy Study",
+                    "artist": "Albert Edelfelt",
+                    "year": "1874–1875",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/2700256.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/624321",
+                    "width": 2000,
+                    "height": 2473,
+                    "title_translations": {
+                        "zh-CN": "男模特（学院习作）",
+                        "zh-TW": "男模特（學院習作）",
+                        "fi": "Miesmalli, akatemiaharjoitelma"
+                    }
+                },
+                {
+                    "id": "471764",
+                    "accession_id": "A III 2611",
+                    "title": "Nude Male Model",
+                    "artist": "Akseli Gallen-Kallela",
+                    "year": "1888",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/4113196.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/471764",
+                    "width": 2000,
+                    "height": 2494,
+                    "title_translations": {
+                        "zh-CN": "男性裸体模特",
+                        "zh-TW": "男性裸體模特",
+                        "fi": "Alaston miesmalli"
+                    }
+                },
+                {
+                    "id": "399258",
+                    "accession_id": "A II 908",
+                    "title": "Bathing Men",
+                    "artist": "Edvard Munch",
+                    "year": "1907–1908",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3309011.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/399258",
+                    "width": 4000,
+                    "height": 3602,
+                    "title_translations": {
+                        "zh-CN": "沐浴的男人",
+                        "zh-TW": "沐浴的男人",
+                        "fi": "Kylpeviä miehiä"
+                    }
+                },
+                {
+                    "id": "385284",
+                    "accession_id": "S-1996-158",
+                    "title": "Diana Sleeping",
+                    "artist": "Attributed to Agostino Carracci",
+                    "year": "",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/4047346.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/385284",
+                    "width": 4000,
+                    "height": 3289,
+                    "title_translations": {
+                        "zh-CN": "熟睡的狄安娜",
+                        "zh-TW": "熟睡的狄安娜",
+                        "fi": "Nukkuva Diana"
+                    }
+                },
+                {
+                    "id": "390567",
+                    "accession_id": "A I 548",
+                    "title": "Danaë",
+                    "artist": "Attributed to François Boucher",
+                    "year": "1723–1770",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/2000/3827944.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/390567",
+                    "width": 2000,
+                    "height": 2494,
+                    "title_translations": {
+                        "zh-CN": "达那厄",
+                        "zh-TW": "達那厄"
+                    }
+                },
+                {
+                    "id": "389546",
+                    "accession_id": "A I 665",
+                    "title": "Women Bathing",
+                    "artist": "Cornelis van Poelenburch",
+                    "year": "",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/4040713.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/389546",
+                    "width": 4000,
+                    "height": 2934,
+                    "title_translations": {
+                        "zh-CN": "沐浴的女人",
+                        "zh-TW": "沐浴的女人",
+                        "fi": "Kylpeviä naisia"
+                    }
+                },
+                {
+                    "id": "613368",
+                    "accession_id": "A I 318",
+                    "title": "Bathing Nymphs",
+                    "artist": "Daniel Vertangen",
+                    "year": "1618–1684",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/2516184.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/613368",
+                    "width": 4000,
+                    "height": 3379,
+                    "title_translations": {
+                        "zh-CN": "沐浴的宁芙",
+                        "zh-TW": "沐浴的寧芙",
+                        "fi": "Kylpeviä nymfejä"
+                    }
+                },
+                {
+                    "id": "621861",
+                    "accession_id": "S-2004-59",
+                    "title": "The Judgement of Paris",
+                    "artist": "Frans Wouters",
+                    "year": "1612–1659",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/3793364.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/621861",
+                    "width": 4000,
+                    "height": 2830,
+                    "title_translations": {
+                        "zh-CN": "帕里斯的评判",
+                        "zh-TW": "帕里斯的評判",
+                        "fi": "Pariksen tuomio"
+                    }
+                },
+                {
+                    "id": "625999",
+                    "accession_id": "A I 333",
+                    "title": "Diana at Rest",
+                    "artist": "David Klöcker Ehrenstrahl",
+                    "year": "",
+                    "image_url": "https://kokoelma.kansallisgalleria.fi/media-assets/1/jpg/4000/256632.jpg",
+                    "view_url": "https://kokoelma.kansallisgalleria.fi/en/object/625999",
+                    "width": 4000,
+                    "height": 2798,
+                    "title_translations": {
+                        "zh-CN": "休憩的狄安娜",
+                        "zh-TW": "休憩的狄安娜",
+                        "fi": "Lepäävä Diana"
+                    }
+                }
+            ]
+        }
+    ]
+}

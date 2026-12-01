@@ -42,7 +42,7 @@ func TestStoreScreenshots(t *testing.T) {
 	wp := wallpaper.GetInstance()
 	wp.Init(&screenshotManager{prefs: a.Preferences(), am: asset.NewManager()})
 
-	for _, lang := range []string{"zh", "en"} {
+	for _, lang := range []string{"zh", "zh-Hant", "en"} {
 		i18n.SetLanguage(lang)
 		save := func(name string, img image.Image) {
 			t.Helper()

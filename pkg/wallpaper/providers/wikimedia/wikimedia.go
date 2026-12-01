@@ -294,16 +294,31 @@ type wikimediaResponse struct {
 	} `json:"error"`
 }
 
-func (p *Provider) WithResolution(query string, width, height int) string {
-	constraint := fmt.Sprintf(" filew:>%d fileh:>%d", width, height)
-	if strings.HasPrefix(query, "search:") {
-		return query + constraint
+// QueryForSize implements provider.SizedQueryProvider: Commons queries return files of any size,
+// so only those large enough for a display are kept (docs/upstream-spice-2.8.md §9).
+//
+//   - Every fetched file is checked against the rule by the size it will be downloaded at (the
+//     scaled copy for an original too large to decode).
+//   - When both sides are required (smart crop), a search: query also asks Commons for them
+//     (“filew:>W fileh:>H”), so the pages are not mostly too small. Commons search cannot ask for
+//     “one side or the other”, so the whole-picture modes check on our side only.
+//   - A category: query keeps listing the category's members (generator=categorymembers) and is
+//     checked on our side. Rewriting it as a search (“incategory:”, as upstream once did) would
+//     change what it lists and stop at Commons' 10,000-result search limit.
+//   - A page: query (a gallery, like the built-in astronomy pictures) is checked on our side.
+//   - A query that names a size itself (filew:, fileh:) and a single file: are left as they are.
+func (p *Provider) QueryForSize(query string, rule provider.SizeRule) (string, func(width, height int) bool) {
+	lower := strings.ToLower(query)
+	if len(rule.Displays) == 0 || strings.HasPrefix(query, "file:") ||
+		strings.Contains(lower, "filew:") || strings.Contains(lower, "fileh:") {
+		return query, nil
 	}
-	if strings.HasPrefix(query, "category:") {
-		catName := strings.TrimPrefix(query, "category:")
-		return fmt.Sprintf("search:incategory:\"%s\"%s", catName, constraint)
+	if rule.BothSides && strings.HasPrefix(query, "search:") {
+		w, h := rule.Smallest()
+		// filew:>N means wider than N; the rule asks for at least the display's size.
+		query += fmt.Sprintf(" filew:>%d fileh:>%d", w-1, h-1)
 	}
-	return query
+	return query, rule.Fits
 }
 
 const (

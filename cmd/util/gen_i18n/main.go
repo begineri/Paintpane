@@ -29,6 +29,7 @@ var allowIdenticalToEnglish = map[string]bool{
 	"The Metropolitan Museum of Art":   true,
 	"Rijksmuseum":                      true,
 	"Cleveland Museum of Art":          true,
+	"Los Angeles County Museum of Art": true,
 	"Taipei, Taiwan":                   true,
 	"National Palace Museum":           true,
 	"國立故宮博物院 - National Palace Museum": true,

@@ -32,6 +32,8 @@ type DebugState struct {
 	// ActiveQueries counts active queries (collections, searches) per provider ID.
 	ActiveQueries map[string]int `json:"activeQueries"`
 	Monitors      []DebugMonitor `json:"monitors"`
+	// FullScreen is the pause in full screen (S2-18).
+	FullScreen FullScreenState `json:"fullScreen"`
 }
 
 // DebugState returns a snapshot of the plugin's state. It only reads.
@@ -73,5 +75,6 @@ func (wp *Plugin) DebugState() DebugState {
 	wp.monMu.RUnlock()
 
 	sort.Slice(st.Monitors, func(i, j int) bool { return st.Monitors[i].ID < st.Monitors[j].ID })
+	st.FullScreen = wp.fullScreenState()
 	return st
 }

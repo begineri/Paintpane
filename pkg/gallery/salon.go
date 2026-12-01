@@ -17,6 +17,9 @@ type GalleryItem struct {
 	// the page switches the label to it in those languages. Optional.
 	TitleTranslations map[string]string
 
+	// Credit is the line the work's licence requires, shown under the label. Optional.
+	Credit string
+
 	// Original pixel dimensions
 	Width  float64
 	Height float64

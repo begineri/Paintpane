@@ -151,22 +151,23 @@ func cleanQueryParams(baseURL string) (string, error) {
 	return parsedURL.String(), nil
 }
 
-// WithResolution adds resolution constraints to the API URL if missing.
-func (p *Provider) WithResolution(apiURL string, width, height int) string {
+// QueryForSize implements provider.SizedQueryProvider: wallhaven wallpapers are cropped to the
+// screen, so both sides must reach a display's (owner, 2026-11-30). The search asks for at least the
+// smallest display's size (atleast=WxH) and each result is checked against the displays. A query
+// that names a size itself (atleast, resolutions) is left as it is; ratios only sets the shape.
+func (p *Provider) QueryForSize(apiURL string, rule provider.SizeRule) (string, func(width, height int) bool) {
 	u, err := url.Parse(apiURL)
-	if err != nil {
-		return apiURL // Return original if parsing fails
+	if err != nil || len(rule.Displays) == 0 {
+		return apiURL, nil
 	}
-
 	q := u.Query()
-	// Only add 'atleast' if no other resolution constraints are present
-	if !q.Has("atleast") && !q.Has("resolutions") && !q.Has("ratios") {
-		q.Set("atleast", fmt.Sprintf("%dx%d", width, height))
-		u.RawQuery = q.Encode()
-		return u.String()
+	if q.Has("atleast") || q.Has("resolutions") {
+		return apiURL, nil
 	}
-
-	return apiURL
+	w, h := rule.Smallest()
+	q.Set("atleast", fmt.Sprintf("%dx%d", w, h))
+	u.RawQuery = q.Encode()
+	return u.String(), rule.WithBothSides().Fits
 }
 
 // DiscoverCollections fetches all public collections for a given username.

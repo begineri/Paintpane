@@ -14,7 +14,7 @@ func museumOrFavoritesProvider(provider string) bool {
 	switch provider {
 	case "Favorites", "MetMuseum", "ArtInstituteChicago", "Rijksmuseum", "ClevelandMuseum",
 		"Getty", "NationalPalaceMuseum", "StatensMuseumForKunst", "NationalGalleryOfArt",
-		"YaleUniversityArtCollections", "ParisMusees":
+		"YaleUniversityArtCollections", "ParisMusees", "FinnishNationalGallery", "SmithsonianAsianArt", "ColBase", "Nasjonalmuseet", "LACMA", "Pinakothek":
 		return true
 	}
 	return false

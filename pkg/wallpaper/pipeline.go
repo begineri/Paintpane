@@ -25,6 +25,7 @@ type Pipeline struct {
 	config     *Config
 	store      *ImageStore
 	processor  ProcessFunc
+	workHold   func() time.Duration // SetWorkHold
 }
 
 // DownloadJob represents a task to download and process an image.
@@ -101,6 +102,40 @@ func (p *Pipeline) SetDownloadHold(hold func(providerID string) time.Duration) {
 	p.dispatcher.hold = hold
 }
 
+// SetWorkHold makes every worker wait, before it starts a job, while hold returns a pause: the
+// pause in full screen (S2-18). The dispatcher's per-provider hold alone let one job per provider
+// through, already past its check and waiting for a worker. Call it before Start.
+func (p *Pipeline) SetWorkHold(hold func() time.Duration) {
+	p.workHold = hold
+}
+
+// waitForWork blocks while the work hold applies; false when the pipeline or the job ended.
+func (p *Pipeline) waitForWork(jobCtx context.Context) bool {
+	if p.workHold == nil {
+		return true
+	}
+	var jobDone <-chan struct{}
+	if jobCtx != nil {
+		jobDone = jobCtx.Done()
+	}
+	for {
+		wait := p.workHold()
+		if wait <= 0 {
+			return true
+		}
+		t := time.NewTimer(wait)
+		select {
+		case <-t.C:
+		case <-p.ctx.Done():
+			t.Stop()
+			return false
+		case <-jobDone:
+			t.Stop()
+			return false
+		}
+	}
+}
+
 // Submit submits a job to the pipeline perfectly paced by the Dispatcher.
 // Returns false if pipeline is stopped or if the provided context is cancelled.
 func (p *Pipeline) Submit(ctx context.Context, job DownloadJob) bool {
@@ -128,6 +163,13 @@ func (p *Pipeline) workerLoop(id int) {
 				// Ensure context exists (Testing safety net)
 				if job.Ctx == nil {
 					job.Ctx = p.ctx
+				}
+				// Nothing is downloaded or processed while something runs full screen (S2-18).
+				if !p.waitForWork(job.Ctx) {
+					if p.ctx.Err() != nil {
+						return
+					}
+					continue // the job was cancelled while it waited; it was never started
 				}
 
 				// Process the job using the job's context rather than the global pipeline context

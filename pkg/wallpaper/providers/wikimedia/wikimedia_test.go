@@ -2,6 +2,7 @@ package wikimedia
 
 import (
 	"context"
+	"image"
 	"net/http"
 	"net/http/httptest"
 	"testing"
@@ -44,46 +45,6 @@ func TestWikimediaParseURL(t *testing.T) {
 				assert.NoError(t, err)
 				assert.Equal(t, tc.expected, res)
 			}
-		})
-	}
-}
-
-func TestWikimediaWithResolution(t *testing.T) {
-	wp := &Provider{}
-
-	tests := []struct {
-		name     string
-		query    string
-		w, h     int
-		expected string
-	}{
-		{
-			name:     "Search Query",
-			query:    "search:Space",
-			w:        1920,
-			h:        1080,
-			expected: "search:Space filew:>1920 fileh:>1080",
-		},
-		{
-			name:     "Category Query (Simple)",
-			query:    "category:Nature",
-			w:        2560,
-			h:        1440,
-			expected: "search:incategory:\"Nature\" filew:>2560 fileh:>1440",
-		},
-		{
-			name:     "Category Query (Spaces)",
-			query:    "category:Featured pictures",
-			w:        3840,
-			h:        2160,
-			expected: "search:incategory:\"Featured pictures\" filew:>3840 fileh:>2160",
-		},
-	}
-
-	for _, tc := range tests {
-		t.Run(tc.name, func(t *testing.T) {
-			result := wp.WithResolution(tc.query, tc.w, tc.h)
-			assert.Equal(t, tc.expected, result)
 		})
 	}
 }
@@ -457,4 +418,45 @@ func TestWikimediaIsUnknownAuthor_Anonymous(t *testing.T) {
 		assert.Equal(t, "", images[0].Artist)
 		assert.Equal(t, "(Public domain)", images[0].Attribution)
 	}
+}
+
+// Commons queries return files of any size; only those large enough for a display are kept
+// (docs/upstream-spice-2.8.md §9). Search can ask Commons for both sides; one side or the other is
+// checked on our side.
+func TestWikimediaQueryForSize(t *testing.T) {
+	wp := &Provider{}
+	display := []image.Point{{X: 2560, Y: 1600}}
+	whole := provider.SizeRule{Displays: display}
+	crop := provider.SizeRule{Displays: display, BothSides: true}
+
+	cases := []struct {
+		name, query string
+		rule        provider.SizeRule
+		want        string
+		checked     bool
+	}{
+		{"search, smart crop: Commons is asked for both sides", `search:deepcat:"Paintings in the Louvre"`, crop,
+			`search:deepcat:"Paintings in the Louvre" filew:>2559 fileh:>1599`, true},
+		{"search, whole picture: checked here (Commons cannot ask for either side)", `search:deepcat:"Paintings in the Louvre"`, whole,
+			`search:deepcat:"Paintings in the Louvre"`, true},
+		{"category stays a category listing", "category:Featured_pictures_on_Wikimedia_Commons", crop,
+			"category:Featured_pictures_on_Wikimedia_Commons", true},
+		{"gallery page (built-in astronomy pictures)", "page:Commons:Featured_pictures/Astronomy", whole,
+			"page:Commons:Featured_pictures/Astronomy", true},
+		{"the user's own size condition stays", "search:Space filew:>1000", crop, "search:Space filew:>1000", false},
+		{"the user's own size condition, any case", "search:Space FileH:>500", crop, "search:Space FileH:>500", false},
+		{"a single file is not checked", "file:File:Example.jpg", crop, "file:File:Example.jpg", false},
+		{"no displays known", "search:Space", provider.SizeRule{}, "search:Space", false},
+	}
+	for _, c := range cases {
+		got, keep := wp.QueryForSize(c.query, c.rule)
+		assert.Equal(t, c.want, got, c.name)
+		assert.Equal(t, c.checked, keep != nil, c.name)
+	}
+
+	_, keep := wp.QueryForSize(`search:deepcat:"Paintings in the Louvre"`, whole)
+	assert.True(t, keep(2000, 3000), "whole picture: a portrait whose height fills the screen")
+	assert.False(t, keep(1200, 900), "too small both ways")
+	_, keep = wp.QueryForSize("category:Featured_pictures_on_Wikimedia_Commons", crop)
+	assert.False(t, keep(2000, 3000), "smart crop: both sides")
 }

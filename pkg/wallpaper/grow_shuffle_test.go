@@ -85,7 +85,9 @@ func TestGrowShuffle_NoNewIDs_NoOp(t *testing.T) {
 	assert.Equal(t, 1, mc.State.RandomPos)
 }
 
-func TestGrowShuffle_PoolShrinkTriggersFullRebuild(t *testing.T) {
+// A shrinking pool (blocked, hidden or evicted images) keeps the images already shown in place
+// instead of starting the deck over (docs/upstream-spice-2.8.md §3.3).
+func TestGrowShuffle_PoolShrinkKeepsPlayedImages(t *testing.T) {
 	mockStore := new(MockImageStore)
 	mockOS := new(MockOS)
 	mockIP := new(MockImageProcessor)
@@ -109,10 +111,10 @@ func TestGrowShuffle_PoolShrinkTriggersFullRebuild(t *testing.T) {
 
 	mc.next(true)
 
-	// Full rebuild should reset position to 0
-	assert.Equal(t, 3, len(mc.State.ShuffleIDs), "Deck should match shrunk pool")
-	// Position should be 1 (after picking one image from rebuilt deck starting at 0)
-	assert.Equal(t, 1, mc.State.RandomPos)
+	// a and b were shown and stay first; c, the one image not shown yet, is picked.
+	assert.Equal(t, []string{"a", "b", "c"}, mc.State.ShuffleIDs, "Deck should match shrunk pool in played order")
+	// The deck is now used up, so the position wraps to the start.
+	assert.Equal(t, 0, mc.State.RandomPos)
 }
 
 func TestGrowShuffle_ProviderInterleaving(t *testing.T) {

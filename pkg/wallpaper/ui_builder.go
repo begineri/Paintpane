@@ -151,6 +151,18 @@ func (b *PrefsPanelBuilder) BuildWallpaperPage() *schema.PanelSchema {
 						VisibleIf:    isCustomFrequency,
 						NeedsRefresh: true,
 					},
+					// S2-18 (docs/ui_refresh.md v52): changes and downloads wait while something runs
+					// full screen. No help text (owner, v9/v10/v12).
+					schema.BoolItem{
+						Name:         "pauseInFullScreen",
+						Label:        i18n.T("Pause in full screen"),
+						InitialValue: cfg.GetPauseInFullScreen(),
+						ApplyFunc: func(on bool) {
+							cfg.SetPauseInFullScreen(on)
+							// Turning it off ends a pause at once instead of at the next check.
+							go b.plugin.CheckFullScreen()
+						},
+					},
 					schema.BoolItem{
 						Name:         "nightlyRefresh",
 						Label:        i18n.T("Refresh wallpapers nightly"),
@@ -353,7 +365,9 @@ func (b *PrefsPanelBuilder) BuildSources() schema.SourcesSchema {
 		}
 
 		pendingURL := ""
-		if b.plugin.pendingAddUrl != "" {
+		// Only a source that takes user collections may take an address from the Add dialog
+		// (as OpenAddCollectionUI chose it); sources are visited in name order.
+		if b.plugin.pendingAddUrl != "" && p.SupportsUserQueries() {
 			if _, err := p.ParseURL(b.plugin.pendingAddUrl); err == nil {
 				pendingURL = b.plugin.pendingAddUrl
 				b.plugin.pendingAddUrl = ""

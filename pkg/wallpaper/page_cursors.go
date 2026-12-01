@@ -64,12 +64,13 @@ func (wp *Plugin) cursorQueries() map[string]struct {
 // savePageCursors writes the cursor of every cursor-paged query's next page.
 func (wp *Plugin) savePageCursors(pages map[string]int) {
 	saved := map[string]savedCursor{}
+	rule := wp.imageSizeRule()
 	for id, c := range wp.cursorQueries() {
 		page := pages[id]
 		if page <= 1 {
 			continue // page 1 needs no cursor
 		}
-		if cursor, ok := c.p.PageCursor(c.q.URL, page); ok {
+		if cursor, ok := c.p.PageCursor(wp.cursorQuery(c.q, rule), page); ok {
 			saved[id] = savedCursor{Page: page, Cursor: cursor}
 		}
 	}
@@ -92,6 +93,7 @@ func (wp *Plugin) restorePageCursors() {
 			log.Printf("[ERROR] Failed to parse query_cursors.json: %v", err)
 		}
 	}
+	rule := wp.imageSizeRule()
 	for id, c := range wp.cursorQueries() {
 		wp.downloadMutex.RLock()
 		pg, ok := wp.queryPages[id]
@@ -99,14 +101,22 @@ func (wp *Plugin) restorePageCursors() {
 		if !ok || pg.Value() <= 1 {
 			continue
 		}
-		if _, has := c.p.PageCursor(c.q.URL, pg.Value()); has {
+		key := wp.cursorQuery(c.q, rule)
+		if _, has := c.p.PageCursor(key, pg.Value()); has {
 			continue // activated again in the same run: the source still has it
 		}
 		if s, ok := saved[id]; ok && s.Page == pg.Value() {
-			c.p.SetPageCursor(c.q.URL, s.Page, s.Cursor)
+			c.p.SetPageCursor(key, s.Page, s.Cursor)
 			continue
 		}
 		log.Debugf("Query %s has no cursor for page %d; starting it over at page 1", id, pg.Value())
 		pg.Set(1)
 	}
+}
+
+// cursorQuery is the query a source keeps the cursors of q under: the one q is fetched with, which
+// may carry size conditions (fetch_size.go).
+func (wp *Plugin) cursorQuery(q ImageQuery, rule provider.SizeRule) string {
+	s, _ := wp.fetchQuery(q, wp.providers[q.Provider], rule)
+	return s
 }

@@ -154,6 +154,7 @@ func registerDebugRoutes(handle func(string, http.HandlerFunc), t debugTarget) {
 
 	registerTrayPopupRoutes(handle, t)
 	registerPrefsSelectRoute(handle)
+	registerFullScreenRoutes(handle)
 
 	// POST /debug/prefs/open?page=sources|wallpaper|general|advanced
 	handle("prefs/open", func(w http.ResponseWriter, r *http.Request) {

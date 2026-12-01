@@ -44,6 +44,16 @@ type PreResolvedItem struct {
 	// TitleTranslations holds the title in other languages keyed like name_translations
 	// ("en", "zh-CN", "zh-TW", ...) for museums whose own titles are in one language only.
 	TitleTranslations map[string]string `json:"title_translations,omitempty"`
+
+	// ArtistTranslations holds the artist's name in other languages, keyed the same way, for
+	// painters whose names are written differently there (East Asian painters in Chinese
+	// characters in the Chinese interfaces).
+	ArtistTranslations map[string]string `json:"artist_translations,omitempty"`
+
+	// Credit is the credit line the museum's licence requires for this work (CC BY, CC BY-SA,
+	// ColBase), in the museum's own words; the preview page shows it under the work's label
+	// (docs/ui_refresh.md F2). Empty for museums that need no credit.
+	Credit string `json:"credit,omitempty"`
 }
 
 // CollectionEntry defines a single browsable collection.

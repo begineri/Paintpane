@@ -41,10 +41,14 @@ build-win-arm64:
 # --- Microsoft Store package (MSIX) ---
 # Builds the msstore exe and packs it with msix/AppxManifest.xml into dist/Paintpane.msix (unsigned:
 # the Store signs it). Needs the Windows SDK's signing tools and App Certification Kit, which brings
-# makeappx.exe. MSIX_TAGS=msstore MSIX_LDFLAGS="$(LDFLAGS_COMMON)" packs a development build, which
-# has the debug API. To try it: turn on Developer Mode, then
+# makeappx.exe, and makepri.exe, which compiles msix/Strings (the display name in English and Chinese)
+# into resources.pri: from MAKEPRI (for example a copy taken from the NuGet package
+# Microsoft.Windows.SDK.BuildTools) or else the SDK's bin folder. MSIX_TAGS=msstore
+# MSIX_LDFLAGS="$(LDFLAGS_COMMON)" packs a development build, which has the debug API. To try it:
+# turn on Developer Mode, then
 #   powershell -Command "Add-AppxPackage -Register dist/msix/AppxManifest.xml"
 WINKITS := C:/Program Files (x86)/Windows Kits/10
+MAKEPRI ?=
 MSIX_DIR := dist/msix
 MSIX_TAGS ?= release msstore
 MSIX_LDFLAGS ?= $(LDFLAGS_RELEASE)
@@ -52,10 +56,13 @@ MSIX_LDFLAGS ?= $(LDFLAGS_RELEASE)
 build-msix:
 	rm -rf $(MSIX_DIR) dist/Paintpane.msix
 	mkdir -p $(MSIX_DIR)/Assets
-	GOOS=windows GOARCH=amd64 go build -tags "$(MSIX_TAGS)" -o $(MSIX_DIR)/Paintpane.exe -ldflags "-H=windowsgui $(MSIX_LDFLAGS)" ./cmd/spice
+	GOOS=windows GOARCH=amd64 go build -trimpath -tags "$(MSIX_TAGS)" -o $(MSIX_DIR)/Paintpane.exe -ldflags "-H=windowsgui $(MSIX_LDFLAGS)" ./cmd/spice
 	cp msix/AppxManifest.xml LICENSE NOTICE.md $(MSIX_DIR)/
 	cp msix/Assets/*.png $(MSIX_DIR)/Assets/
 	go run cmd/util/bump_msix/main.go $(VERSION) $(MSIX_DIR)/AppxManifest.xml
+	cp -r msix/Strings $(MSIX_DIR)/
+	mp="$(MAKEPRI)"; 	[ -f "$$mp" ] || mp="$(WINKITS)/bin/$(WIN_SDK_VERSION)/x64/makepri.exe"; 	[ -f "$$mp" ] || { echo "makepri.exe not found (set MAKEPRI)"; exit 1; }; 	"$$mp" new /pr $(MSIX_DIR) /cf msix/priconfig.xml /mn $(MSIX_DIR)/AppxManifest.xml /of $(MSIX_DIR)/resources.pri /o
+	rm -rf $(MSIX_DIR)/Strings
 	mk="$(WINKITS)/bin/$(WIN_SDK_VERSION)/x64/makeappx.exe"; 	[ -f "$$mk" ] || mk="$(WINKITS)/App Certification Kit/makeappx.exe"; 	"$$mk" pack /d $(MSIX_DIR) /p dist/Paintpane.msix /o
 	@echo "MSIX package: dist/Paintpane.msix (folder for Add-AppxPackage -Register: $(MSIX_DIR))"
 

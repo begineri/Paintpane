@@ -89,6 +89,20 @@ func UnpackAll(cacheRootDir string) error {
 // GenerateHTML takes a collection title, title translations, and packed gallery items and returns
 // a beautiful virtual gallery wall HTML string.
 func GenerateHTML(title string, titleTranslations map[string]string, items []GalleryItem, wallAspect float64, isFull bool) (string, error) {
+	return GenerateHTMLWithLicence(title, titleTranslations, items, wallAspect, isFull, nil)
+}
+
+// Licence is the footer line of a museum whose images are licensed on condition of credit
+// (docs/ui_refresh.md F2, G-F1): Text is an English sentence that is also a translation key, URL
+// the licence it links to.
+type Licence struct {
+	Text string
+	URL  string
+}
+
+// GenerateHTMLWithLicence is GenerateHTML with the footer's licence line: nil keeps the usual
+// "public domain" line.
+func GenerateHTMLWithLicence(title string, titleTranslations map[string]string, items []GalleryItem, wallAspect float64, isFull bool, licence *Licence) (string, error) {
 	tmplStr := `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -168,6 +182,7 @@ func GenerateHTML(title string, titleTranslations map[string]string, items []Gal
         .paper-label .title { font-weight: bold; font-style: italic; }
         .paper-label .artist { font-weight: normal; }
         .paper-label .year { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; color: #555; }
+        .paper-label .credit { font-family: system-ui, -apple-system, sans-serif; font-size: 10px; color: #777; }
 
         .gallery-footer {
             width: 100%;
@@ -228,11 +243,12 @@ func GenerateHTML(title string, titleTranslations map[string]string, items []Gal
             {{else}}
             <img class="artwork" src="{{.URL}}" alt="Artwork" />
             {{end}}
-            {{if or .Title .Artist}}
+            {{if or .Title .Artist .Credit}}
             <div class="paper-label">
                 {{if .Title}}<div class="title"{{if .TitleKey}} data-i18n="{{.TitleKey}}"{{end}}>{{.Title}}</div>{{end}}
                 {{if .Artist}}<div class="artist">{{.Artist}}</div>{{end}}
                 {{if .Year}}<div class="year">{{.Year}}</div>{{end}}
+                {{if .Credit}}<div class="credit">{{.Credit}}</div>{{end}}
             </div>
             {{end}}
         </div>
@@ -246,9 +262,15 @@ func GenerateHTML(title string, titleTranslations map[string]string, items []Gal
             <a href="https://github.com/begineri/Paintpane/releases/latest" target="_blank" data-i18n="Get for Windows">Get for Windows</a> &bull; 
             <a href="https://github.com/begineri/Paintpane/releases/latest" target="_blank" data-i18n="Get for macOS">Get for macOS</a>
         </div>
+        {{if .Licence}}
+        <div class="licence" style="font-size: 12px; margin-top: 5px;">
+            <a href="{{.LicenceURL}}" target="_blank" data-i18n="{{.Licence}}">{{.Licence}}</a>
+        </div>
+        {{else}}
         <div data-i18n="Artwork sourced from public domain collections." style="font-size: 12px; color: rgba(255, 255, 255, 0.3); margin-top: 5px;">
             Artwork sourced from public domain collections.
         </div>
+        {{end}}
     </div>
     <script>
         const translations = {{.TranslationsJSON}};
@@ -323,6 +345,7 @@ func GenerateHTML(title string, titleTranslations map[string]string, items []Gal
 		TitleKey  string
 		Artist    string
 		Year      string
+		Credit    string
 	}
 
 	// Artwork titles in other languages go into the same dictionary as the page strings, under a
@@ -352,6 +375,7 @@ func GenerateHTML(title string, titleTranslations map[string]string, items []Gal
 			Title:     it.Title,
 			Artist:    it.Artist,
 			Year:      it.Year,
+			Credit:    it.Credit,
 		})
 	}
 
@@ -376,6 +400,12 @@ func GenerateHTML(title string, titleTranslations map[string]string, items []Gal
 	_ = i18n.T("Artwork sourced from public domain collections.")
 	_ = i18n.T("Paintpane Gallery")
 	_ = i18n.T("Paintpane")
+
+	licenceText, licenceURL := "", ""
+	if licence != nil && licence.Text != "" {
+		licenceText, licenceURL = licence.Text, licence.URL
+		uiKeys = append(uiKeys, licenceText)
+	}
 
 	uiTrans := i18n.GetTranslationsForKeys(uiKeys)
 
@@ -411,12 +441,16 @@ func GenerateHTML(title string, titleTranslations map[string]string, items []Gal
 		IsFull           bool
 		Items            []SafeItem
 		TranslationsJSON template.JS
+		Licence          string
+		LicenceURL       template.URL
 	}{
 		Title:            title,
 		WallAspect:       wallAspect,
 		IsFull:           isFull,
 		Items:            safeItems,
 		TranslationsJSON: template.JS(string(transBytes)), //nolint:gosec // JSON marshal is safe and escapes HTML characters
+		Licence:          licenceText,
+		LicenceURL:       template.URL(licenceURL), //nolint:gosec // Licence URLs come from the providers' constants
 	}
 
 	var buf bytes.Buffer

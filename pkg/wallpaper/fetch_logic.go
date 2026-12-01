@@ -30,6 +30,12 @@ func (wp *Plugin) FetchNewImages(force bool, providerID ...string) {
 			if !isFavRequest && !force {
 				defer wp.fetchingInProgress.Set(false)
 			}
+			// While something runs full screen nothing is fetched (S2-18); the fetch runs when the
+			// pause ends. Favorites are local and cheap.
+			if !isFavRequest && wp.fullScreen.skipFetch() {
+				log.Debugf("Fetch held: something runs full screen")
+				return
+			}
 			log.Debugf("Starting image fetch (Target: %s)...", func() string {
 				if targetProvider == "" {
 					return "ALL"
@@ -125,11 +131,11 @@ func (wp *Plugin) FetchNewImages(force bool, providerID ...string) {
 				wp.noteFetchRound(int(answered.Load()), int(newImages.Load()))
 			}
 
-			// Batch Reshuffle Optimization (User Approach):
-			// Signal monitors to update their shuffle lists only after the entire batch is processed.
+			// The queued images are downloaded later; each monitor adds the ones it can show to the
+			// unplayed part of its deck at its next Next (reconcileShuffle). Telling the monitors to
+			// reshuffle here started every deck over and brought back pictures shown minutes ago.
 			if totalQueued.Value() > 0 && (wp.interrupt == nil || !wp.interrupt.Value()) {
-				log.Debugf("[Fetch] Processed %d new images. Broadcasting shuffle update to monitors...", totalQueued.Value())
-				wp.dispatch(-1, CmdUpdateShuffle)
+				log.Debugf("[Fetch] Queued %d new images for download.", totalQueued.Value())
 			} else {
 				log.Println("Fetch returned 0 new images from all active queries.")
 			}
@@ -237,7 +243,9 @@ func (wp *Plugin) fetchFromProvider(fetchCtx context.Context, q ImageQuery, p pr
 	// Rate limit API calls via PacedProvider interface
 	// Pattern updated: Pacing penalty is now paid BEFORE grabbing the global semaphore in FetchNewImages.
 
-	images, err := p.FetchImages(ctx, q.URL, page)
+	// Only images large enough for the displays (fetch_size.go).
+	fetchQuery, keep := wp.fetchQuery(q, p, wp.imageSizeRule())
+	images, err := p.FetchImages(ctx, fetchQuery, page)
 	if err != nil {
 		log.Printf("Provider %s fetch failed: %v", q.Provider, err)
 		return false, 0
@@ -298,6 +306,12 @@ func (wp *Plugin) fetchFromProvider(fetchCtx context.Context, q ImageQuery, p pr
 
 		if !isFavRequest && wp.cfg.InAvoidSet(img.ID) {
 			log.Debugf("Skipping blocked image: %s", img.ID)
+			continue
+		}
+		// Too small for every display: not downloaded. The page still counts as read, so the
+		// query moves on to its next page.
+		if keep != nil && !keep(img.Width, img.Height) {
+			log.Debugf("Skipping %s: %dx%d is too small for the displays", img.ID, img.Width, img.Height)
 			continue
 		}
 

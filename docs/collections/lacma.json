@@ -1,0 +1,2944 @@
+{
+    "version": "v1.0.0",
+    "description": "LACMA (Los Angeles County Museum of Art): Curated Collections (public domain)",
+    "collections": [
+        {
+            "key": "lacma_highlights",
+            "name": "⭐ Masterpieces of LACMA",
+            "name_translations": {
+                "de": "⭐ Meisterwerke des LACMA",
+                "es": "⭐ Obras maestras del LACMA",
+                "fr": "⭐ Chefs-d'œuvre du LACMA",
+                "it": "⭐ Capolavori del LACMA",
+                "ja": "⭐ ロサンゼルス・カウンティ美術館の名作",
+                "pt": "⭐ Obras-primas do LACMA",
+                "ru": "⭐ Шедевры LACMA",
+                "uk": "⭐ Шедеври LACMA",
+                "zh-CN": "⭐ 洛杉矶郡艺术博物馆名作",
+                "zh-TW": "⭐ 洛杉磯郡藝術博物館名作"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "30854",
+                    "title": "The Magdalen with the Smoking Flame",
+                    "artist": "Georges de La Tour",
+                    "year": "c. 1635–1637",
+                    "image_url": "https://collections-images.lacma.org/images/30854/30854-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/30854",
+                    "width": 3241,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "烛光前的抹大拉",
+                        "zh-TW": "燭光前的抹大拉"
+                    }
+                },
+                {
+                    "id": "12774",
+                    "title": "The Bellelli Sisters",
+                    "artist": "Edgar Degas",
+                    "year": "1865–1866",
+                    "image_url": "https://collections-images.lacma.org/images/12774/12774-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/12774",
+                    "width": 3230,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "贝莱利姐妹",
+                        "zh-TW": "貝萊利姊妹"
+                    }
+                },
+                {
+                    "id": "221315",
+                    "title": "The Wave",
+                    "artist": "Gustave Courbet",
+                    "year": "c. 1869",
+                    "image_url": "https://collections-images.lacma.org/images/221315/221315-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/221315",
+                    "width": 4096,
+                    "height": 2323,
+                    "title_translations": {
+                        "zh-CN": "浪",
+                        "zh-TW": "浪"
+                    }
+                },
+                {
+                    "id": "22907",
+                    "title": "The Beach at Honfleur",
+                    "artist": "Claude Monet",
+                    "year": "1864–1866",
+                    "image_url": "https://collections-images.lacma.org/images/22907/22907-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/22907",
+                    "width": 4096,
+                    "height": 3018,
+                    "title_translations": {
+                        "zh-CN": "翁弗勒尔海滩",
+                        "zh-TW": "翁弗勒爾海灘"
+                    }
+                },
+                {
+                    "id": "125351",
+                    "title": "Interior of the Nieuwe Kerk in Delft with the Tomb of William the Silent",
+                    "artist": "Emanuel de Witte",
+                    "year": "1653",
+                    "image_url": "https://collections-images.lacma.org/images/125351/125351-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/125351",
+                    "width": 2437,
+                    "height": 3098,
+                    "title_translations": {
+                        "zh-CN": "代尔夫特新教堂内景与沉默者威廉之墓",
+                        "zh-TW": "台夫特新教堂內景與沉默者威廉之墓"
+                    }
+                },
+                {
+                    "id": "64751",
+                    "title": "Laughing Child",
+                    "artist": "Frans Hals",
+                    "year": "c. 1620–1625",
+                    "image_url": "https://collections-images.lacma.org/images/64751/64751-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/64751",
+                    "width": 4096,
+                    "height": 3878,
+                    "title_translations": {
+                        "zh-CN": "笑着的孩子",
+                        "zh-TW": "笑著的孩子"
+                    }
+                },
+                {
+                    "id": "45038",
+                    "title": "Piazza San Marco Looking South and West",
+                    "artist": "Canaletto",
+                    "year": "1763",
+                    "image_url": "https://collections-images.lacma.org/images/45038/45038-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/45038",
+                    "width": 4096,
+                    "height": 2296,
+                    "title_translations": {
+                        "zh-CN": "圣马可广场，向南和向西望",
+                        "zh-TW": "聖馬可廣場，向南和向西望"
+                    }
+                },
+                {
+                    "id": "36946",
+                    "title": "Soap Bubbles",
+                    "artist": "Jean-Baptiste-Siméon Chardin",
+                    "year": "after 1739",
+                    "image_url": "https://collections-images.lacma.org/images/36946/36946-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/36946",
+                    "width": 4096,
+                    "height": 3350,
+                    "title_translations": {
+                        "zh-CN": "吹肥皂泡",
+                        "zh-TW": "吹肥皂泡"
+                    }
+                },
+                {
+                    "id": "62568",
+                    "title": "Sous-Bois (Forest Interior)",
+                    "artist": "Paul Cézanne",
+                    "year": "c. 1894",
+                    "image_url": "https://collections-images.lacma.org/images/62568/62568-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/62568",
+                    "width": 3539,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "林中",
+                        "zh-TW": "林中"
+                    }
+                },
+                {
+                    "id": "13564",
+                    "title": "The Red Cow",
+                    "artist": "Paul Gauguin",
+                    "year": "1889",
+                    "image_url": "https://collections-images.lacma.org/images/13564/13564-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/13564",
+                    "width": 3257,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "红色的牛",
+                        "zh-TW": "紅色的牛"
+                    }
+                },
+                {
+                    "id": "26309",
+                    "title": "Two Girls Reading",
+                    "artist": "Pierre-Auguste Renoir",
+                    "year": "c. 1890–1891",
+                    "image_url": "https://collections-images.lacma.org/images/26309/26309-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/26309",
+                    "width": 3430,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "两个读书的女孩",
+                        "zh-TW": "兩個讀書的女孩"
+                    }
+                },
+                {
+                    "id": "16843",
+                    "title": "Lake of Geneva from Montreux",
+                    "artist": "J. M. W. Turner",
+                    "year": "c. 1810",
+                    "image_url": "https://collections-images.lacma.org/images/16843/16843-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/16843",
+                    "width": 3429,
+                    "height": 2160,
+                    "title_translations": {
+                        "zh-CN": "从蒙特勒眺望日内瓦湖",
+                        "zh-TW": "從蒙特勒眺望日內瓦湖"
+                    }
+                },
+                {
+                    "id": "133241",
+                    "title": "Winter Scene on a Frozen Canal",
+                    "artist": "Hendrick Avercamp",
+                    "year": "c. 1620",
+                    "image_url": "https://collections-images.lacma.org/images/133241/133241-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133241",
+                    "width": 4096,
+                    "height": 2330,
+                    "title_translations": {
+                        "zh-CN": "冰封运河上的冬景",
+                        "zh-TW": "冰封運河上的冬景"
+                    }
+                },
+                {
+                    "id": "133242",
+                    "title": "Panoramic Landscape with a Village",
+                    "artist": "Philips Koninck",
+                    "year": "c. 1648–1649",
+                    "image_url": "https://collections-images.lacma.org/images/133242/133242-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133242",
+                    "width": 4096,
+                    "height": 3205,
+                    "title_translations": {
+                        "zh-CN": "村庄全景",
+                        "zh-TW": "村莊全景"
+                    }
+                },
+                {
+                    "id": "15202",
+                    "title": "The Grizzly Giant Sequoia, Mariposa Grove, California",
+                    "artist": "Albert Bierstadt",
+                    "year": "c. 1872–1873",
+                    "image_url": "https://collections-images.lacma.org/images/15202/15202-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/15202",
+                    "width": 2903,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "巨灰熊红杉，加州马里波萨林",
+                        "zh-TW": "巨灰熊紅杉，加州馬里波薩林"
+                    }
+                },
+                {
+                    "id": "9838",
+                    "title": "Point Lobos, Carmel",
+                    "artist": "Childe Hassam",
+                    "year": "1914",
+                    "image_url": "https://collections-images.lacma.org/images/9838/9838-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/9838",
+                    "width": 3320,
+                    "height": 2564,
+                    "title_translations": {
+                        "zh-CN": "卡梅尔的洛沃斯角",
+                        "zh-TW": "卡梅爾的洛沃斯角"
+                    }
+                },
+                {
+                    "id": "66627",
+                    "title": "Boston Harbor, Sunset",
+                    "artist": "Fitz Henry Lane",
+                    "year": "1850–1855",
+                    "image_url": "https://collections-images.lacma.org/images/66627/66627-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/66627",
+                    "width": 4096,
+                    "height": 2479,
+                    "title_translations": {
+                        "zh-CN": "波士顿港的日落",
+                        "zh-TW": "波士頓港的日落"
+                    }
+                },
+                {
+                    "id": "22093",
+                    "title": "A Child's Bath",
+                    "artist": "Mary Cassatt",
+                    "year": "1880",
+                    "image_url": "https://collections-images.lacma.org/images/22093/22093-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/22093",
+                    "width": 2659,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "孩子的沐浴",
+                        "zh-TW": "孩子的沐浴"
+                    }
+                },
+                {
+                    "id": "61705",
+                    "title": "Portrait of Mrs. Edward L. Davis and Her Son, Livingston Davis",
+                    "artist": "John Singer Sargent",
+                    "year": "1890",
+                    "image_url": "https://collections-images.lacma.org/images/61705/61705-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/61705",
+                    "width": 2255,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "爱德华·L·戴维斯夫人和儿子利文斯顿",
+                        "zh-TW": "愛德華·L·戴維斯夫人和兒子利文斯頓"
+                    }
+                },
+                {
+                    "id": "148372",
+                    "title": "Virgin of Guadalupe",
+                    "artist": "Antonio and Manuel de Arellano",
+                    "year": "1691",
+                    "image_url": "https://collections-images.lacma.org/images/148372/148372-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/148372",
+                    "width": 2997,
+                    "height": 3843,
+                    "title_translations": {
+                        "zh-CN": "瓜达卢佩圣母",
+                        "zh-TW": "瓜達盧佩聖母"
+                    }
+                },
+                {
+                    "id": "12683",
+                    "title": "Holy Family with the Infant St. John",
+                    "artist": "Correggio",
+                    "year": "c. 1515",
+                    "image_url": "https://collections-images.lacma.org/images/12683/12683-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/12683",
+                    "width": 2431,
+                    "height": 3101,
+                    "title_translations": {
+                        "zh-CN": "圣家族与幼年圣约翰",
+                        "zh-TW": "聖家族與幼年聖約翰"
+                    }
+                },
+                {
+                    "id": "9033",
+                    "title": "Portrait of a Man",
+                    "artist": "Petrus Christus",
+                    "year": "c. 1465",
+                    "image_url": "https://collections-images.lacma.org/images/9033/9033-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/9033",
+                    "width": 2364,
+                    "height": 3253,
+                    "title_translations": {
+                        "zh-CN": "男子肖像",
+                        "zh-TW": "男子肖像"
+                    }
+                },
+                {
+                    "id": "12768",
+                    "title": "La Place du Théâtre Français",
+                    "artist": "Camille Pissarro",
+                    "year": "1898",
+                    "image_url": "https://collections-images.lacma.org/images/12768/12768-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/12768",
+                    "width": 4096,
+                    "height": 3254,
+                    "title_translations": {
+                        "zh-CN": "法兰西剧院广场",
+                        "zh-TW": "法蘭西劇院廣場"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "lacma_dutch_flemish",
+            "name": "Dutch and Flemish Golden Age",
+            "name_translations": {
+                "de": "Goldenes Zeitalter der Niederlande und Flanderns",
+                "es": "Siglo de Oro holandés y flamenco",
+                "fr": "Siècle d'or hollandais et flamand",
+                "it": "Secolo d'oro olandese e fiammingo",
+                "ja": "オランダ・フランドル黄金時代",
+                "pt": "Século de Ouro holandês e flamengo",
+                "ru": "Золотой век Голландии и Фландрии",
+                "uk": "Золота доба Голландії та Фландрії",
+                "zh-CN": "荷兰与佛兰德斯黄金时代",
+                "zh-TW": "荷蘭與法蘭德斯黃金時代"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "54816",
+                    "title": "Banquet Still Life",
+                    "artist": "Abraham van Beyeren",
+                    "year": "1667",
+                    "image_url": "https://collections-images.lacma.org/images/54816/54816-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/54816",
+                    "width": 3502,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "盛宴静物",
+                        "zh-TW": "盛宴靜物"
+                    }
+                },
+                {
+                    "id": "133067",
+                    "title": "View of a Harbor in Schiedam",
+                    "artist": "Adam Pynacker",
+                    "year": "1650–1653",
+                    "image_url": "https://collections-images.lacma.org/images/133067/133067-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133067",
+                    "width": 3337,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "斯希丹的港口",
+                        "zh-TW": "斯希丹的港口"
+                    }
+                },
+                {
+                    "id": "133070",
+                    "title": "Strawberries in a Chinese Porcelain Bowl",
+                    "artist": "Adriaen Coorte",
+                    "year": "1704",
+                    "image_url": "https://collections-images.lacma.org/images/133070/133070-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133070",
+                    "width": 3143,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "中国瓷碗里的草莓",
+                        "zh-TW": "中國瓷碗裡的草莓"
+                    }
+                },
+                {
+                    "id": "133046",
+                    "title": "The Beach Scheveningen",
+                    "artist": "Adriaen van de Velde",
+                    "year": "1670",
+                    "image_url": "https://collections-images.lacma.org/images/133046/133046-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133046",
+                    "width": 4096,
+                    "height": 3224,
+                    "title_translations": {
+                        "zh-CN": "斯海弗宁根海滩",
+                        "zh-TW": "斯海弗寧根海灘"
+                    }
+                },
+                {
+                    "id": "15028",
+                    "title": "View of the Maas near Dordrecht",
+                    "artist": "Aelbert Cuyp",
+                    "year": "c. 1644–1645",
+                    "image_url": "https://collections-images.lacma.org/images/15028/15028-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/15028",
+                    "width": 3363,
+                    "height": 2147,
+                    "title_translations": {
+                        "zh-CN": "多德雷赫特附近的马斯河",
+                        "zh-TW": "多德雷赫特附近的馬斯河"
+                    }
+                },
+                {
+                    "id": "125344",
+                    "title": "Frozen River with a Footbridge",
+                    "artist": "Aert van der Neer",
+                    "year": "c. 1650–1660",
+                    "image_url": "https://collections-images.lacma.org/images/125344/125344-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/125344",
+                    "width": 3049,
+                    "height": 2342,
+                    "title_translations": {
+                        "zh-CN": "冰封河上的小桥",
+                        "zh-TW": "冰封河上的小橋"
+                    }
+                },
+                {
+                    "id": "125055",
+                    "title": "Bouquet of Flowers on a Ledge",
+                    "artist": "Ambrosius Bosschaert",
+                    "year": "1619",
+                    "image_url": "https://collections-images.lacma.org/images/125055/125055-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/125055",
+                    "width": 3363,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "台面上的花束",
+                        "zh-TW": "檯面上的花束"
+                    }
+                },
+                {
+                    "id": "12911",
+                    "title": "Interior of a Church at Night",
+                    "artist": "Anthonie de Lorme and Ludolf de Jongh",
+                    "year": "1660",
+                    "image_url": "https://collections-images.lacma.org/images/12911/12911-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/12911",
+                    "width": 2901,
+                    "height": 2776,
+                    "title_translations": {
+                        "zh-CN": "夜晚的教堂内景",
+                        "zh-TW": "夜晚的教堂內景"
+                    }
+                },
+                {
+                    "id": "133065",
+                    "title": "Panoramic Landscape near Rhenen with the Huis ter Lede",
+                    "artist": "Anthonie van Borssom",
+                    "year": "c. 1668",
+                    "image_url": "https://collections-images.lacma.org/images/133065/133065-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133065",
+                    "width": 4096,
+                    "height": 3231,
+                    "title_translations": {
+                        "zh-CN": "雷嫩附近的全景",
+                        "zh-TW": "雷嫩附近的全景"
+                    }
+                },
+                {
+                    "id": "125272",
+                    "title": "Still Life with Cheeses, Artichoke, and Cherries",
+                    "artist": "Clara Peeters",
+                    "year": "c. 1625",
+                    "image_url": "https://collections-images.lacma.org/images/125272/125272-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/125272",
+                    "width": 3395,
+                    "height": 2429,
+                    "title_translations": {
+                        "zh-CN": "奶酪、洋蓟和樱桃静物",
+                        "zh-TW": "乳酪、朝鮮薊和櫻桃靜物"
+                    }
+                },
+                {
+                    "id": "12730",
+                    "title": "Landscape with Peasants Playing Bowls Outside an Inn",
+                    "artist": "David Teniers the Younger",
+                    "year": "c. 1660",
+                    "image_url": "https://collections-images.lacma.org/images/12730/12730-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/12730",
+                    "width": 3412,
+                    "height": 2261,
+                    "title_translations": {
+                        "zh-CN": "客栈外玩滚球的农民",
+                        "zh-TW": "客棧外玩滾球的農民"
+                    }
+                },
+                {
+                    "id": "133057",
+                    "title": "Interior of the Oude Kerk, Amsterdam",
+                    "artist": "Emanuel de Witte",
+                    "year": "c. 1659",
+                    "image_url": "https://collections-images.lacma.org/images/133057/133057-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133057",
+                    "width": 4096,
+                    "height": 3332,
+                    "title_translations": {
+                        "zh-CN": "阿姆斯特丹老教堂内景",
+                        "zh-TW": "阿姆斯特丹舊教堂內景"
+                    }
+                },
+                {
+                    "id": "133243",
+                    "title": "Cottages and Frozen River",
+                    "artist": "Esaias van de Velde",
+                    "year": "1629",
+                    "image_url": "https://collections-images.lacma.org/images/133243/133243-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133243",
+                    "width": 4096,
+                    "height": 2611,
+                    "title_translations": {
+                        "zh-CN": "农舍与冰封的河",
+                        "zh-TW": "農舍與冰封的河"
+                    }
+                },
+                {
+                    "id": "33619",
+                    "title": "Portrait of Pieter Dircksz. Tjarck",
+                    "artist": "Frans Hals",
+                    "year": "c. 1635–1638",
+                    "image_url": "https://collections-images.lacma.org/images/33619/33619-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/33619",
+                    "width": 3341,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "彼得·迪尔克斯·恰克肖像",
+                        "zh-TW": "彼得·迪爾克斯·恰克肖像"
+                    }
+                },
+                {
+                    "id": "125127",
+                    "title": "Imagined Landscape of Dutch Colonial Brazil",
+                    "artist": "Frans Post",
+                    "year": "c. 1655",
+                    "image_url": "https://collections-images.lacma.org/images/125127/125127-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/125127",
+                    "width": 3242,
+                    "height": 2424,
+                    "title_translations": {
+                        "zh-CN": "想象中的荷属巴西风景",
+                        "zh-TW": "想像中的荷屬巴西風景"
+                    }
+                },
+                {
+                    "id": "133027",
+                    "title": "The Nieuwezijds Voorburgwal with the Flower and Tree Market in Amsterdam",
+                    "artist": "Gerrit Berckheyde",
+                    "year": "c. 1675",
+                    "image_url": "https://collections-images.lacma.org/images/133027/133027-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133027",
+                    "width": 4096,
+                    "height": 3129,
+                    "title_translations": {
+                        "zh-CN": "阿姆斯特丹新边运河与花木市场",
+                        "zh-TW": "阿姆斯特丹新邊運河與花木市場"
+                    }
+                },
+                {
+                    "id": "133084",
+                    "title": "View of Grainfields with a Distant Town",
+                    "artist": "Jacob van Ruisdael",
+                    "year": "c. 1670",
+                    "image_url": "https://collections-images.lacma.org/images/133084/133084-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133084",
+                    "width": 4096,
+                    "height": 3234,
+                    "title_translations": {
+                        "zh-CN": "麦田与远处的城镇",
+                        "zh-TW": "麥田與遠處的城鎮"
+                    }
+                },
+                {
+                    "id": "61527",
+                    "title": "The Great Oak",
+                    "artist": "Jacob van Ruisdael and Nicolaes Berchem",
+                    "year": "1652",
+                    "image_url": "https://collections-images.lacma.org/images/61527/61527-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/61527",
+                    "width": 4096,
+                    "height": 3300,
+                    "title_translations": {
+                        "zh-CN": "大橡树",
+                        "zh-TW": "大橡樹"
+                    }
+                },
+                {
+                    "id": "54990",
+                    "title": "Still Life with Oysters and Grapes",
+                    "artist": "Jan Davidsz. de Heem",
+                    "year": "1653",
+                    "image_url": "https://collections-images.lacma.org/images/54990/54990-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/54990",
+                    "width": 4096,
+                    "height": 2761,
+                    "title_translations": {
+                        "zh-CN": "牡蛎和葡萄静物",
+                        "zh-TW": "牡蠣和葡萄靜物"
+                    }
+                },
+                {
+                    "id": "133071",
+                    "title": "Vessels in a Moderate Breeze",
+                    "artist": "Jan Porcellis",
+                    "year": "c. 1629",
+                    "image_url": "https://collections-images.lacma.org/images/133071/133071-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133071",
+                    "width": 4096,
+                    "height": 2730,
+                    "title_translations": {
+                        "zh-CN": "和风中的船只",
+                        "zh-TW": "和風中的船隻"
+                    }
+                },
+                {
+                    "id": "133056",
+                    "title": "View of Dordrecht",
+                    "artist": "Jan van Goyen",
+                    "year": "1645",
+                    "image_url": "https://collections-images.lacma.org/images/133056/133056-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133056",
+                    "width": 4096,
+                    "height": 2728,
+                    "title_translations": {
+                        "zh-CN": "多德雷赫特风景",
+                        "zh-TW": "多德雷赫特風景"
+                    }
+                },
+                {
+                    "id": "125054",
+                    "title": "Ships in a Calm",
+                    "artist": "Jan van de Cappelle",
+                    "year": "c. 1650–1655",
+                    "image_url": "https://collections-images.lacma.org/images/125054/125054-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/125054",
+                    "width": 3262,
+                    "height": 2349,
+                    "title_translations": {
+                        "zh-CN": "无风的海上船只",
+                        "zh-TW": "無風的海上船隻"
+                    }
+                },
+                {
+                    "id": "133066",
+                    "title": "The Herengracht, Amsterdam, Viewed from the Leliegracht",
+                    "artist": "Jan van der Heyden",
+                    "year": "c. 1660–1670",
+                    "image_url": "https://collections-images.lacma.org/images/133066/133066-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133066",
+                    "width": 4096,
+                    "height": 3500,
+                    "title_translations": {
+                        "zh-CN": "从百合运河望阿姆斯特丹绅士运河",
+                        "zh-TW": "從百合運河望阿姆斯特丹紳士運河"
+                    }
+                },
+                {
+                    "id": "133077",
+                    "title": "Landscape with Anglers and a Distant Town",
+                    "artist": "Meindert Hobbema",
+                    "year": "c. 1664–1665",
+                    "image_url": "https://collections-images.lacma.org/images/133077/133077-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133077",
+                    "width": 4096,
+                    "height": 3067,
+                    "title_translations": {
+                        "zh-CN": "垂钓者与远处的城镇",
+                        "zh-TW": "垂釣者與遠處的城鎮"
+                    }
+                },
+                {
+                    "id": "125126",
+                    "title": "Interior of the Mariakerk, Utrecht",
+                    "artist": "Pieter Jansz. Saenredam",
+                    "year": "1651",
+                    "image_url": "https://collections-images.lacma.org/images/125126/125126-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/125126",
+                    "width": 3009,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "乌得勒支圣母教堂内景",
+                        "zh-TW": "烏得勒支聖母教堂內景"
+                    }
+                },
+                {
+                    "id": "26953",
+                    "title": "Portrait of Dirck Jansz. Pesser",
+                    "artist": "Rembrandt van Rijn",
+                    "year": "c. 1634",
+                    "image_url": "https://collections-images.lacma.org/images/26953/26953-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/26953",
+                    "width": 3189,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "迪尔克·扬斯·佩瑟肖像",
+                        "zh-TW": "迪爾克·揚斯·佩瑟肖像"
+                    }
+                },
+                {
+                    "id": "133051",
+                    "title": "View of the River Lek and the Town of Vianen",
+                    "artist": "Salomon van Ruysdael",
+                    "year": "1668",
+                    "image_url": "https://collections-images.lacma.org/images/133051/133051-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133051",
+                    "width": 4096,
+                    "height": 2548,
+                    "title_translations": {
+                        "zh-CN": "莱克河与维亚嫩镇",
+                        "zh-TW": "萊克河與維亞嫩鎮"
+                    }
+                },
+                {
+                    "id": "70931",
+                    "title": "View of a Beach",
+                    "artist": "Simon de Vlieger",
+                    "year": "1646",
+                    "image_url": "https://collections-images.lacma.org/images/70931/70931-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/70931",
+                    "width": 4096,
+                    "height": 2730,
+                    "title_translations": {
+                        "zh-CN": "海滩风景",
+                        "zh-TW": "海灘風景"
+                    }
+                },
+                {
+                    "id": "133073",
+                    "title": "Still Life with a Porcelain Vase, Silver-gilt Ewer, and Glasses",
+                    "artist": "Willem Kalf",
+                    "year": "c. 1643–1644",
+                    "image_url": "https://collections-images.lacma.org/images/133073/133073-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133073",
+                    "width": 3260,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "瓷瓶、镀金银壶和玻璃杯静物",
+                        "zh-TW": "瓷瓶、鍍金銀壺和玻璃杯靜物"
+                    }
+                },
+                {
+                    "id": "133047",
+                    "title": "A Yacht and Other Vessels in a Calm",
+                    "artist": "Willem van de Velde II",
+                    "year": "1671",
+                    "image_url": "https://collections-images.lacma.org/images/133047/133047-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133047",
+                    "width": 4096,
+                    "height": 3099,
+                    "title_translations": {
+                        "zh-CN": "无风时的游艇和船只",
+                        "zh-TW": "無風時的遊艇和船隻"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "lacma_old_masters",
+            "name": "European Old Masters",
+            "name_translations": {
+                "de": "Alte Meister Europas",
+                "es": "Maestros antiguos europeos",
+                "fr": "Maîtres anciens européens",
+                "it": "Antichi maestri europei",
+                "ja": "ヨーロッパの古典巨匠",
+                "pt": "Mestres antigos europeus",
+                "ru": "Старые европейские мастера",
+                "uk": "Старі європейські майстри",
+                "zh-CN": "欧洲古典大师",
+                "zh-TW": "歐洲古典大師"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "9035",
+                    "title": "Madonna and Child Enthroned",
+                    "artist": "Aelbrecht Bouts",
+                    "year": "c. 1510",
+                    "image_url": "https://collections-images.lacma.org/images/9035/9035-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/9035",
+                    "width": 2121,
+                    "height": 2970,
+                    "title_translations": {
+                        "zh-CN": "宝座上的圣母子",
+                        "zh-TW": "寶座上的聖母子"
+                    }
+                },
+                {
+                    "id": "20219",
+                    "title": "Three Young Musicians",
+                    "artist": "Antoine Le Nain",
+                    "year": "c. 1630",
+                    "image_url": "https://collections-images.lacma.org/images/20219/20219-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/20219",
+                    "width": 3258,
+                    "height": 2509,
+                    "title_translations": {
+                        "zh-CN": "三个年轻的乐手",
+                        "zh-TW": "三個年輕的樂手"
+                    }
+                },
+                {
+                    "id": "107825",
+                    "title": "Portrait of John, Viscount Garlies",
+                    "artist": "Anton Raphael Mengs",
+                    "year": "1758",
+                    "image_url": "https://collections-images.lacma.org/images/107825/107825-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/107825",
+                    "width": 2509,
+                    "height": 3443,
+                    "title_translations": {
+                        "zh-CN": "加利斯子爵约翰像",
+                        "zh-TW": "加利斯子爵約翰像"
+                    }
+                },
+                {
+                    "id": "13985",
+                    "title": "Portrait of Second Lieutenant Charles Legrand",
+                    "artist": "Antoine-Jean Gros",
+                    "year": "c. 1810",
+                    "image_url": "https://collections-images.lacma.org/images/13985/13985-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/13985",
+                    "width": 2849,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "少尉夏尔·勒格朗肖像",
+                        "zh-TW": "少尉夏爾·勒格朗肖像"
+                    }
+                },
+                {
+                    "id": "45745",
+                    "title": "The Mystic Marriage of Saint Catherine",
+                    "artist": "Bartolomé Esteban Murillo",
+                    "year": "1680–1682",
+                    "image_url": "https://collections-images.lacma.org/images/45745/45745-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/45745",
+                    "width": 2950,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "圣凯瑟琳的神秘婚礼",
+                        "zh-TW": "聖凱瑟琳的神祕婚禮"
+                    }
+                },
+                {
+                    "id": "140357",
+                    "title": "Madonna and Child in a Landscape",
+                    "artist": "Cima da Conegliano",
+                    "year": "c. 1496–1499",
+                    "image_url": "https://collections-images.lacma.org/images/140357/140357-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/140357",
+                    "width": 3328,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "风景中的圣母子",
+                        "zh-TW": "風景中的聖母子"
+                    }
+                },
+                {
+                    "id": "55245",
+                    "title": "Pastoral Landscape with a Mill",
+                    "artist": "Claude Lorrain",
+                    "year": "1634",
+                    "image_url": "https://collections-images.lacma.org/images/55245/55245-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/55245",
+                    "width": 4096,
+                    "height": 2887,
+                    "title_translations": {
+                        "zh-CN": "有磨坊的田园风景",
+                        "zh-TW": "有磨坊的田園風景"
+                    }
+                },
+                {
+                    "id": "61474",
+                    "title": "Portrait of Madame de Genlis",
+                    "artist": "Adelaide Labille-Guiard",
+                    "year": "1790",
+                    "image_url": "https://collections-images.lacma.org/images/61474/61474-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/61474",
+                    "width": 3387,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "让利斯夫人肖像",
+                        "zh-TW": "讓利斯夫人肖像"
+                    }
+                },
+                {
+                    "id": "33249",
+                    "title": "Holy Family",
+                    "artist": "Fra Bartolomeo",
+                    "year": "c. 1497",
+                    "image_url": "https://collections-images.lacma.org/images/33249/33249-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/33249",
+                    "width": 2451,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "圣家族",
+                        "zh-TW": "聖家族"
+                    }
+                },
+                {
+                    "id": "15207",
+                    "title": "Portrait of a Young Woman",
+                    "artist": "Attributed to Francesco Bissolo",
+                    "year": "c. 1500",
+                    "image_url": "https://collections-images.lacma.org/images/15207/15207-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/15207",
+                    "width": 2542,
+                    "height": 2976,
+                    "title_translations": {
+                        "zh-CN": "年轻女子肖像",
+                        "zh-TW": "年輕女子肖像"
+                    }
+                },
+                {
+                    "id": "103953",
+                    "title": "The Death of Leonardo da Vinci in the Arms of François I",
+                    "artist": "François-Guillaume Ménageot",
+                    "year": "c. 1781",
+                    "image_url": "https://collections-images.lacma.org/images/103953/103953-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/103953",
+                    "width": 4096,
+                    "height": 4070,
+                    "title_translations": {
+                        "zh-CN": "达·芬奇在弗朗索瓦一世怀中逝世",
+                        "zh-TW": "達文西在法蘭索瓦一世懷中逝世"
+                    }
+                },
+                {
+                    "id": "131339",
+                    "title": "Christ and the Woman Taken in Adultery",
+                    "artist": "Giovanni Domenico Tiepolo",
+                    "year": "1752",
+                    "image_url": "https://collections-images.lacma.org/images/131339/131339-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/131339",
+                    "width": 4096,
+                    "height": 2837,
+                    "title_translations": {
+                        "zh-CN": "基督与行淫时被拿的妇人",
+                        "zh-TW": "基督與行淫時被拿的婦人"
+                    }
+                },
+                {
+                    "id": "45267",
+                    "title": "Cardinal Roberto Ubaldini",
+                    "artist": "Guido Reni",
+                    "year": "1627",
+                    "image_url": "https://collections-images.lacma.org/images/45267/45267-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/45267",
+                    "width": 3134,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "红衣主教罗伯托·乌巴尔迪尼",
+                        "zh-TW": "紅衣主教羅伯托·烏巴爾迪尼"
+                    }
+                },
+                {
+                    "id": "13706",
+                    "title": "View of the Piazza Navona, Rome",
+                    "artist": "Hendrik Frans van Lint",
+                    "year": "c. 1730",
+                    "image_url": "https://collections-images.lacma.org/images/13706/13706-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/13706",
+                    "width": 3616,
+                    "height": 1565,
+                    "title_translations": {
+                        "zh-CN": "罗马纳沃纳广场",
+                        "zh-TW": "羅馬納沃納廣場"
+                    }
+                },
+                {
+                    "id": "70995",
+                    "title": "Stair and Fountain in the Park of a Roman Villa",
+                    "artist": "Hubert Robert",
+                    "year": "c. 1775",
+                    "image_url": "https://collections-images.lacma.org/images/70995/70995-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/70995",
+                    "width": 3209,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "罗马别墅花园的台阶和喷泉",
+                        "zh-TW": "羅馬別墅花園的台階和噴泉"
+                    }
+                },
+                {
+                    "id": "133789",
+                    "title": "Portrait of Jean-Pierre Delahaye",
+                    "artist": "Jacques-Louis David",
+                    "year": "1815",
+                    "image_url": "https://collections-images.lacma.org/images/133789/133789-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/133789",
+                    "width": 3286,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "让-皮埃尔·德拉埃肖像",
+                        "zh-TW": "讓-皮埃爾·德拉埃肖像"
+                    }
+                },
+                {
+                    "id": "85250",
+                    "title": "The Perfect Accord",
+                    "artist": "Jean-Antoine Watteau",
+                    "year": "c. 1719",
+                    "image_url": "https://collections-images.lacma.org/images/85250/85250-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/85250",
+                    "width": 3302,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "完美的和谐",
+                        "zh-TW": "完美的和諧"
+                    }
+                },
+                {
+                    "id": "39518",
+                    "title": "The Fortune Teller",
+                    "artist": "Jean-Baptiste Joseph Pater",
+                    "year": "1731",
+                    "image_url": "https://collections-images.lacma.org/images/39518/39518-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/39518",
+                    "width": 2939,
+                    "height": 2328,
+                    "title_translations": {
+                        "zh-CN": "算命人",
+                        "zh-TW": "算命人"
+                    }
+                },
+                {
+                    "id": "12903",
+                    "title": "Winter",
+                    "artist": "Jean-Honoré Fragonard",
+                    "year": "c. 1755",
+                    "image_url": "https://collections-images.lacma.org/images/12903/12903-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/12903",
+                    "width": 4096,
+                    "height": 1854,
+                    "title_translations": {
+                        "zh-CN": "冬",
+                        "zh-TW": "冬"
+                    }
+                },
+                {
+                    "id": "13106",
+                    "title": "Miss Charlotte Papendick as a Child",
+                    "artist": "John Hoppner",
+                    "year": "1788",
+                    "image_url": "https://collections-images.lacma.org/images/13106/13106-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/13106",
+                    "width": 2729,
+                    "height": 3374,
+                    "title_translations": {
+                        "zh-CN": "夏洛特·帕彭迪克小姐幼年像",
+                        "zh-TW": "夏洛特·帕彭迪克小姐幼年像"
+                    }
+                },
+                {
+                    "id": "64474",
+                    "title": "Three Musicians",
+                    "artist": "Master of the Female Half-Lengths",
+                    "year": "c. 1530",
+                    "image_url": "https://collections-images.lacma.org/images/64474/64474-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/64474",
+                    "width": 2378,
+                    "height": 3314,
+                    "title_translations": {
+                        "zh-CN": "三个乐手",
+                        "zh-TW": "三個樂手"
+                    }
+                },
+                {
+                    "id": "9066",
+                    "title": "Virgin and Child with Two Angels",
+                    "artist": "Master of the Saint Ursula Legend",
+                    "year": "c. 1485",
+                    "image_url": "https://collections-images.lacma.org/images/9066/9066-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/9066",
+                    "width": 2401,
+                    "height": 3314,
+                    "title_translations": {
+                        "zh-CN": "圣母子与两位天使",
+                        "zh-TW": "聖母子與兩位天使"
+                    }
+                },
+                {
+                    "id": "33769",
+                    "title": "Allegory of Navigation with a Cross-Staff",
+                    "artist": "Paolo Veronese",
+                    "year": "1555–1560",
+                    "image_url": "https://collections-images.lacma.org/images/33769/33769-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/33769",
+                    "width": 2298,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "航海寓意：持十字测天仪者",
+                        "zh-TW": "航海寓意：持十字測天儀者"
+                    }
+                },
+                {
+                    "id": "15204",
+                    "title": "The Holy Family with St. Elizabeth, St. John, and a Dove",
+                    "artist": "Peter Paul Rubens",
+                    "year": "c. 1609",
+                    "image_url": "https://collections-images.lacma.org/images/15204/15204-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/15204",
+                    "width": 3534,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "圣家族与圣伊丽莎白、圣约翰和鸽子",
+                        "zh-TW": "聖家族與聖伊莉莎白、聖約翰和鴿子"
+                    }
+                },
+                {
+                    "id": "67450",
+                    "title": "Portrait of Sir Wyndham Knatchbull-Wyndham",
+                    "artist": "Pompeo Batoni",
+                    "year": "1758–1759",
+                    "image_url": "https://collections-images.lacma.org/images/67450/67450-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/67450",
+                    "width": 2831,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "温德姆·纳奇布尔-温德姆爵士肖像",
+                        "zh-TW": "溫德姆·納奇布爾-溫德姆爵士肖像"
+                    }
+                },
+                {
+                    "id": "73179",
+                    "title": "Boy in a Red Suit",
+                    "artist": "Sir Joshua Reynolds",
+                    "year": "c. 1765",
+                    "image_url": "https://collections-images.lacma.org/images/73179/73179-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/73179",
+                    "width": 2548,
+                    "height": 3312,
+                    "title_translations": {
+                        "zh-CN": "穿红衣的男孩",
+                        "zh-TW": "穿紅衣的男孩"
+                    }
+                },
+                {
+                    "id": "12882",
+                    "title": "Portrait of Arthur Atherley as an Etonian",
+                    "artist": "Thomas Lawrence",
+                    "year": "c. 1791",
+                    "image_url": "https://collections-images.lacma.org/images/12882/12882-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/12882",
+                    "width": 3267,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "伊顿学生亚瑟·阿瑟利肖像",
+                        "zh-TW": "伊頓學生亞瑟·阿瑟利肖像"
+                    }
+                },
+                {
+                    "id": "43547",
+                    "title": "Portrait of Giacomo di Andrea Dolfin",
+                    "artist": "Titian",
+                    "year": "c. 1531",
+                    "image_url": "https://collections-images.lacma.org/images/43547/43547-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/43547",
+                    "width": 3571,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "贾科莫·迪安德烈亚·多尔芬肖像",
+                        "zh-TW": "賈科莫·迪安德烈亞·多爾芬肖像"
+                    }
+                },
+                {
+                    "id": "82630",
+                    "title": "A Musical Party",
+                    "artist": "Valentin de Boulogne",
+                    "year": "c. 1623–1626",
+                    "image_url": "https://collections-images.lacma.org/images/82630/82630-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/82630",
+                    "width": 4096,
+                    "height": 3111,
+                    "title_translations": {
+                        "zh-CN": "音乐会",
+                        "zh-TW": "音樂會"
+                    }
+                },
+                {
+                    "id": "28899",
+                    "title": "The Quack Doctor",
+                    "artist": "Pietro Longhi",
+                    "year": "after 1763",
+                    "image_url": "https://collections-images.lacma.org/images/28899/28899-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/28899",
+                    "width": 2533,
+                    "height": 3164,
+                    "title_translations": {
+                        "zh-CN": "江湖郎中",
+                        "zh-TW": "江湖郎中"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "lacma_19th_century",
+            "name": "Impressionism and 19th-Century Europe",
+            "name_translations": {
+                "de": "Impressionismus und Europa im 19. Jahrhundert",
+                "es": "El impresionismo y la Europa del siglo XIX",
+                "fr": "L'impressionnisme et l'Europe du XIXe siècle",
+                "it": "L'impressionismo e l'Europa dell'Ottocento",
+                "ja": "印象派と19世紀ヨーロッパ",
+                "pt": "O impressionismo e a Europa do século XIX",
+                "ru": "Импрессионизм и Европа XIX века",
+                "uk": "Імпресіонізм і Європа XIX століття",
+                "zh-CN": "印象派与十九世纪欧洲",
+                "zh-TW": "印象派與十九世紀歐洲"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "85073",
+                    "title": "Saint-Mammès, Morning",
+                    "artist": "Alfred Sisley",
+                    "year": "1884",
+                    "image_url": "https://collections-images.lacma.org/images/85073/85073-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/85073",
+                    "width": 4096,
+                    "height": 2881,
+                    "title_translations": {
+                        "zh-CN": "圣马梅斯的早晨",
+                        "zh-TW": "聖馬梅斯的早晨"
+                    }
+                },
+                {
+                    "id": "3026",
+                    "title": "Gateway in the Via Sepulcralis in Pompeii",
+                    "artist": "Christen Købke",
+                    "year": "1846",
+                    "image_url": "https://collections-images.lacma.org/images/3026/3026-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/3026",
+                    "width": 4096,
+                    "height": 3031,
+                    "title_translations": {
+                        "zh-CN": "庞贝墓道上的门",
+                        "zh-TW": "龐貝墓道上的門"
+                    }
+                },
+                {
+                    "id": "12688",
+                    "title": "In the Woods at Giverny",
+                    "artist": "Claude Monet",
+                    "year": "1887",
+                    "image_url": "https://collections-images.lacma.org/images/12688/12688-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/12688",
+                    "width": 4096,
+                    "height": 3812,
+                    "title_translations": {
+                        "zh-CN": "吉维尼的树林中",
+                        "zh-TW": "吉維尼的樹林中"
+                    }
+                },
+                {
+                    "id": "44216",
+                    "title": "View of Vétheuil",
+                    "artist": "Claude Monet",
+                    "year": "1880",
+                    "image_url": "https://collections-images.lacma.org/images/44216/44216-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/44216",
+                    "width": 3270,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "韦特伊风景",
+                        "zh-TW": "韋特伊風景"
+                    }
+                },
+                {
+                    "id": "61506",
+                    "title": "View at La Ferté-Saint-Aubin, near Orléans",
+                    "artist": "Constant Troyon",
+                    "year": "1840",
+                    "image_url": "https://collections-images.lacma.org/images/61506/61506-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/61506",
+                    "width": 4096,
+                    "height": 2724,
+                    "title_translations": {
+                        "zh-CN": "奥尔良附近拉费尔泰-圣欧班风景",
+                        "zh-TW": "奧爾良附近拉費爾泰-聖歐班風景"
+                    }
+                },
+                {
+                    "id": "134722",
+                    "title": "View of Ariccia",
+                    "artist": "Gustaf Wilhelm Palm",
+                    "year": "1841",
+                    "image_url": "https://collections-images.lacma.org/images/134722/134722-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/134722",
+                    "width": 4096,
+                    "height": 2587,
+                    "title_translations": {
+                        "zh-CN": "阿里恰风景",
+                        "zh-TW": "阿里恰風景"
+                    }
+                },
+                {
+                    "id": "131052",
+                    "title": "The Beach at Trouville",
+                    "artist": "Henri Gervex",
+                    "year": "1870s",
+                    "image_url": "https://collections-images.lacma.org/images/131052/131052-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/131052",
+                    "width": 4096,
+                    "height": 2995,
+                    "title_translations": {
+                        "zh-CN": "特鲁维尔海滩",
+                        "zh-TW": "特魯維爾海灘"
+                    }
+                },
+                {
+                    "id": "12787",
+                    "title": "The Opera 'Messalina' at Bordeaux",
+                    "artist": "Henri de Toulouse-Lautrec",
+                    "year": "1900–1901",
+                    "image_url": "https://collections-images.lacma.org/images/12787/12787-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/12787",
+                    "width": 2974,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "波尔多的歌剧《梅萨琳娜》",
+                        "zh-TW": "波爾多的歌劇《梅薩琳娜》"
+                    }
+                },
+                {
+                    "id": "13967",
+                    "title": "Sunset Landscape",
+                    "artist": "Henri-Joseph Harpignies",
+                    "year": "1887",
+                    "image_url": "https://collections-images.lacma.org/images/13967/13967-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/13967",
+                    "width": 3228,
+                    "height": 2404,
+                    "title_translations": {
+                        "zh-CN": "日落风景",
+                        "zh-TW": "日落風景"
+                    }
+                },
+                {
+                    "id": "20610",
+                    "title": "Wooded Landscape with Cows in a Clearing",
+                    "artist": "Jean-Baptiste-Camille Corot",
+                    "year": "c. 1855",
+                    "image_url": "https://collections-images.lacma.org/images/20610/20610-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/20610",
+                    "width": 2371,
+                    "height": 3299,
+                    "title_translations": {
+                        "zh-CN": "林间空地上的牛",
+                        "zh-TW": "林間空地上的牛"
+                    }
+                },
+                {
+                    "id": "605",
+                    "title": "Lake Nemi",
+                    "artist": "Jean-Charles Joseph Rémond",
+                    "year": "c. 1830",
+                    "image_url": "https://collections-images.lacma.org/images/605/605-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/605",
+                    "width": 3420,
+                    "height": 2412,
+                    "title_translations": {
+                        "zh-CN": "内米湖",
+                        "zh-TW": "內米湖"
+                    }
+                },
+                {
+                    "id": "44208",
+                    "title": "A Norman Milkmaid at Gréville",
+                    "artist": "Jean-François Millet",
+                    "year": "1871",
+                    "image_url": "https://collections-images.lacma.org/images/44208/44208-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/44208",
+                    "width": 2858,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "格雷维尔的诺曼底挤奶女",
+                        "zh-TW": "格雷維爾的諾曼第擠奶女"
+                    }
+                },
+                {
+                    "id": "112033",
+                    "title": "The Grotto of Neptune in Tivoli",
+                    "artist": "Johann Martin von Rohden",
+                    "year": "1812",
+                    "image_url": "https://collections-images.lacma.org/images/112033/112033-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/112033",
+                    "width": 3322,
+                    "height": 2696,
+                    "title_translations": {
+                        "zh-CN": "蒂沃利的海神洞",
+                        "zh-TW": "蒂沃利的海神洞"
+                    }
+                },
+                {
+                    "id": "15010",
+                    "title": "Landscape with Crows",
+                    "artist": "Karl Friedrich Lessing",
+                    "year": "c. 1830",
+                    "image_url": "https://collections-images.lacma.org/images/15010/15010-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/15010",
+                    "width": 3328,
+                    "height": 2221,
+                    "title_translations": {
+                        "zh-CN": "有乌鸦的风景",
+                        "zh-TW": "有烏鴉的風景"
+                    }
+                },
+                {
+                    "id": "65087",
+                    "title": "The Studio of Jacques-Louis David",
+                    "artist": "Léon-Mathieu Cochereau",
+                    "year": "1814",
+                    "image_url": "https://collections-images.lacma.org/images/65087/65087-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/65087",
+                    "width": 4096,
+                    "height": 3611,
+                    "title_translations": {
+                        "zh-CN": "雅克-路易·大卫的画室",
+                        "zh-TW": "雅克-路易·大衛的畫室"
+                    }
+                },
+                {
+                    "id": "31451",
+                    "title": "The Wounded Eagle",
+                    "artist": "Rosa Bonheur",
+                    "year": "c. 1870",
+                    "image_url": "https://collections-images.lacma.org/images/31451/31451-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/31451",
+                    "width": 3221,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "受伤的鹰",
+                        "zh-TW": "受傷的鷹"
+                    }
+                },
+                {
+                    "id": "814",
+                    "title": "Palermo Harbor with a View of Monte Pellegrino",
+                    "artist": "Martinus Rørbye",
+                    "year": "1840",
+                    "image_url": "https://collections-images.lacma.org/images/814/814-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/814",
+                    "width": 3571,
+                    "height": 2226,
+                    "title_translations": {
+                        "zh-CN": "巴勒莫港与佩莱格里诺山",
+                        "zh-TW": "巴勒莫港與佩萊格里諾山"
+                    }
+                },
+                {
+                    "id": "134688",
+                    "title": "The Entrance to the Old Vicarage in Hellested",
+                    "artist": "Martinus Rørbye",
+                    "year": "1844",
+                    "image_url": "https://collections-images.lacma.org/images/134688/134688-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/134688",
+                    "width": 4096,
+                    "height": 2550,
+                    "title_translations": {
+                        "zh-CN": "黑莱斯特德旧牧师宅的入口",
+                        "zh-TW": "黑萊斯特德舊牧師宅的入口"
+                    }
+                },
+                {
+                    "id": "21401",
+                    "title": "Stormy Landscape",
+                    "artist": "Narcisse-Virgilio Diaz de la Peña",
+                    "year": "1872",
+                    "image_url": "https://collections-images.lacma.org/images/21401/21401-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/21401",
+                    "width": 2928,
+                    "height": 2323,
+                    "title_translations": {
+                        "zh-CN": "暴风雨中的风景",
+                        "zh-TW": "暴風雨中的風景"
+                    }
+                },
+                {
+                    "id": "13548",
+                    "title": "Boy With a Straw Hat",
+                    "artist": "Paul Cézanne",
+                    "year": "1896",
+                    "image_url": "https://collections-images.lacma.org/images/13548/13548-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/13548",
+                    "width": 3415,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "戴草帽的男孩",
+                        "zh-TW": "戴草帽的男孩"
+                    }
+                },
+                {
+                    "id": "21715",
+                    "title": "Still Life With Cherries And Peaches",
+                    "artist": "Paul Cézanne",
+                    "year": "1885–1887",
+                    "image_url": "https://collections-images.lacma.org/images/21715/21715-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/21715",
+                    "width": 4096,
+                    "height": 3344,
+                    "title_translations": {
+                        "zh-CN": "樱桃和桃子静物",
+                        "zh-TW": "櫻桃和桃子靜物"
+                    }
+                },
+                {
+                    "id": "17338",
+                    "title": "Fruit Dish on a Garden Chair",
+                    "artist": "Paul Gauguin",
+                    "year": "c. 1890",
+                    "image_url": "https://collections-images.lacma.org/images/17338/17338-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/17338",
+                    "width": 4096,
+                    "height": 3286,
+                    "title_translations": {
+                        "zh-CN": "花园椅上的果盘",
+                        "zh-TW": "花園椅上的果盤"
+                    }
+                },
+                {
+                    "id": "56414",
+                    "title": "The Field of Derout-Lollichon",
+                    "artist": "Paul Gauguin",
+                    "year": "1886",
+                    "image_url": "https://collections-images.lacma.org/images/56414/56414-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/56414",
+                    "width": 4096,
+                    "height": 3230,
+                    "title_translations": {
+                        "zh-CN": "德鲁-洛利雄的田野",
+                        "zh-TW": "德魯-洛利雄的田野"
+                    }
+                },
+                {
+                    "id": "63179",
+                    "title": "The Swineherd",
+                    "artist": "Paul Gauguin",
+                    "year": "1888",
+                    "image_url": "https://collections-images.lacma.org/images/63179/63179-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/63179",
+                    "width": 4096,
+                    "height": 3272,
+                    "title_translations": {
+                        "zh-CN": "牧猪人",
+                        "zh-TW": "牧豬人"
+                    }
+                },
+                {
+                    "id": "127259",
+                    "title": "Copenhagen: Roofs Under the Snow",
+                    "artist": "Peter-Severin Krøyer",
+                    "year": "late 19th century",
+                    "image_url": "https://collections-images.lacma.org/images/127259/127259-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/127259",
+                    "width": 3382,
+                    "height": 2636,
+                    "title_translations": {
+                        "zh-CN": "哥本哈根：雪中的屋顶",
+                        "zh-TW": "哥本哈根：雪中的屋頂"
+                    }
+                },
+                {
+                    "id": "58462",
+                    "title": "Edge of the Forest, Sun Setting",
+                    "artist": "Théodore Rousseau",
+                    "year": "c. 1845–1846",
+                    "image_url": "https://collections-images.lacma.org/images/58462/58462-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/58462",
+                    "width": 4096,
+                    "height": 2680,
+                    "title_translations": {
+                        "zh-CN": "森林边缘的日落",
+                        "zh-TW": "森林邊緣的日落"
+                    }
+                },
+                {
+                    "id": "592",
+                    "title": "The Wetterhorn, Switzerland",
+                    "artist": "Théodore Caruelle d'Aligny",
+                    "year": "1822",
+                    "image_url": "https://collections-images.lacma.org/images/592/592-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/592",
+                    "width": 3440,
+                    "height": 2513,
+                    "title_translations": {
+                        "zh-CN": "瑞士韦特霍恩峰",
+                        "zh-TW": "瑞士韋特霍恩峰"
+                    }
+                },
+                {
+                    "id": "136389",
+                    "title": "Snowy Landscape at South Norwood",
+                    "artist": "Camille Pissarro",
+                    "year": "1871",
+                    "image_url": "https://collections-images.lacma.org/images/136389/136389-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/136389",
+                    "width": 4096,
+                    "height": 3383,
+                    "title_translations": {
+                        "zh-CN": "南诺伍德的雪景",
+                        "zh-TW": "南諾伍德的雪景"
+                    }
+                },
+                {
+                    "id": "136412",
+                    "title": "The Path to Les Pouilleux, Pontoise",
+                    "artist": "Camille Pissarro",
+                    "year": "1881",
+                    "image_url": "https://collections-images.lacma.org/images/136412/136412-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/136412",
+                    "width": 3427,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "蓬图瓦兹的普伊厄小路",
+                        "zh-TW": "蓬圖瓦茲的普伊厄小路"
+                    }
+                },
+                {
+                    "id": "7773",
+                    "title": "The Story Book",
+                    "artist": "William-Adolphe Bouguereau",
+                    "year": "1877",
+                    "image_url": "https://collections-images.lacma.org/images/7773/7773-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/7773",
+                    "width": 3329,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "故事书",
+                        "zh-TW": "故事書"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "lacma_american",
+            "name": "American Painting",
+            "name_translations": {
+                "de": "Amerikanische Malerei",
+                "es": "Pintura estadounidense",
+                "fr": "Peinture américaine",
+                "it": "Pittura americana",
+                "ja": "アメリカ絵画",
+                "pt": "Pintura norte-americana",
+                "ru": "Американская живопись",
+                "uk": "Американський живопис",
+                "zh-CN": "美国绘画",
+                "zh-TW": "美國繪畫"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "67762",
+                    "title": "Along the Maine Coast",
+                    "artist": "Alfred Thompson Bricher",
+                    "year": "c. 1885",
+                    "image_url": "https://collections-images.lacma.org/images/67762/67762-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/67762",
+                    "width": 4096,
+                    "height": 1893,
+                    "title_translations": {
+                        "zh-CN": "缅因海岸",
+                        "zh-TW": "緬因海岸"
+                    }
+                },
+                {
+                    "id": "43940",
+                    "title": "The Young Mechanic",
+                    "artist": "Allen Smith Jr.",
+                    "year": "1848",
+                    "image_url": "https://collections-images.lacma.org/images/43940/43940-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/43940",
+                    "width": 3258,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "年轻的机械师",
+                        "zh-TW": "年輕的機械師"
+                    }
+                },
+                {
+                    "id": "85496",
+                    "title": "Tasting the Sugar",
+                    "artist": "Eastman Johnson",
+                    "year": "c. 1861–1866",
+                    "image_url": "https://collections-images.lacma.org/images/85496/85496-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/85496",
+                    "width": 3278,
+                    "height": 2639,
+                    "title_translations": {
+                        "zh-CN": "尝糖",
+                        "zh-TW": "嚐糖"
+                    }
+                },
+                {
+                    "id": "155003",
+                    "title": "Along the Ghats, Mathura",
+                    "artist": "Edwin Lord Weeks",
+                    "year": "c. 1880",
+                    "image_url": "https://collections-images.lacma.org/images/155003/155003-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/155003",
+                    "width": 4096,
+                    "height": 3003,
+                    "title_translations": {
+                        "zh-CN": "马图拉的河阶",
+                        "zh-TW": "馬圖拉的河階"
+                    }
+                },
+                {
+                    "id": "33497",
+                    "title": "Japanese Still Life",
+                    "artist": "Elihu Vedder",
+                    "year": "1879",
+                    "image_url": "https://collections-images.lacma.org/images/33497/33497-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/33497",
+                    "width": 4096,
+                    "height": 2512,
+                    "title_translations": {
+                        "zh-CN": "日本静物",
+                        "zh-TW": "日本靜物"
+                    }
+                },
+                {
+                    "id": "9766",
+                    "title": "Avenue of the Allies: Brazil, Belgium",
+                    "artist": "Childe Hassam",
+                    "year": "1918",
+                    "image_url": "https://collections-images.lacma.org/images/9766/9766-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/9766",
+                    "width": 2306,
+                    "height": 3475,
+                    "title_translations": {
+                        "zh-CN": "协约国大道：巴西、比利时",
+                        "zh-TW": "協約國大道：巴西、比利時"
+                    }
+                },
+                {
+                    "id": "232706",
+                    "title": "Ponte Vecchio",
+                    "artist": "Childe Hassam",
+                    "year": "1897",
+                    "image_url": "https://collections-images.lacma.org/images/232706/232706-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/232706",
+                    "width": 3631,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "老桥",
+                        "zh-TW": "老橋"
+                    }
+                },
+                {
+                    "id": "9934",
+                    "title": "Strawberry Tea Set",
+                    "artist": "Childe Hassam",
+                    "year": "1912",
+                    "image_url": "https://collections-images.lacma.org/images/9934/9934-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/9934",
+                    "width": 2877,
+                    "height": 2777,
+                    "title_translations": {
+                        "zh-CN": "草莓茶具",
+                        "zh-TW": "草莓茶具"
+                    }
+                },
+                {
+                    "id": "12239",
+                    "title": "The Spanish Stairs, Rome",
+                    "artist": "Childe Hassam",
+                    "year": "1897",
+                    "image_url": "https://collections-images.lacma.org/images/12239/12239-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/12239",
+                    "width": 3252,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "罗马西班牙台阶",
+                        "zh-TW": "羅馬西班牙台階"
+                    }
+                },
+                {
+                    "id": "67854",
+                    "title": "Brig Off the Maine Coast",
+                    "artist": "Fitz Henry Lane",
+                    "year": "1851",
+                    "image_url": "https://collections-images.lacma.org/images/67854/67854-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/67854",
+                    "width": 4096,
+                    "height": 2685,
+                    "title_translations": {
+                        "zh-CN": "缅因海岸外的双桅船",
+                        "zh-TW": "緬因海岸外的雙桅船"
+                    }
+                },
+                {
+                    "id": "67777",
+                    "title": "Lower Falls, Rochester",
+                    "artist": "Frederic Edwin Church",
+                    "year": "1849",
+                    "image_url": "https://collections-images.lacma.org/images/67777/67777-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/67777",
+                    "width": 4096,
+                    "height": 2716,
+                    "title_translations": {
+                        "zh-CN": "罗切斯特下瀑布",
+                        "zh-TW": "羅徹斯特下瀑布"
+                    }
+                },
+                {
+                    "id": "11398",
+                    "title": "Cliff Dwellers",
+                    "artist": "George Bellows",
+                    "year": "1913",
+                    "image_url": "https://collections-images.lacma.org/images/11398/11398-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/11398",
+                    "width": 4096,
+                    "height": 3895,
+                    "title_translations": {
+                        "zh-CN": "崖居者",
+                        "zh-TW": "崖居者"
+                    }
+                },
+                {
+                    "id": "11589",
+                    "title": "The Coming Storm",
+                    "artist": "George Bellows",
+                    "year": "1916",
+                    "image_url": "https://collections-images.lacma.org/images/11589/11589-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/11589",
+                    "width": 4096,
+                    "height": 3275,
+                    "title_translations": {
+                        "zh-CN": "暴风雨将至",
+                        "zh-TW": "暴風雨將至"
+                    }
+                },
+                {
+                    "id": "23715",
+                    "title": "A View of a Lake in the Mountains",
+                    "artist": "George Caleb Bingham",
+                    "year": "c. 1856–1859",
+                    "image_url": "https://collections-images.lacma.org/images/23715/23715-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/23715",
+                    "width": 4096,
+                    "height": 2870,
+                    "title_translations": {
+                        "zh-CN": "山中湖景",
+                        "zh-TW": "山中湖景"
+                    }
+                },
+                {
+                    "id": "3927",
+                    "title": "October",
+                    "artist": "George Inness",
+                    "year": "1882 or 1886",
+                    "image_url": "https://collections-images.lacma.org/images/3927/3927-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/3927",
+                    "width": 4096,
+                    "height": 2696,
+                    "title_translations": {
+                        "zh-CN": "十月",
+                        "zh-TW": "十月"
+                    }
+                },
+                {
+                    "id": "140692",
+                    "title": "No-Tin (Wind), an Ojibwe Leader",
+                    "artist": "Henry Inman",
+                    "year": "1832–1833",
+                    "image_url": "https://collections-images.lacma.org/images/140692/140692-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/140692",
+                    "width": 3431,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "奥吉布瓦首领诺-廷（风）",
+                        "zh-TW": "奧吉布瓦首領諾-廷（風）"
+                    }
+                },
+                {
+                    "id": "61744",
+                    "title": "Moonlight: Walls of Tangiers",
+                    "artist": "Henry Ossawa Tanner",
+                    "year": "c. 1913–1914",
+                    "image_url": "https://collections-images.lacma.org/images/61744/61744-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/61744",
+                    "width": 2647,
+                    "height": 3200,
+                    "title_translations": {
+                        "zh-CN": "月光：丹吉尔的城墙",
+                        "zh-TW": "月光：丹吉爾的城牆"
+                    }
+                },
+                {
+                    "id": "59431",
+                    "title": "Portrait of Cecilia Tower",
+                    "artist": "James J. Shannon",
+                    "year": "1889",
+                    "image_url": "https://collections-images.lacma.org/images/59431/59431-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/59431",
+                    "width": 2374,
+                    "height": 3272,
+                    "title_translations": {
+                        "zh-CN": "塞西莉亚·托尔肖像",
+                        "zh-TW": "塞西莉亞·托爾肖像"
+                    }
+                },
+                {
+                    "id": "67726",
+                    "title": "Pioneer's Home, Eagle Cliff, White Mountains",
+                    "artist": "Jasper Francis Cropsey",
+                    "year": "1859",
+                    "image_url": "https://collections-images.lacma.org/images/67726/67726-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/67726",
+                    "width": 4096,
+                    "height": 2601,
+                    "title_translations": {
+                        "zh-CN": "白山鹰崖的拓荒者之家",
+                        "zh-TW": "白山鷹崖的拓荒者之家"
+                    }
+                },
+                {
+                    "id": "27433",
+                    "title": "Sidney Plains with the Union of the Susquehanna and Unadilla Rivers",
+                    "artist": "Jasper Francis Cropsey",
+                    "year": "1874",
+                    "image_url": "https://collections-images.lacma.org/images/27433/27433-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/27433",
+                    "width": 4096,
+                    "height": 2385,
+                    "title_translations": {
+                        "zh-CN": "萨斯奎汉纳河与乌纳迪拉河交汇的西德尼平原",
+                        "zh-TW": "薩斯奎漢納河與烏納迪拉河交匯的西德尼平原"
+                    }
+                },
+                {
+                    "id": "56631",
+                    "title": "An Artist's Studio",
+                    "artist": "John Ferguson Weir",
+                    "year": "1864",
+                    "image_url": "https://collections-images.lacma.org/images/56631/56631-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/56631",
+                    "width": 3069,
+                    "height": 2565,
+                    "title_translations": {
+                        "zh-CN": "画家的画室",
+                        "zh-TW": "畫家的畫室"
+                    }
+                },
+                {
+                    "id": "14079",
+                    "title": "Almy's Pond, Newport",
+                    "artist": "John Frederick Kensett",
+                    "year": "c. 1860",
+                    "image_url": "https://collections-images.lacma.org/images/14079/14079-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/14079",
+                    "width": 4096,
+                    "height": 2324,
+                    "title_translations": {
+                        "zh-CN": "纽波特的阿尔米池塘",
+                        "zh-TW": "紐波特的阿爾米池塘"
+                    }
+                },
+                {
+                    "id": "53537",
+                    "title": "Portrait of a Lady",
+                    "artist": "John Singleton Copley",
+                    "year": "1771",
+                    "image_url": "https://collections-images.lacma.org/images/53537/53537-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/53537",
+                    "width": 3206,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "女士肖像",
+                        "zh-TW": "女士肖像"
+                    }
+                },
+                {
+                    "id": "213847",
+                    "title": "Cherries in a Bucket",
+                    "artist": "Levi Wells Prentice",
+                    "year": "1890",
+                    "image_url": "https://collections-images.lacma.org/images/213847/213847-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/213847",
+                    "width": 4096,
+                    "height": 2706,
+                    "title_translations": {
+                        "zh-CN": "桶里的樱桃",
+                        "zh-TW": "桶裡的櫻桃"
+                    }
+                },
+                {
+                    "id": "67838",
+                    "title": "Rhode Island Shore",
+                    "artist": "Martin Johnson Heade",
+                    "year": "1858",
+                    "image_url": "https://collections-images.lacma.org/images/67838/67838-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/67838",
+                    "width": 4096,
+                    "height": 2588,
+                    "title_translations": {
+                        "zh-CN": "罗得岛海岸",
+                        "zh-TW": "羅德島海岸"
+                    }
+                },
+                {
+                    "id": "31324",
+                    "title": "October in the Catskills",
+                    "artist": "Sanford Robinson Gifford",
+                    "year": "1880",
+                    "image_url": "https://collections-images.lacma.org/images/31324/31324-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/31324",
+                    "width": 3280,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "卡茨基尔山的十月",
+                        "zh-TW": "卡茨基爾山的十月"
+                    }
+                },
+                {
+                    "id": "33707",
+                    "title": "L'Allegro",
+                    "artist": "Thomas Cole",
+                    "year": "1845",
+                    "image_url": "https://collections-images.lacma.org/images/33707/33707-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/33707",
+                    "width": 4096,
+                    "height": 2710,
+                    "title_translations": {
+                        "zh-CN": "快乐的人",
+                        "zh-TW": "快樂的人"
+                    }
+                },
+                {
+                    "id": "40637",
+                    "title": "Il Penseroso",
+                    "artist": "Thomas Cole",
+                    "year": "1845",
+                    "image_url": "https://collections-images.lacma.org/images/40637/40637-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/40637",
+                    "width": 4096,
+                    "height": 2747,
+                    "title_translations": {
+                        "zh-CN": "沉思的人",
+                        "zh-TW": "沉思的人"
+                    }
+                },
+                {
+                    "id": "4035",
+                    "title": "Moonlight on the Water",
+                    "artist": "Winslow Homer",
+                    "year": "early 1890s",
+                    "image_url": "https://collections-images.lacma.org/images/4035/4035-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/4035",
+                    "width": 3359,
+                    "height": 1636,
+                    "title_translations": {
+                        "zh-CN": "水上月光",
+                        "zh-TW": "水上月光"
+                    }
+                },
+                {
+                    "id": "12698",
+                    "title": "A Home by the Seaside",
+                    "artist": "Worthington Whittredge",
+                    "year": "c. 1872",
+                    "image_url": "https://collections-images.lacma.org/images/12698/12698-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/12698",
+                    "width": 4096,
+                    "height": 2281,
+                    "title_translations": {
+                        "zh-CN": "海边的家",
+                        "zh-TW": "海邊的家"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "lacma_california",
+            "name": "California and the American West",
+            "name_translations": {
+                "de": "Kalifornien und der amerikanische Westen",
+                "es": "California y el Oeste americano",
+                "fr": "La Californie et l'Ouest américain",
+                "it": "La California e il West americano",
+                "ja": "カリフォルニアとアメリカ西部",
+                "pt": "A Califórnia e o Oeste americano",
+                "ru": "Калифорния и американский Запад",
+                "uk": "Каліфорнія та американський Захід",
+                "zh-CN": "加州与美国西部",
+                "zh-TW": "加州與美國西部"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "122094",
+                    "title": "Monterey Cypress, California",
+                    "artist": "Arthur Frank Mathews",
+                    "year": "c. 1930",
+                    "image_url": "https://collections-images.lacma.org/images/122094/122094-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/122094",
+                    "width": 4096,
+                    "height": 3755,
+                    "title_translations": {
+                        "zh-CN": "加州蒙特雷柏树",
+                        "zh-TW": "加州蒙特雷柏樹"
+                    }
+                },
+                {
+                    "id": "74327",
+                    "title": "Carmel Valley Pumpkins",
+                    "artist": "Evelyn McCormick",
+                    "year": "c. 1907",
+                    "image_url": "https://collections-images.lacma.org/images/74327/74327-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/74327",
+                    "width": 4096,
+                    "height": 3307,
+                    "title_translations": {
+                        "zh-CN": "卡梅尔谷的南瓜",
+                        "zh-TW": "卡梅爾谷的南瓜"
+                    }
+                },
+                {
+                    "id": "35533",
+                    "title": "Powley: Young Man Hoeing Corn",
+                    "artist": "Grace Hudson",
+                    "year": "1895",
+                    "image_url": "https://collections-images.lacma.org/images/35533/35533-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/35533",
+                    "width": 2118,
+                    "height": 3700,
+                    "title_translations": {
+                        "zh-CN": "包利：锄玉米的年轻人",
+                        "zh-TW": "包利：鋤玉米的年輕人"
+                    }
+                },
+                {
+                    "id": "82580",
+                    "title": "View of Tahoma (Mount Rainier)",
+                    "artist": "Grafton Tyler Brown",
+                    "year": "1886",
+                    "image_url": "https://collections-images.lacma.org/images/82580/82580-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/82580",
+                    "width": 4096,
+                    "height": 2666,
+                    "title_translations": {
+                        "zh-CN": "塔霍马（雷尼尔山）风景",
+                        "zh-TW": "塔霍馬（雷尼爾山）風景"
+                    }
+                },
+                {
+                    "id": "7969",
+                    "title": "California Poppy Field",
+                    "artist": "Granville Redmond",
+                    "year": "c. 1926",
+                    "image_url": "https://collections-images.lacma.org/images/7969/7969-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/7969",
+                    "width": 4096,
+                    "height": 2749,
+                    "title_translations": {
+                        "zh-CN": "加州罂粟花田",
+                        "zh-TW": "加州罌粟花田"
+                    }
+                },
+                {
+                    "id": "18709",
+                    "title": "Carmel Dunes",
+                    "artist": "Guy Rose",
+                    "year": "c. 1918–1920",
+                    "image_url": "https://collections-images.lacma.org/images/18709/18709-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/18709",
+                    "width": 4096,
+                    "height": 3394,
+                    "title_translations": {
+                        "zh-CN": "卡梅尔沙丘",
+                        "zh-TW": "卡梅爾沙丘"
+                    }
+                },
+                {
+                    "id": "115776",
+                    "title": "Santa Clara Valley",
+                    "artist": "Harold G. Peelor",
+                    "year": "c. 1900",
+                    "image_url": "https://collections-images.lacma.org/images/115776/115776-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/115776",
+                    "width": 4096,
+                    "height": 3247,
+                    "title_translations": {
+                        "zh-CN": "圣克拉拉谷",
+                        "zh-TW": "聖克拉拉谷"
+                    }
+                },
+                {
+                    "id": "61738",
+                    "title": "Monterey Coast: 17 Mile Drive",
+                    "artist": "Theodore Wores",
+                    "year": "1919",
+                    "image_url": "https://collections-images.lacma.org/images/61738/61738-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/61738",
+                    "width": 2645,
+                    "height": 1982,
+                    "title_translations": {
+                        "zh-CN": "蒙特雷海岸：十七英里路",
+                        "zh-TW": "蒙特雷海岸：十七英里路"
+                    }
+                },
+                {
+                    "id": "15094",
+                    "title": "Emerald Bay, Lake Tahoe",
+                    "artist": "Thomas Hill",
+                    "year": "1864",
+                    "image_url": "https://collections-images.lacma.org/images/15094/15094-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/15094",
+                    "width": 4096,
+                    "height": 2621,
+                    "title_translations": {
+                        "zh-CN": "太浩湖翡翠湾",
+                        "zh-TW": "太浩湖翡翠灣"
+                    }
+                },
+                {
+                    "id": "47653",
+                    "title": "Hot Springs of the Yellowstone",
+                    "artist": "Thomas Moran",
+                    "year": "1872",
+                    "image_url": "https://collections-images.lacma.org/images/47653/47653-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/47653",
+                    "width": 4096,
+                    "height": 2197,
+                    "title_translations": {
+                        "zh-CN": "黄石温泉",
+                        "zh-TW": "黃石溫泉"
+                    }
+                },
+                {
+                    "id": "120755",
+                    "title": "Tujunga Canyon",
+                    "artist": "Walter Elmer Schofield",
+                    "year": "c. 1934–1935",
+                    "image_url": "https://collections-images.lacma.org/images/120755/120755-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/120755",
+                    "width": 4096,
+                    "height": 3308,
+                    "title_translations": {
+                        "zh-CN": "图洪加峡谷",
+                        "zh-TW": "圖洪加峽谷"
+                    }
+                },
+                {
+                    "id": "9720",
+                    "title": "California Pines",
+                    "artist": "William Keith",
+                    "year": "1878",
+                    "image_url": "https://collections-images.lacma.org/images/9720/9720-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/9720",
+                    "width": 4096,
+                    "height": 2025,
+                    "title_translations": {
+                        "zh-CN": "加州松树",
+                        "zh-TW": "加州松樹"
+                    }
+                },
+                {
+                    "id": "29746",
+                    "title": "Yosemite Valley",
+                    "artist": "William Keith",
+                    "year": "1875",
+                    "image_url": "https://collections-images.lacma.org/images/29746/29746-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/29746",
+                    "width": 4096,
+                    "height": 2253,
+                    "title_translations": {
+                        "zh-CN": "优胜美地山谷",
+                        "zh-TW": "優勝美地山谷"
+                    }
+                },
+                {
+                    "id": "15166",
+                    "title": "California Landscape",
+                    "artist": "William Wendt",
+                    "year": "1920",
+                    "image_url": "https://collections-images.lacma.org/images/15166/15166-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/15166",
+                    "width": 4096,
+                    "height": 1802,
+                    "title_translations": {
+                        "zh-CN": "加州风景",
+                        "zh-TW": "加州風景"
+                    }
+                },
+                {
+                    "id": "11784",
+                    "title": "The Mantle of Spring",
+                    "artist": "William Wendt",
+                    "year": "1917",
+                    "image_url": "https://collections-images.lacma.org/images/11784/11784-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/11784",
+                    "width": 4096,
+                    "height": 3399,
+                    "title_translations": {
+                        "zh-CN": "春之衣",
+                        "zh-TW": "春之衣"
+                    }
+                },
+                {
+                    "id": "10035",
+                    "title": "Where Nature's God Hath Wrought",
+                    "artist": "William Wendt",
+                    "year": "1925",
+                    "image_url": "https://collections-images.lacma.org/images/10035/10035-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/10035",
+                    "width": 4096,
+                    "height": 3424,
+                    "title_translations": {
+                        "zh-CN": "造化之功",
+                        "zh-TW": "造化之功"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "lacma_spanish_americas",
+            "name": "Painting in the Spanish Americas",
+            "name_translations": {
+                "de": "Malerei im spanischen Amerika",
+                "es": "Pintura de la América española",
+                "fr": "Peinture de l'Amérique espagnole",
+                "it": "Pittura dell'America spagnola",
+                "ja": "スペイン領アメリカの絵画",
+                "pt": "Pintura da América espanhola",
+                "ru": "Живопись Испанской Америки",
+                "uk": "Живопис Іспанської Америки",
+                "zh-CN": "西属美洲绘画",
+                "zh-TW": "西屬美洲繪畫"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "141290",
+                    "title": "Saint Francis Appearing before Pope Nicholas V, with Donors",
+                    "artist": "Antonio Montúfar",
+                    "year": "1628",
+                    "image_url": "https://collections-images.lacma.org/images/141290/141290-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/141290",
+                    "width": 2994,
+                    "height": 3764,
+                    "title_translations": {
+                        "zh-CN": "圣方济各向教宗尼各老五世显现，与捐献者",
+                        "zh-TW": "聖方濟各向教宗尼各老五世顯現，與捐獻者"
+                    }
+                },
+                {
+                    "id": "265212",
+                    "title": "Sacred Conversation with the Immaculate Conception and the Divine Shepherd",
+                    "artist": "Antonio de Torres",
+                    "year": "1719",
+                    "image_url": "https://collections-images.lacma.org/images/265212/265212-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/265212",
+                    "width": 3253,
+                    "height": 2439,
+                    "title_translations": {
+                        "zh-CN": "圣母无原罪与神圣牧者的圣会",
+                        "zh-TW": "聖母無原罪與神聖牧者的聖會"
+                    }
+                },
+                {
+                    "id": "216083",
+                    "title": "The Elevation of the Cross",
+                    "artist": "Antonio de Torres",
+                    "year": "1718",
+                    "image_url": "https://collections-images.lacma.org/images/216083/216083-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/216083",
+                    "width": 4096,
+                    "height": 3279,
+                    "title_translations": {
+                        "zh-CN": "竖起十字架",
+                        "zh-TW": "豎起十字架"
+                    }
+                },
+                {
+                    "id": "198584",
+                    "title": "Virgin of Guadalupe",
+                    "artist": "Antonio de Torres",
+                    "year": "c. 1720",
+                    "image_url": "https://collections-images.lacma.org/images/198584/198584-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/198584",
+                    "width": 2597,
+                    "height": 3970,
+                    "title_translations": {
+                        "zh-CN": "瓜达卢佩圣母",
+                        "zh-TW": "瓜達盧佩聖母"
+                    }
+                },
+                {
+                    "id": "140686",
+                    "title": "The Miracles of Saint Salvador of Horta",
+                    "artist": "Attributed to Juan Rodríguez Juárez",
+                    "year": "c. 1720",
+                    "image_url": "https://collections-images.lacma.org/images/140686/140686-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/140686",
+                    "width": 3031,
+                    "height": 3690,
+                    "title_translations": {
+                        "zh-CN": "圣萨尔瓦多·德奥尔塔的神迹",
+                        "zh-TW": "聖薩爾瓦多·德奧爾塔的神蹟"
+                    }
+                },
+                {
+                    "id": "179818",
+                    "title": "Saint Francis before Pope Honorius III",
+                    "artist": "Attributed to Luis Berrueco",
+                    "year": "c. 1710",
+                    "image_url": "https://collections-images.lacma.org/images/179818/179818-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/179818",
+                    "width": 3179,
+                    "height": 2254,
+                    "title_translations": {
+                        "zh-CN": "圣方济各觐见教宗何诺三世",
+                        "zh-TW": "聖方濟各覲見教宗何諾三世"
+                    }
+                },
+                {
+                    "id": "226638",
+                    "title": "The Imposition of the Chasuble on Saint Ildephonsus",
+                    "artist": "Attributed to Nicolás Correa",
+                    "year": "c. 1700",
+                    "image_url": "https://collections-images.lacma.org/images/226638/226638-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/226638",
+                    "width": 2515,
+                    "height": 3819,
+                    "title_translations": {
+                        "zh-CN": "圣伊尔德丰索领受祭披",
+                        "zh-TW": "聖伊爾德豐索領受祭披"
+                    }
+                },
+                {
+                    "id": "246056",
+                    "title": "The Martyrdom of Saint Catherine of Alexandria",
+                    "artist": "Baltasar de Echave Ibía",
+                    "year": "1642",
+                    "image_url": "https://collections-images.lacma.org/images/246056/246056-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/246056",
+                    "width": 2795,
+                    "height": 3803,
+                    "title_translations": {
+                        "zh-CN": "亚历山大的圣凯瑟琳殉道",
+                        "zh-TW": "亞歷山大的聖凱瑟琳殉道"
+                    }
+                },
+                {
+                    "id": "187224",
+                    "title": "Indigenous Woman with Marigolds",
+                    "artist": "Felipe Santiago Gutiérrez",
+                    "year": "1876",
+                    "image_url": "https://collections-images.lacma.org/images/187224/187224-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/187224",
+                    "width": 3402,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "手持万寿菊的原住民女子",
+                        "zh-TW": "手持萬壽菊的原住民女子"
+                    }
+                },
+                {
+                    "id": "215594",
+                    "title": "Virgin and Child with Saints Francis of Paola, John, and Roch",
+                    "artist": "Joaquín Caraballo",
+                    "year": "1773",
+                    "image_url": "https://collections-images.lacma.org/images/215594/215594-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/215594",
+                    "width": 2911,
+                    "height": 3798,
+                    "title_translations": {
+                        "zh-CN": "圣母子与保拉的圣方济各、圣约翰和圣罗克",
+                        "zh-TW": "聖母子與保拉的聖方濟各、聖約翰和聖羅克"
+                    }
+                },
+                {
+                    "id": "216084",
+                    "title": "Saint John of Nepomuk",
+                    "artist": "José de Páez",
+                    "year": "1770",
+                    "image_url": "https://collections-images.lacma.org/images/216084/216084-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/216084",
+                    "width": 2882,
+                    "height": 3843,
+                    "title_translations": {
+                        "zh-CN": "圣若望·奈波穆森",
+                        "zh-TW": "聖若望·奈波穆森"
+                    }
+                },
+                {
+                    "id": "185639",
+                    "title": "Angel Carrying a Cypress",
+                    "artist": "Juan Correa",
+                    "year": "c. 1680–1690",
+                    "image_url": "https://collections-images.lacma.org/images/185639/185639-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/185639",
+                    "width": 2590,
+                    "height": 3852,
+                    "title_translations": {
+                        "zh-CN": "手持柏树的天使",
+                        "zh-TW": "手持柏樹的天使"
+                    }
+                },
+                {
+                    "id": "156434",
+                    "title": "The Presentation of the Virgin in the Temple",
+                    "artist": "Juan Francisco de Aguilera",
+                    "year": "1720",
+                    "image_url": "https://collections-images.lacma.org/images/156434/156434-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/156434",
+                    "width": 2931,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "圣母献堂",
+                        "zh-TW": "聖母獻堂"
+                    }
+                },
+                {
+                    "id": "272203",
+                    "title": "Porus in Battle",
+                    "artist": "Juan Patricio Morlete Ruiz",
+                    "year": "c. 1767",
+                    "image_url": "https://collections-images.lacma.org/images/272203/272203-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/272203",
+                    "width": 4096,
+                    "height": 2815,
+                    "title_translations": {
+                        "zh-CN": "波鲁斯在战斗中",
+                        "zh-TW": "波魯斯在戰鬥中"
+                    }
+                },
+                {
+                    "id": "201808",
+                    "title": "Spinning Peasant",
+                    "artist": "Luis Cadena",
+                    "year": "1852",
+                    "image_url": "https://collections-images.lacma.org/images/201808/201808-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/201808",
+                    "width": 2850,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "纺纱的农妇",
+                        "zh-TW": "紡紗的農婦"
+                    }
+                },
+                {
+                    "id": "140735",
+                    "title": "The Divine Shepherdess",
+                    "artist": "Miguel Cabrera",
+                    "year": "c. 1760",
+                    "image_url": "https://collections-images.lacma.org/images/140735/140735-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/140735",
+                    "width": 3127,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "神圣的牧羊女",
+                        "zh-TW": "神聖的牧羊女"
+                    }
+                },
+                {
+                    "id": "167381",
+                    "title": "The Education of the Virgin",
+                    "artist": "Miguel González",
+                    "year": "c. 1698",
+                    "image_url": "https://collections-images.lacma.org/images/167381/167381-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/167381",
+                    "width": 3183,
+                    "height": 2224,
+                    "title_translations": {
+                        "zh-CN": "圣母受教",
+                        "zh-TW": "聖母受教"
+                    }
+                },
+                {
+                    "id": "158374",
+                    "title": "The Virgin of Guadalupe",
+                    "artist": "Miguel González",
+                    "year": "c. 1690",
+                    "image_url": "https://collections-images.lacma.org/images/158374/158374-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/158374",
+                    "width": 3144,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "瓜达卢佩圣母",
+                        "zh-TW": "瓜達盧佩聖母"
+                    }
+                },
+                {
+                    "id": "165177",
+                    "title": "The Adoration of the Kings with Viceroy Pedro de Castro y Figueroa",
+                    "artist": "Nicolás Enríquez",
+                    "year": "1741",
+                    "image_url": "https://collections-images.lacma.org/images/165177/165177-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/165177",
+                    "width": 2565,
+                    "height": 3313,
+                    "title_translations": {
+                        "zh-CN": "三王来朝，与总督佩德罗·德卡斯特罗-菲格罗亚",
+                        "zh-TW": "三王來朝，與總督佩德羅·德卡斯特羅-菲格羅亞"
+                    }
+                },
+                {
+                    "id": "165148",
+                    "title": "The Marriage of the Virgin",
+                    "artist": "Nicolás Enríquez",
+                    "year": "1745",
+                    "image_url": "https://collections-images.lacma.org/images/165148/165148-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/165148",
+                    "width": 2604,
+                    "height": 3309,
+                    "title_translations": {
+                        "zh-CN": "圣母的婚礼",
+                        "zh-TW": "聖母的婚禮"
+                    }
+                },
+                {
+                    "id": "217448",
+                    "title": "The Visitation and the Birth of Saint John the Baptist",
+                    "artist": "Nicolás Enríquez",
+                    "year": "1746",
+                    "image_url": "https://collections-images.lacma.org/images/217448/217448-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/217448",
+                    "width": 2565,
+                    "height": 3327,
+                    "title_translations": {
+                        "zh-CN": "圣母往见与施洗约翰诞生",
+                        "zh-TW": "聖母往見與施洗約翰誕生"
+                    }
+                },
+                {
+                    "id": "140894",
+                    "title": "The Holy Family",
+                    "artist": "Nicolás Rodríguez Juárez",
+                    "year": "late 17th-early 18th century",
+                    "image_url": "https://collections-images.lacma.org/images/140894/140894-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/140894",
+                    "width": 3120,
+                    "height": 2430,
+                    "title_translations": {
+                        "zh-CN": "圣家族",
+                        "zh-TW": "聖家族"
+                    }
+                },
+                {
+                    "id": "156343",
+                    "title": "The Marriage of the Virgin",
+                    "artist": "Pedro Ramírez el Mozo",
+                    "year": "1668",
+                    "image_url": "https://collections-images.lacma.org/images/156343/156343-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/156343",
+                    "width": 2671,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "圣母的婚礼",
+                        "zh-TW": "聖母的婚禮"
+                    }
+                },
+                {
+                    "id": "272887",
+                    "title": "The Defense of the Eucharist and Charles II",
+                    "artist": "Unknown artist",
+                    "year": "c. 1675–1700",
+                    "image_url": "https://collections-images.lacma.org/images/272887/272887-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/272887",
+                    "width": 3291,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "捍卫圣体与卡洛斯二世",
+                        "zh-TW": "捍衛聖體與卡洛斯二世"
+                    }
+                },
+                {
+                    "id": "151426",
+                    "title": "Virgin of Bethlehem",
+                    "artist": "Unknown artist",
+                    "year": "c. 1700–1720",
+                    "image_url": "https://collections-images.lacma.org/images/151426/151426-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/151426",
+                    "width": 2498,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "伯利恒圣母",
+                        "zh-TW": "伯利恆聖母"
+                    }
+                },
+                {
+                    "id": "199042",
+                    "title": "Indian Woman in Special Attire",
+                    "artist": "Vicente Albán",
+                    "year": "c. 1783",
+                    "image_url": "https://collections-images.lacma.org/images/199042/199042-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/199042",
+                    "width": 4096,
+                    "height": 3076,
+                    "title_translations": {
+                        "zh-CN": "身着盛装的印第安女子",
+                        "zh-TW": "身著盛裝的印第安女子"
+                    }
+                }
+            ]
+        },
+        {
+            "key": "lacma_artistic_nudes",
+            "name": "Artistic Nudes",
+            "name_translations": {
+                "de": "Aktmalerei",
+                "es": "Desnudos artísticos",
+                "fr": "Nus artistiques",
+                "it": "Nudi artistici",
+                "ja": "芸術的な裸体画",
+                "pt": "Nus artísticos",
+                "ru": "Художественная обнажённая натура",
+                "uk": "Художня оголена натура",
+                "zh-CN": "艺术裸体",
+                "zh-TW": "藝術裸體"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "61645",
+                    "title": "Venus Disarming Cupid",
+                    "artist": "Alessandro Allori",
+                    "year": "c. 1570",
+                    "image_url": "https://collections-images.lacma.org/images/61645/61645-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/61645",
+                    "width": 4096,
+                    "height": 2552,
+                    "title_translations": {
+                        "zh-CN": "维纳斯解除丘比特的武装",
+                        "zh-TW": "維納斯解除丘比特的武裝"
+                    }
+                },
+                {
+                    "id": "213872",
+                    "title": "The Toilette of Venus",
+                    "artist": "Benedetto Gennari",
+                    "year": "c. 1674–1684",
+                    "image_url": "https://collections-images.lacma.org/images/213872/213872-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/213872",
+                    "width": 3264,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "维纳斯梳妆",
+                        "zh-TW": "維納斯梳妝"
+                    }
+                },
+                {
+                    "id": "103861",
+                    "title": "The Three Graces",
+                    "artist": "Carle Van Loo",
+                    "year": "c. 1763",
+                    "image_url": "https://collections-images.lacma.org/images/103861/103861-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/103861",
+                    "width": 3215,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "美惠三女神",
+                        "zh-TW": "美惠三女神"
+                    }
+                },
+                {
+                    "id": "18051",
+                    "title": "Flora",
+                    "artist": "Frans van Mieris the Younger",
+                    "year": "c. 1720",
+                    "image_url": "https://collections-images.lacma.org/images/18051/18051-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/18051",
+                    "width": 2170,
+                    "height": 2705,
+                    "title_translations": {
+                        "zh-CN": "花神芙罗拉",
+                        "zh-TW": "花神芙蘿拉"
+                    }
+                },
+                {
+                    "id": "12940",
+                    "title": "Les Confidences Pastorales",
+                    "artist": "François Boucher",
+                    "year": "c. 1745",
+                    "image_url": "https://collections-images.lacma.org/images/12940/12940-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/12940",
+                    "width": 4096,
+                    "height": 2901,
+                    "title_translations": {
+                        "zh-CN": "田园密语",
+                        "zh-TW": "田園密語"
+                    }
+                },
+                {
+                    "id": "98988",
+                    "title": "Diana and Callisto",
+                    "artist": "François Le Moyne",
+                    "year": "1725–1728",
+                    "image_url": "https://collections-images.lacma.org/images/98988/98988-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/98988",
+                    "width": 4096,
+                    "height": 3272,
+                    "title_translations": {
+                        "zh-CN": "狄安娜与卡利斯托",
+                        "zh-TW": "狄安娜與卡利斯托"
+                    }
+                },
+                {
+                    "id": "37163",
+                    "title": "Bacchus and Ariadne",
+                    "artist": "Guido Reni",
+                    "year": "c. 1619–1620",
+                    "image_url": "https://collections-images.lacma.org/images/37163/37163-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/37163",
+                    "width": 3630,
+                    "height": 4096,
+                    "title_translations": {
+                        "zh-CN": "巴克斯与阿里阿德涅",
+                        "zh-TW": "巴克斯與阿里阿德涅"
+                    }
+                },
+                {
+                    "id": "103853",
+                    "title": "The Reunion of Cupid and Psyche",
+                    "artist": "Jean Pierre Saint-Ours",
+                    "year": "1793",
+                    "image_url": "https://collections-images.lacma.org/images/103853/103853-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/103853",
+                    "width": 4096,
+                    "height": 3562,
+                    "title_translations": {
+                        "zh-CN": "丘比特与普赛克重逢",
+                        "zh-TW": "丘比特與普賽克重逢"
+                    }
+                },
+                {
+                    "id": "18241",
+                    "title": "Venus and a Sleeping Cupid",
+                    "artist": "Jean-Baptiste Mallet",
+                    "year": "c. 1810",
+                    "image_url": "https://collections-images.lacma.org/images/18241/18241-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/18241",
+                    "width": 2548,
+                    "height": 3146,
+                    "title_translations": {
+                        "zh-CN": "维纳斯与熟睡的丘比特",
+                        "zh-TW": "維納斯與熟睡的丘比特"
+                    }
+                },
+                {
+                    "id": "9270",
+                    "title": "Diana Resting",
+                    "artist": "Jean-François Millet",
+                    "year": "c. 1845",
+                    "image_url": "https://collections-images.lacma.org/images/9270/9270-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/9270",
+                    "width": 2507,
+                    "height": 3193,
+                    "title_translations": {
+                        "zh-CN": "休憩的狄安娜",
+                        "zh-TW": "休憩的狄安娜"
+                    }
+                },
+                {
+                    "id": "45679",
+                    "title": "A Dying Gladiator",
+                    "artist": "Jean-Simon Berthélemy",
+                    "year": "1773",
+                    "image_url": "https://collections-images.lacma.org/images/45679/45679-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/45679",
+                    "width": 4096,
+                    "height": 3074,
+                    "title_translations": {
+                        "zh-CN": "垂死的角斗士",
+                        "zh-TW": "垂死的角鬥士"
+                    }
+                },
+                {
+                    "id": "103877",
+                    "title": "Venus Emerging from the Sea",
+                    "artist": "Joseph Marie Vien",
+                    "year": "c. 1754–1755",
+                    "image_url": "https://collections-images.lacma.org/images/103877/103877-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/103877",
+                    "width": 4096,
+                    "height": 3186,
+                    "title_translations": {
+                        "zh-CN": "维纳斯从海中升起",
+                        "zh-TW": "維納斯從海中升起"
+                    }
+                },
+                {
+                    "id": "64580",
+                    "title": "The Crowning of Roxana",
+                    "artist": "Peter Paul Rubens",
+                    "year": "17th century",
+                    "image_url": "https://collections-images.lacma.org/images/64580/64580-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/64580",
+                    "width": 2573,
+                    "height": 3284,
+                    "title_translations": {
+                        "zh-CN": "为罗克珊娜加冕",
+                        "zh-TW": "為羅克珊娜加冕"
+                    }
+                },
+                {
+                    "id": "134153",
+                    "title": "Wrestlers",
+                    "artist": "Thomas Eakins",
+                    "year": "1899",
+                    "image_url": "https://collections-images.lacma.org/images/134153/134153-1-desktop.jpg",
+                    "view_url": "https://collections.lacma.org/object/134153",
+                    "width": 4096,
+                    "height": 3272,
+                    "title_translations": {
+                        "zh-CN": "摔跤手",
+                        "zh-TW": "摔跤手"
+                    }
+                }
+            ]
+        }
+    ]
+}

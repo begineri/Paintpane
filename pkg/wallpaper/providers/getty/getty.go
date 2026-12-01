@@ -65,8 +65,9 @@ func (p *Provider) GetAttributionType() provider.AttributionType {
 
 func (p *Provider) SupportsUserQueries() bool { return false }
 
+// ParseURL claims no address: Getty takes no user collections.
 func (p *Provider) ParseURL(url string) (string, error) {
-	return url, nil
+	return "", fmt.Errorf("user collections are not supported for Getty")
 }
 
 // GetAPIPacing implements the PacedProvider interface.

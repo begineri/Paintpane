@@ -14,10 +14,12 @@ import (
 )
 
 // The preview pages are built into the program, so their thumbnails are kept small: they are
-// only there to look at in a browser. At 560 px on the long side and JPEG quality 70 a thumbnail
-// is about 40 KB, a fifth of the 1000 px quality 90 ones the pages used to carry.
+// only there to look at in a browser. At 400 px on the long side and JPEG quality 70 a thumbnail
+// is about 25 KB. It was 560 px until v1.4 added six museums; the owner chose 400 px on 2026-12-01
+// (musewall-tools/thumb-compare), which halves the pages (58 to 32 MB) and takes the exe back to
+// about 69 MB.
 const (
-	ThumbnailMaxEdge = 560
+	ThumbnailMaxEdge = 400
 	ThumbnailQuality = 70
 )
 

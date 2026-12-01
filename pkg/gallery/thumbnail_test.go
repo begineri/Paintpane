@@ -80,7 +80,10 @@ func TestShrinkEmbeddedImages(t *testing.T) {
 // The pages built into the program carry small thumbnails (the evaluation of 2026-11-08 chose to
 // keep them built in and make them small, about 20 MB instead of 104 MB for seven museums). A page
 // regenerated with cmd/gallerygen uses EncodeThumbnail, so it passes too; an old page does not.
-// NGA, Yale and Paris Musées (P8) brought ten museums and about 32 MB.
+// NGA, Yale and Paris Musées (P8) brought ten museums and about 32 MB; the owner accepted about
+// 12 MB more for the three museums of v1.4 (docs/sources-expansion.md §8, Q9), and batch 3 (Norway,
+// LACMA, Munich; §9) brought three more, 58 MB in all. The owner then chose 400 px thumbnails
+// (2026-12-01): 16 museums in about 32 MB.
 func TestEmbeddedGalleriesAreSmall(t *testing.T) {
 	var total int64
 	images := 0
@@ -105,5 +108,5 @@ func TestEmbeddedGalleriesAreSmall(t *testing.T) {
 	})
 	require.NoError(t, err)
 	assert.Greater(t, images, 300, "the pages carry their thumbnails")
-	assert.Less(t, total, int64(36_000_000), "all pages together are about 32 MB")
+	assert.Less(t, total, int64(40_000_000), "all pages together are about 32 MB with 400 px thumbnails")
 }

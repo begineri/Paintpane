@@ -46,6 +46,20 @@
 
 國立故宮博物院，臺北，CC BY 4.0 @ www.npm.gov.tw
 
+### 2.7 日本国立博物馆（ColBase）
+
+来自国立文化财机构（东京、京都、奈良、九州国立博物馆）藏品检索系统 ColBase 的图片，按 ColBase 利用规约使用（与 CC BY 4.0 兼容）。Paintpane 会缩放图片并加上背景。ColBase 要求的出处写法：
+
+出典：ColBase（https://colbase.nich.go.jp/）
+
+### 2.8 挪威国家博物馆
+
+挪威国家博物馆（Nasjonalmuseet）的作品照片按 CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）授权使用。每件作品按博物馆的要求署名画家、标题、摄影师和“Nasjonalmuseet”；预览页在每件作品下显示署名。Paintpane 会缩放图片并加上背景。
+
+### 2.9 慕尼黑绘画陈列馆
+
+巴伐利亚国家绘画收藏馆（Bayerische Staatsgemäldesammlungen，慕尼黑）的作品照片按 CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）授权使用。每件作品按博物馆的引用建议署名“© Bayerische Staatsgemäldesammlungen”和所属分馆；预览页在每件作品下显示署名。Paintpane 内置预览页里的缩略图是这些照片缩小后的改编物，同样按 CC BY-SA 4.0 提供，不受 Paintpane 的 PolyForm 非商业许可证约束。博物馆并未认可 Paintpane。
+
 ## 3. 免责声明
 
 本软件按“现状”提供，不附带任何形式的保证。开发者不对因使用或无法使用本软件造成的任何损害负责。

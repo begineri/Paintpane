@@ -276,6 +276,9 @@ func newTrayPopup(sa *SpiceApp) trayPopup {
 // makeTrayPopup is newTrayPopup; tests make a headless menu instead.
 var makeTrayPopup = newTrayPopup
 
+// setSystrayTooltip sets the tray icon's tooltip (refreshTrayTooltip); tests record it instead.
+var setSystrayTooltip = systray.SetTooltip
+
 // installTrayPopup takes over clicks on the tray icon: both buttons open the
 // app-drawn menu instead of the native one.
 func (sa *SpiceApp) installTrayPopup() {

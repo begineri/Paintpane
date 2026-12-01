@@ -87,6 +87,12 @@ type window struct {
 	centered   bool
 	visible    bool
 
+	// PAINTPANE: CenterOnMonitorAt: centre on the monitor holding this desktop point (pixels)
+	// instead of the one under the window's own position.
+	centerOnSet bool
+	centerOnX   int
+	centerOnY   int
+
 	mousePos             fyne.Position
 	mouseDragged         fyne.Draggable
 	mouseDraggedObjStart fyne.Position
@@ -154,6 +160,41 @@ func (w *window) SetOnDropped(dropped func(pos fyne.Position, items []fyne.URI))
 	})
 }
 
+// CenterOnMonitorAt is CenterOnScreen on the monitor that holds the desktop point (x, y), in
+// pixels: the window is centred in that monitor's work area (without the taskbar) and kept inside
+// it. Without a monitor at that point it is CenterOnScreen.
+//
+// PAINTPANE: added for Paintpane's Tune Image, which opens on the display it adjusts (U2,
+// docs/ui_refresh.md v52). Fyne 2.8 has RequestPosition for this; 2.7.4 has nothing.
+func (w *window) CenterOnMonitorAt(x, y int) {
+	if build.IsWayland {
+		return
+	}
+
+	w.centered = true
+	w.centerOnSet, w.centerOnX, w.centerOnY = true, x, y
+
+	w.runOnMainWhenCreated(w.doCenterOnScreen)
+}
+
+// centerInArea returns the top-left corner that centres a size×size view in the area, kept inside
+// it; a view larger than the area starts at its top-left corner.
+//
+// PAINTPANE: used by CenterOnMonitorAt.
+func centerInArea(ax, ay, aw, ah, vw, vh int) (int, int) {
+	place := func(a, al, v int) int {
+		p := a + (al-v)/2
+		if p+v > a+al {
+			p = a + al - v
+		}
+		if p < a {
+			p = a
+		}
+		return p
+	}
+	return place(ax, aw, vw), place(ay, ah, vh)
+}
+
 func (w *window) doCenterOnScreen() {
 	viewWidth, viewHeight := w.screenSize(w.canvas.size)
 	if w.width > viewWidth { // in case our window has not called back to canvas size yet
@@ -161,6 +202,24 @@ func (w *window) doCenterOnScreen() {
 	}
 	if w.height > viewHeight {
 		viewHeight = w.height
+	}
+
+	// PAINTPANE: CenterOnMonitorAt names the monitor; centre in its work area.
+	if w.centerOnSet {
+		for _, monitor := range glfw.GetMonitors() {
+			mx, my := monitor.GetPos()
+			mode := monitor.GetVideoMode()
+			if w.centerOnX < mx || w.centerOnY < my || w.centerOnX >= mx+mode.Width || w.centerOnY >= my+mode.Height {
+				continue
+			}
+			ax, ay, aw, ah := monitor.GetWorkarea()
+			if aw <= 0 || ah <= 0 {
+				ax, ay, aw, ah = mx, my, mode.Width, mode.Height
+			}
+			newX, newY := centerInArea(ax, ay, aw, ah, viewWidth, viewHeight)
+			w.viewport.SetPos(newX, newY)
+			return
+		}
 	}
 
 	// get window dimensions in pixels

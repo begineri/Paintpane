@@ -1,0 +1,3263 @@
+{
+    "version": "v1.0.0",
+    "description": "National Museums of Japan (ColBase): Curated Collections (ColBase terms, credit required)",
+    "collections": [
+        {
+            "key": "colbase_highlights",
+            "name": "⭐ National Treasures and Masterpieces",
+            "name_translations": {
+                "de": "⭐ Nationalschätze und Meisterwerke",
+                "es": "⭐ Tesoros nacionales y obras maestras",
+                "fr": "⭐ Trésors nationaux et chefs-d'œuvre",
+                "it": "⭐ Tesori nazionali e capolavori",
+                "ja": "⭐ 国宝と名品",
+                "pt": "⭐ Tesouros nacionais e obras-primas",
+                "ru": "⭐ Национальные сокровища и шедевры",
+                "uk": "⭐ Національні скарби та шедеври",
+                "zh-CN": "⭐ 国宝与名品",
+                "zh-TW": "⭐ 國寶與名品"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "cobas-47470",
+                    "accession_id": "tnm/A-10471",
+                    "title": "Pine Forest",
+                    "artist": "Hasegawa Tōhaku",
+                    "year": "Azuchi-Momoyama period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10471/image/A-10471_A-10471-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10471",
+                    "width": 2968,
+                    "height": 1390,
+                    "title_translations": {
+                        "zh-CN": "松林图屏风",
+                        "zh-TW": "松林圖屏風",
+                        "ja": "松林図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "长谷川等伯",
+                        "zh-TW": "長谷川等伯",
+                        "ja": "長谷川等伯"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-49296",
+                    "accession_id": "tnm/A-10569-685",
+                    "title": "Thirty-Six Views of Mount Fuji: The Great Wave off Kanagawa",
+                    "artist": "Katsushika Hokusai",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-685/image/A-10569-685_E0128767.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-685",
+                    "width": 3000,
+                    "height": 1979,
+                    "title_translations": {
+                        "zh-CN": "富岳三十六景：神奈川冲浪里",
+                        "zh-TW": "富嶽三十六景：神奈川沖浪裏",
+                        "ja": "冨嶽三十六景・神奈川沖浪裏"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-5335",
+                    "accession_id": "kyohaku/A甲228",
+                    "title": "View of Amanohashidate",
+                    "artist": "Sesshū Tōyō",
+                    "year": "Muromachi period, 15th–16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2228/image/287152_difile4-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2228",
+                    "width": 3000,
+                    "height": 1871,
+                    "title_translations": {
+                        "zh-CN": "天桥立图",
+                        "zh-TW": "天橋立圖",
+                        "ja": "天橋立図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "雪舟等杨",
+                        "zh-TW": "雪舟等楊",
+                        "ja": "雪舟等楊"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-166393",
+                    "accession_id": "tnm/A-11189-1",
+                    "title": "Wind God and Thunder God",
+                    "artist": "Ogata Kōrin",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11189-1/image/A-11189-1_C0020149.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11189-1",
+                    "width": 3000,
+                    "height": 2718,
+                    "title_translations": {
+                        "zh-CN": "风神雷神图屏风",
+                        "zh-TW": "風神雷神圖屏風",
+                        "ja": "風神雷神図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "尾形光琳",
+                        "zh-TW": "尾形光琳",
+                        "ja": "尾形光琳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-142070",
+                    "accession_id": "tnm/TA-343",
+                    "title": "The Eccentrics Hanshan and Shide",
+                    "artist": "Yintuoluo",
+                    "year": "Yuan dynasty, 14th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/TA-343/image/TA-343_E0008318.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/TA-343",
+                    "width": 3000,
+                    "height": 2129,
+                    "title_translations": {
+                        "zh-CN": "寒山拾得图（禅机图断简）",
+                        "zh-TW": "寒山拾得圖（禪機圖斷簡）",
+                        "ja": "寒山拾得図(禅機図断簡)"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "因陀罗",
+                        "zh-TW": "因陀羅",
+                        "ja": "因陀羅"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47674",
+                    "accession_id": "tnm/A-11176",
+                    "title": "Thirty-Six Views of Mount Fuji: Fine Wind, Clear Morning",
+                    "artist": "Katsushika Hokusai",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11176/image/A-11176_E0134613.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11176",
+                    "width": 3000,
+                    "height": 1996,
+                    "title_translations": {
+                        "zh-CN": "富岳三十六景：凯风快晴",
+                        "zh-TW": "富嶽三十六景：凱風快晴",
+                        "ja": "冨嶽三十六景"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-38585",
+                    "accession_id": "tnm/A-1069",
+                    "title": "Cypress Trees",
+                    "artist": "Kanō Eitoku",
+                    "year": "Azuchi-Momoyama period, 1590",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-1069/image/A-1069_E0046400.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-1069",
+                    "width": 3000,
+                    "height": 2220,
+                    "title_translations": {
+                        "zh-CN": "桧图屏风",
+                        "zh-TW": "檜圖屏風",
+                        "ja": "檜図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野永德",
+                        "zh-TW": "狩野永德",
+                        "ja": "狩野永徳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-5593",
+                    "accession_id": "kyohaku/A甲373",
+                    "title": "Shaka Rising from the Golden Coffin",
+                    "artist": "Unidentified artist",
+                    "year": "Late Heian period, 11th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2373/image/11245_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2373",
+                    "width": 3000,
+                    "height": 2086,
+                    "title_translations": {
+                        "zh-CN": "释迦金棺出现图",
+                        "zh-TW": "釋迦金棺出現圖",
+                        "ja": "釈迦金棺出現図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47455",
+                    "accession_id": "tnm/A-10430",
+                    "title": "Landscapes with Pavilions",
+                    "artist": "Ike no Taiga",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10430/image/A-10430_A-10430-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10430",
+                    "width": 2939,
+                    "height": 1326,
+                    "title_translations": {
+                        "zh-CN": "楼阁山水图屏风",
+                        "zh-TW": "樓閣山水圖屏風",
+                        "ja": "楼閣山水図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "池大雅",
+                        "zh-TW": "池大雅",
+                        "ja": "池大雅"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-142216",
+                    "accession_id": "tnm/TA-489",
+                    "title": "Bamboo Grove and Wild Geese",
+                    "artist": "Unidentified artist",
+                    "year": "Northern Song–Southern Song Dynasty, 12th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/TA-489/image/TA-489_TA-489e.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/TA-489",
+                    "width": 3000,
+                    "height": 2494,
+                    "title_translations": {
+                        "zh-CN": "竹塘宿雁图",
+                        "zh-TW": "竹塘宿雁圖",
+                        "ja": "竹塘宿雁図軸"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47469",
+                    "accession_id": "tnm/A-10470",
+                    "title": "Viewing Maple Leaves",
+                    "artist": "Kanō Hideyori",
+                    "year": "Muromachi - Azuchi-Momoyama period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10470/image/A-10470_A-10470-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10470",
+                    "width": 2847,
+                    "height": 1172,
+                    "title_translations": {
+                        "zh-CN": "观枫图屏风",
+                        "zh-TW": "觀楓圖屏風",
+                        "ja": "観楓図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野秀赖",
+                        "zh-TW": "狩野秀賴",
+                        "ja": "狩野秀頼"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-37787",
+                    "accession_id": "tnm/A-220",
+                    "title": "Tiger",
+                    "artist": "Maruyama Ōkyo",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-220/image/A-220_C0042264.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-220",
+                    "width": 1413,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "虎图",
+                        "zh-TW": "虎圖",
+                        "ja": "虎図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "圆山应举",
+                        "zh-TW": "圓山應舉",
+                        "ja": "円山応挙"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-5785",
+                    "accession_id": "kyohaku/A甲283-10",
+                    "title": "The Twelve Devas: Bishamonten (Vaiśravaṇa)",
+                    "artist": "Unidentified artist",
+                    "year": "Late Heian period, 12th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2283-10/image/1167_difile3-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2283-10",
+                    "width": 2657,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "十二天像：毗沙门天",
+                        "zh-TW": "十二天像：毘沙門天",
+                        "ja": "十二天像 毘沙門天"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47666",
+                    "accession_id": "tnm/A-11168",
+                    "title": "Scenes in and around Kyoto (Funaki Version)",
+                    "artist": "Iwasa Matabei",
+                    "year": "Edo period, 17th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11168/image/A-11168_A-11168-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11168",
+                    "width": 2948,
+                    "height": 1359,
+                    "title_translations": {
+                        "zh-CN": "洛中洛外图屏风（舟木本）",
+                        "zh-TW": "洛中洛外圖屏風（舟木本）",
+                        "ja": "洛中洛外図屏風（舟木本）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "岩佐又兵卫",
+                        "zh-TW": "岩佐又兵衛",
+                        "ja": "岩佐又兵衛"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51298",
+                    "accession_id": "tnm/A-10569-2728",
+                    "title": "Thirty-Six Views of Mount Fuji: Katakura Tea Fields in Suruga",
+                    "artist": "Katsushika Hokusai",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2728/image/A-10569-2728_E0173303.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2728",
+                    "width": 3000,
+                    "height": 2000,
+                    "title_translations": {
+                        "zh-CN": "富岳三十六景：骏州片仓茶园之富士",
+                        "zh-TW": "富嶽三十六景：駿州片倉茶園之富士",
+                        "ja": "冨嶽三十六景・駿州片倉茶園ノ不二"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-142083",
+                    "accession_id": "tnm/TA-356",
+                    "title": "Scholar Viewing the Misty Valley",
+                    "artist": "Attributed to Sun Junze",
+                    "year": "Yuan dynasty, 14th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/TA-356/image/TA-356_TA-356-02e.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/TA-356",
+                    "width": 2391,
+                    "height": 2961,
+                    "title_translations": {
+                        "zh-CN": "高士观眺图",
+                        "zh-TW": "高士觀眺圖",
+                        "ja": "高士観眺図軸"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传孙君泽",
+                        "zh-TW": "傳孫君澤",
+                        "ja": "伝孫君沢"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48174",
+                    "accession_id": "tnm/A-11878",
+                    "title": "Cooling Off",
+                    "artist": "Kusumi Morikage",
+                    "year": "Edo period, 17th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11878/image/A-11878_A-11878-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11878",
+                    "width": 2661,
+                    "height": 2398,
+                    "title_translations": {
+                        "zh-CN": "纳凉图屏风",
+                        "zh-TW": "納涼圖屏風",
+                        "ja": "納涼図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "久隅守景",
+                        "zh-TW": "久隅守景",
+                        "ja": "久隅守景"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-5793",
+                    "accession_id": "kyohaku/A甲283-1",
+                    "title": "The Twelve Devas: Gatten (Candra)",
+                    "artist": "Unidentified artist",
+                    "year": "Late Heian period, 12th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2283-1/image/1123_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2283-1",
+                    "width": 2636,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "十二天像：月天",
+                        "zh-TW": "十二天像：月天",
+                        "ja": "十二天像 月天"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51489",
+                    "accession_id": "tnm/A-10569-2949",
+                    "title": "Fifty-Three Stations of the Tōkaidō: Sudden Shower at Shōno",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2949/image/A-10569-2949_E0076704.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2949",
+                    "width": 3000,
+                    "height": 2110,
+                    "title_translations": {
+                        "zh-CN": "东海道五十三次：庄野 白雨",
+                        "zh-TW": "東海道五十三次：庄野 白雨",
+                        "ja": "東海道五拾三次之内・庄野 白雨"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-38581",
+                    "accession_id": "tnm/A-1065",
+                    "title": "Landscapes with the Sun and the Moon",
+                    "artist": "Unidentified artist",
+                    "year": "Muromachi period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-1065/image/A-1065_A-1065-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-1065",
+                    "width": 3000,
+                    "height": 1471,
+                    "title_translations": {
+                        "zh-CN": "日月山水图屏风",
+                        "zh-TW": "日月山水圖屏風",
+                        "ja": "日月山水図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-5694",
+                    "accession_id": "kyohaku/A甲227",
+                    "title": "Landscape Screen",
+                    "artist": "Unidentified artist",
+                    "year": "Late Heian period, 11th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2227/image/207005_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2227",
+                    "width": 3000,
+                    "height": 1570,
+                    "title_translations": {
+                        "zh-CN": "山水屏风",
+                        "zh-TW": "山水屏風",
+                        "ja": "山水屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-37896",
+                    "accession_id": "tnm/A-345",
+                    "title": "The Tales of Ise: Yatsuhashi",
+                    "artist": "Ogata Kōrin",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-345/image/A-345_E0091372.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-345",
+                    "width": 1346,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "伊势物语八桥图",
+                        "zh-TW": "伊勢物語八橋圖",
+                        "ja": "伊勢物語八橋図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "尾形光琳",
+                        "zh-TW": "尾形光琳",
+                        "ja": "尾形光琳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-5795",
+                    "accession_id": "kyohaku/A甲283-2",
+                    "title": "The Twelve Devas: Nitten (Sūrya)",
+                    "artist": "Unidentified artist",
+                    "year": "Late Heian period, 12th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2283-2/image/1136_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2283-2",
+                    "width": 2641,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "十二天像：日天",
+                        "zh-TW": "十二天像：日天",
+                        "ja": "十二天像 日天"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51529",
+                    "accession_id": "tnm/A-10569-2995",
+                    "title": "Snow, Moon and Flowers in Edo: The Sumida Riverbank in Snow",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2995/image/A-10569-2995_E0179680.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2995",
+                    "width": 3000,
+                    "height": 2255,
+                    "title_translations": {
+                        "zh-CN": "江户名所雪月花：隅田川堤眺雪",
+                        "zh-TW": "江戶名所雪月花：隅田川堤眺雪",
+                        "ja": "江戸名所雪月花の内・隅田川堤雪の眺望"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-5798",
+                    "accession_id": "kyohaku/A甲283-9",
+                    "title": "The Twelve Devas: Ishanaten (Īśāna)",
+                    "artist": "Unidentified artist",
+                    "year": "Late Heian period, 12th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2283-9/image/14427_difile3-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2283-9",
+                    "width": 2639,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "十二天像：伊舍那天",
+                        "zh-TW": "十二天像：伊舍那天",
+                        "ja": "十二天像 伊舎那天"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                }
+            ]
+        },
+        {
+            "key": "colbase_chinese",
+            "name": "Chinese Painting",
+            "name_translations": {
+                "de": "Chinesische Malerei",
+                "es": "Pintura china",
+                "fr": "Peinture chinoise",
+                "it": "Pittura cinese",
+                "ja": "中国絵画",
+                "pt": "Pintura chinesa",
+                "ru": "Китайская живопись",
+                "uk": "Китайський живопис",
+                "zh-CN": "中国绘画",
+                "zh-TW": "中國繪畫"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "cobas-5677",
+                    "accession_id": "kyohaku/A甲254",
+                    "title": "Woodcutter Returning through Winter Woods",
+                    "artist": "Unidentified artist",
+                    "year": "Yuan dynasty, 14th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2254/image/1577_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2254",
+                    "width": 1595,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "寒林归樵图",
+                        "zh-TW": "寒林歸樵圖",
+                        "ja": "寒林帰樵図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-11942",
+                    "accession_id": "kyuhaku/A31",
+                    "title": "Budai",
+                    "artist": "Attributed to Muqi",
+                    "year": "Southern Song to Yuan dynasty (China) 13th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyuhaku/A31/image/12306.LL.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/A31",
+                    "width": 1294,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "布袋图",
+                        "zh-TW": "布袋圖",
+                        "ja": "布袋図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传牧谿",
+                        "zh-TW": "傳牧谿",
+                        "ja": "伝牧谿"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-141874",
+                    "accession_id": "tnm/TA-146",
+                    "title": "Arhat",
+                    "artist": "Cai Shan",
+                    "year": "Yuan dynasty, 14th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/TA-146/image/TA-146_TA-146-02e.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/TA-146",
+                    "width": 1401,
+                    "height": 2936,
+                    "title_translations": {
+                        "zh-CN": "罗汉图",
+                        "zh-TW": "羅漢圖",
+                        "ja": "羅漢図軸"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "蔡山",
+                        "zh-TW": "蔡山",
+                        "ja": "蔡山"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-172255",
+                    "accession_id": "tnm/TA-153-1",
+                    "title": "Four Landscapes: Wind in the Pines of Ten Thousand Valleys",
+                    "artist": "Wen Boren",
+                    "year": "Ming dynasty, dated 1551",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/TA-153-1/image/TA-153-1_TA-153-1.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/TA-153-1",
+                    "width": 1166,
+                    "height": 2965,
+                    "title_translations": {
+                        "zh-CN": "万壑松风图（四万山水之一）",
+                        "zh-TW": "萬壑松風圖（四萬山水之一）",
+                        "ja": "四万山水図軸（万壑松風図）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "文伯仁",
+                        "zh-TW": "文伯仁",
+                        "ja": "文伯仁"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-172265",
+                    "accession_id": "tnm/TA-153-2",
+                    "title": "Four Landscapes: Misty Rain over Ten Thousand Bamboos",
+                    "artist": "Wen Boren",
+                    "year": "Ming dynasty, dated 1551",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/TA-153-2/image/TA-153-2_TA-153-2.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/TA-153-2",
+                    "width": 1161,
+                    "height": 2954,
+                    "title_translations": {
+                        "zh-CN": "万竿烟雨图（四万山水之一）",
+                        "zh-TW": "萬竿煙雨圖（四萬山水之一）",
+                        "ja": "四万山水図軸（万竿烟雨図）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "文伯仁",
+                        "zh-TW": "文伯仁",
+                        "ja": "文伯仁"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-172267",
+                    "accession_id": "tnm/TA-153-3",
+                    "title": "Four Landscapes: Clear Waves over Ten Thousand Acres",
+                    "artist": "Wen Boren",
+                    "year": "Ming dynasty, dated 1551",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/TA-153-3/image/TA-153-3_TA-153-3.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/TA-153-3",
+                    "width": 1153,
+                    "height": 2957,
+                    "title_translations": {
+                        "zh-CN": "万顷晴波图（四万山水之一）",
+                        "zh-TW": "萬頃晴波圖（四萬山水之一）",
+                        "ja": "四万山水図軸（万頃晴波図）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "文伯仁",
+                        "zh-TW": "文伯仁",
+                        "ja": "文伯仁"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-172268",
+                    "accession_id": "tnm/TA-153-4",
+                    "title": "Four Landscapes: Flying Snow over Ten Thousand Peaks",
+                    "artist": "Wen Boren",
+                    "year": "Ming dynasty, dated 1551",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/TA-153-4/image/TA-153-4_TA-153-4.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/TA-153-4",
+                    "width": 1164,
+                    "height": 2949,
+                    "title_translations": {
+                        "zh-CN": "万山飞雪图（四万山水之一）",
+                        "zh-TW": "萬山飛雪圖（四萬山水之一）",
+                        "ja": "四万山水図軸（万山飛雪図）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "文伯仁",
+                        "zh-TW": "文伯仁",
+                        "ja": "文伯仁"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-178816",
+                    "accession_id": "tnm/TA-149-1",
+                    "title": "Figures under a Tree",
+                    "artist": "Unidentified artist",
+                    "year": "Tang dynasty, 716",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/TA-149-1/image/TA-149-1_C0006275.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/TA-149-1",
+                    "width": 1510,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "树下人物图",
+                        "zh-TW": "樹下人物圖",
+                        "ja": "樹下人物図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-142088",
+                    "accession_id": "tnm/TA-361",
+                    "title": "Landscape",
+                    "artist": "Gong Xian",
+                    "year": "Qing dynasty, 1673",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/TA-361/image/TA-361_E0041410.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/TA-361",
+                    "width": 1329,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "山水图",
+                        "zh-TW": "山水圖",
+                        "ja": "山水図軸"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "龚贤",
+                        "zh-TW": "龔賢",
+                        "ja": "龔賢"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-4160",
+                    "accession_id": "kyohaku/A甲1133",
+                    "title": "Landscape",
+                    "artist": "Su Liupeng",
+                    "year": "Qing dynasty, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B21133/image/104204_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21133",
+                    "width": 1538,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "山水图",
+                        "zh-TW": "山水圖",
+                        "ja": "山水図（絹本山水）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "苏六朋",
+                        "zh-TW": "蘇六朋",
+                        "ja": "蘇六朋"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-4505",
+                    "accession_id": "kyohaku/A甲1515",
+                    "title": "Birds, Flowers and Landscape",
+                    "artist": "Chen Zhen",
+                    "year": "Ming dynasty, 17th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B21515/image/139195_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21515",
+                    "width": 1537,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "鸟花山水图",
+                        "zh-TW": "鳥花山水圖",
+                        "ja": "鳥花山水図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "陈箴",
+                        "zh-TW": "陳箴",
+                        "ja": "陳箴"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-4547",
+                    "accession_id": "kyohaku/A甲952",
+                    "title": "Flowers",
+                    "artist": "Xugu",
+                    "year": "Late 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2952/image/454650_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2952",
+                    "width": 1375,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "花卉",
+                        "zh-TW": "花卉",
+                        "ja": "花卉真跡"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "虚谷",
+                        "zh-TW": "虛谷",
+                        "ja": "虚谷"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-4549",
+                    "accession_id": "kyohaku/A甲1068",
+                    "title": "A Galloping Horse",
+                    "artist": "Xu Beihong",
+                    "year": "20th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B21068/image/78547_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21068",
+                    "width": 2018,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "快马一朝鸣图",
+                        "zh-TW": "快馬一朝鳴圖",
+                        "ja": "快馬一朝鳴図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "徐悲鸿",
+                        "zh-TW": "徐悲鴻",
+                        "ja": "徐悲鴻"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-4551",
+                    "accession_id": "kyohaku/A甲1070",
+                    "title": "Pine and Crane",
+                    "artist": "Xu Beihong",
+                    "year": "20th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B21070/image/78558_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21070",
+                    "width": 1447,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "松鹤图",
+                        "zh-TW": "松鶴圖",
+                        "ja": "松鶴図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "徐悲鸿",
+                        "zh-TW": "徐悲鴻",
+                        "ja": "徐悲鴻"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                }
+            ]
+        },
+        {
+            "key": "colbase_ink",
+            "name": "Japanese Ink Painting",
+            "name_translations": {
+                "de": "Japanische Tuschmalerei",
+                "es": "Pintura japonesa a tinta",
+                "fr": "Peinture japonaise à l'encre",
+                "it": "Pittura giapponese a inchiostro",
+                "ja": "水墨画",
+                "pt": "Pintura japonesa a tinta",
+                "ru": "Японская живопись тушью",
+                "uk": "Японський живопис тушшю",
+                "zh-CN": "日本水墨画",
+                "zh-TW": "日本水墨畫"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "cobas-11946",
+                    "accession_id": "kyuhaku/A35",
+                    "title": "Zhou Maoshu Admiring Lotuses",
+                    "artist": "Kanō Masanobu",
+                    "year": "Muromachi period 15th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyuhaku/A35/image/98885.LL.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/A35",
+                    "width": 1185,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "周茂叔爱莲图",
+                        "zh-TW": "周茂叔愛蓮圖",
+                        "ja": "周茂叔愛蓮図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野正信",
+                        "zh-TW": "狩野正信",
+                        "ja": "狩野正信"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48240",
+                    "accession_id": "tnm/A-11962",
+                    "title": "Shoulao under a Plum Tree",
+                    "artist": "Sesshū Tōyō",
+                    "year": "Muromachi period, 15th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11962/image/A-11962_E0030106.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11962",
+                    "width": 1485,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "梅下寿老图",
+                        "zh-TW": "梅下壽老圖",
+                        "ja": "梅下寿老図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "雪舟等杨",
+                        "zh-TW": "雪舟等楊",
+                        "ja": "雪舟等楊"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47355",
+                    "accession_id": "tnm/A-10136",
+                    "title": "Landscape",
+                    "artist": "Gakuō Zōkyū",
+                    "year": "Muromachi period, 15th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10136/image/A-10136_A-10136-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10136",
+                    "width": 1368,
+                    "height": 2882,
+                    "title_translations": {
+                        "zh-CN": "山水图",
+                        "zh-TW": "山水圖",
+                        "ja": "山水図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "岳翁藏丘",
+                        "zh-TW": "岳翁藏丘",
+                        "ja": "岳翁蔵丘"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47556",
+                    "accession_id": "tnm/A-10573",
+                    "title": "Landscape",
+                    "artist": "Gakuō Zōkyū",
+                    "year": "Muromachi period, 15th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10573/image/A-10573_A-10573-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10573",
+                    "width": 1127,
+                    "height": 2925,
+                    "title_translations": {
+                        "zh-CN": "山水图",
+                        "zh-TW": "山水圖",
+                        "ja": "山水図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "岳翁藏丘",
+                        "zh-TW": "岳翁藏丘",
+                        "ja": "岳翁蔵丘"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47356",
+                    "accession_id": "tnm/A-10137",
+                    "title": "The Zen Monk Ikkyū",
+                    "artist": "Unidentified artist",
+                    "year": "Muromachi period, 15th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10137/image/A-10137_E0016056.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10137",
+                    "width": 1787,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "一休和尚像",
+                        "zh-TW": "一休和尚像",
+                        "ja": "一休和尚像"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47490",
+                    "accession_id": "tnm/A-10496",
+                    "title": "The Eccentrics Hanshan and Shide",
+                    "artist": "Attributed to Shūbun",
+                    "year": "Muromachi period, 15th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10496/image/A-10496_A-10496-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10496",
+                    "width": 1117,
+                    "height": 2978,
+                    "title_translations": {
+                        "zh-CN": "寒山拾得图",
+                        "zh-TW": "寒山拾得圖",
+                        "ja": "寒山拾得図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传周文",
+                        "zh-TW": "傳周文",
+                        "ja": "伝周文"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47585",
+                    "accession_id": "tnm/A-10931",
+                    "title": "Xianzi, the Clam Monk",
+                    "artist": "Kaō",
+                    "year": "Nanbokuchō period, 14th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10931/image/A-10931_E0014579.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10931",
+                    "width": 1197,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "蚬子和尚图",
+                        "zh-TW": "蜆子和尚圖",
+                        "ja": "蜆子和尚図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "可翁",
+                        "zh-TW": "可翁",
+                        "ja": "可翁"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47609",
+                    "accession_id": "tnm/A-11099",
+                    "title": "Landscapes of the Four Seasons",
+                    "artist": "Attributed to Shūbun",
+                    "year": "Muromachi period, 15th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11099/image/A-11099_A-11099-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11099",
+                    "width": 3000,
+                    "height": 1418,
+                    "title_translations": {
+                        "zh-CN": "四季山水图屏风",
+                        "zh-TW": "四季山水圖屏風",
+                        "ja": "四季山水図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传周文",
+                        "zh-TW": "傳周文",
+                        "ja": "伝周文"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48243",
+                    "accession_id": "tnm/A-11965",
+                    "title": "Gathering Medicinal Plants on Mount Shang",
+                    "artist": "Unidentified artist",
+                    "year": "Muromachi period, 15th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11965/image/A-11965_A-11965-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11965",
+                    "width": 1249,
+                    "height": 2909,
+                    "title_translations": {
+                        "zh-CN": "商山采芝图",
+                        "zh-TW": "商山採芝圖",
+                        "ja": "商山採芝図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48246",
+                    "accession_id": "tnm/A-11968",
+                    "title": "Landscapes of the Four Seasons",
+                    "artist": "Yōgetsu",
+                    "year": "Muromachi period, 15th–16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11968/image/A-11968_A-11968-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11968",
+                    "width": 3000,
+                    "height": 1370,
+                    "title_translations": {
+                        "zh-CN": "四季山水图屏风",
+                        "zh-TW": "四季山水圖屏風",
+                        "ja": "四季山水図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "杨月",
+                        "zh-TW": "楊月",
+                        "ja": "楊月"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48248",
+                    "accession_id": "tnm/A-11970",
+                    "title": "Landscapes of the Four Seasons",
+                    "artist": "Attributed to Shūbun",
+                    "year": "Muromachi period, 15th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11970/image/A-11970_A-11970-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11970",
+                    "width": 2979,
+                    "height": 1337,
+                    "title_translations": {
+                        "zh-CN": "四季山水图屏风",
+                        "zh-TW": "四季山水圖屏風",
+                        "ja": "四季山水図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传周文",
+                        "zh-TW": "傳周文",
+                        "ja": "伝周文"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48607",
+                    "accession_id": "tnm/A-12335",
+                    "title": "Birds and Flowers of the Four Seasons",
+                    "artist": "Attributed to Sesshū Tōyō",
+                    "year": "Muromachi period, 15th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12335/image/A-12335_A-12335-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12335",
+                    "width": 3000,
+                    "height": 1383,
+                    "title_translations": {
+                        "zh-CN": "四季花鸟图屏风",
+                        "zh-TW": "四季花鳥圖屏風",
+                        "ja": "四季花鳥図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传雪舟等杨",
+                        "zh-TW": "傳雪舟等楊",
+                        "ja": "伝雪舟等楊"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-166352",
+                    "accession_id": "tnm/A-288-2",
+                    "title": "Zen Patriarchs: Xiangyan Hearing a Pebble Strike Bamboo",
+                    "artist": "Kanō Motonobu",
+                    "year": "Muromachi period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-288-2/image/A-288-2_A-288-2-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-288-2",
+                    "width": 2202,
+                    "height": 2822,
+                    "title_translations": {
+                        "zh-CN": "禅宗祖师图（香严击竹）",
+                        "zh-TW": "禪宗祖師圖（香嚴擊竹）",
+                        "ja": "禅宗祖師図（香厳撃竹）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野元信",
+                        "zh-TW": "狩野元信",
+                        "ja": "狩野元信"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-168430",
+                    "accession_id": "tnm/A-289-3",
+                    "title": "Zen Patriarchs: Shigong Drawing His Bow, Sanping Baring His Chest",
+                    "artist": "Attributed to Kanō Motonobu",
+                    "year": "Muromachi period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-289-3/image/A-289-3_A-289-3-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-289-3",
+                    "width": 1524,
+                    "height": 2908,
+                    "title_translations": {
+                        "zh-CN": "禅宗祖师图（石巩张弓、三平开胸）",
+                        "zh-TW": "禪宗祖師圖（石鞏張弓、三平開胸）",
+                        "ja": "禅宗祖師図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传狩野元信",
+                        "zh-TW": "傳狩野元信",
+                        "ja": "伝狩野元信"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-168458",
+                    "accession_id": "tnm/A-289-1",
+                    "title": "Zen Patriarchs: Lingyun Viewing Peach Blossoms",
+                    "artist": "Attributed to Kanō Motonobu",
+                    "year": "Muromachi period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-289-1/image/A-289-1_A-289-1-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-289-1",
+                    "width": 1526,
+                    "height": 2916,
+                    "title_translations": {
+                        "zh-CN": "禅宗祖师图（灵云观桃）",
+                        "zh-TW": "禪宗祖師圖（靈雲觀桃）",
+                        "ja": "禅宗祖師図（霊雲観桃）"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传狩野元信",
+                        "zh-TW": "傳狩野元信",
+                        "ja": "伝狩野元信"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-166979",
+                    "accession_id": "tnm/A-12477",
+                    "title": "Landscape with Figures",
+                    "artist": "Attributed to Kenkō Shōkei",
+                    "year": "Muromachi period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12477/image/A-12477_E0113041.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12477",
+                    "width": 3000,
+                    "height": 2141,
+                    "title_translations": {
+                        "zh-CN": "山水人物图屏风",
+                        "zh-TW": "山水人物圖屏風",
+                        "ja": "山水人物図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传贤江祥启",
+                        "zh-TW": "傳賢江祥啓",
+                        "ja": "伝賢江祥啓"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-4596",
+                    "accession_id": "kyohaku/A甲794",
+                    "title": "Budai",
+                    "artist": "Doki Tōbun",
+                    "year": "Muromachi period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2794/image/10893_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2794",
+                    "width": 1859,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "布袋图",
+                        "zh-TW": "布袋圖",
+                        "ja": "布袋図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "土岐洞文",
+                        "zh-TW": "土岐洞文",
+                        "ja": "土岐洞文"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-4622",
+                    "accession_id": "kyohaku/A甲760",
+                    "title": "Budai",
+                    "artist": "Kanō Yukinobu (Mōin)",
+                    "year": "Muromachi period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2760/image/211676_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2760",
+                    "width": 1424,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "布袋图",
+                        "zh-TW": "布袋圖",
+                        "ja": "布袋図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "辋隐",
+                        "zh-TW": "輞隱",
+                        "ja": "輞隠"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-4661",
+                    "accession_id": "kyohaku/A甲530",
+                    "title": "Dongfang Shuo",
+                    "artist": "Kōboku",
+                    "year": "Muromachi period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2530/image/409614_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2530",
+                    "width": 1022,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "东方朔图",
+                        "zh-TW": "東方朔圖",
+                        "ja": "東方朔図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "兴牧",
+                        "zh-TW": "興牧",
+                        "ja": "興牧"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                }
+            ]
+        },
+        {
+            "key": "colbase_screens",
+            "name": "Folding Screens",
+            "name_translations": {
+                "de": "Stellschirme",
+                "es": "Biombos",
+                "fr": "Paravents",
+                "it": "Paraventi",
+                "ja": "屏風",
+                "pt": "Biombos",
+                "ru": "Ширмы",
+                "uk": "Ширми",
+                "zh-CN": "屏风名品",
+                "zh-TW": "屏風名品"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "cobas-11959",
+                    "accession_id": "kyuhaku/A48",
+                    "title": "Chinese and European Ships",
+                    "artist": "Kanō Takanobu",
+                    "year": "Edo period 17th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyuhaku/A48/image/98892.LL.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/A48",
+                    "width": 3000,
+                    "height": 1349,
+                    "title_translations": {
+                        "zh-CN": "唐船与南蛮船图屏风",
+                        "zh-TW": "唐船與南蠻船圖屏風",
+                        "ja": "唐船・南蛮船図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野孝信",
+                        "zh-TW": "狩野孝信",
+                        "ja": "狩野孝信"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-37664",
+                    "accession_id": "tnm/A-56",
+                    "title": "Horse Training",
+                    "artist": "Hasegawa Tōhaku",
+                    "year": "Azuchi-Momoyama period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-56/image/A-56_A-56-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-56",
+                    "width": 3000,
+                    "height": 1451,
+                    "title_translations": {
+                        "zh-CN": "牧马图屏风",
+                        "zh-TW": "牧馬圖屏風",
+                        "ja": "牧馬図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "长谷川等伯",
+                        "zh-TW": "長谷川等伯",
+                        "ja": "長谷川等伯"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-37686",
+                    "accession_id": "tnm/A-79",
+                    "title": "Mount Asama",
+                    "artist": "Aōdō Denzen",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-79/image/A-79_A-79-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-79",
+                    "width": 3000,
+                    "height": 1390,
+                    "title_translations": {
+                        "zh-CN": "浅间山图屏风",
+                        "zh-TW": "淺間山圖屏風",
+                        "ja": "浅間山図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "亚欧堂田善",
+                        "zh-TW": "亞歐堂田善",
+                        "ja": "亜欧堂田善"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-38699",
+                    "accession_id": "tnm/A-1195",
+                    "title": "West Lake in Spring, High Tide at Qiantang",
+                    "artist": "Ike no Taiga",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-1195/image/A-1195_A-1195-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-1195",
+                    "width": 3000,
+                    "height": 1361,
+                    "title_translations": {
+                        "zh-CN": "西湖春景钱塘观潮图屏风",
+                        "zh-TW": "西湖春景錢塘觀潮圖屏風",
+                        "ja": "西湖春景銭塘観潮図屛風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "池大雅",
+                        "zh-TW": "池大雅",
+                        "ja": "池大雅"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47348",
+                    "accession_id": "tnm/A-10129",
+                    "title": "The Battle of the Carriages",
+                    "artist": "Kanō Sanraku",
+                    "year": "Edo period, 1604",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10129/image/A-10129_A-10129.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10129",
+                    "width": 3000,
+                    "height": 1426,
+                    "title_translations": {
+                        "zh-CN": "车争图屏风",
+                        "zh-TW": "車爭圖屏風",
+                        "ja": "車争図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野山乐",
+                        "zh-TW": "狩野山樂",
+                        "ja": "狩野山楽"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47358",
+                    "accession_id": "tnm/A-10139",
+                    "title": "Horse Stable",
+                    "artist": "Unidentified artist",
+                    "year": "Muromachi period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10139/image/A-10139_A-10139-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10139",
+                    "width": 3000,
+                    "height": 1349,
+                    "title_translations": {
+                        "zh-CN": "厩图屏风",
+                        "zh-TW": "廄圖屏風",
+                        "ja": "厩図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47495",
+                    "accession_id": "tnm/A-10508",
+                    "title": "Yoroboshi (Scene from a Noh Play)",
+                    "artist": "Shimomura Kanzan",
+                    "year": "Taishō era, 1915",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10508/image/A-10508_A-10508-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10508",
+                    "width": 3000,
+                    "height": 1426,
+                    "title_translations": {
+                        "zh-CN": "弱法师",
+                        "zh-TW": "弱法師",
+                        "ja": "弱法師"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "下村观山",
+                        "zh-TW": "下村觀山",
+                        "ja": "下村観山"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47643",
+                    "accession_id": "tnm/A-11142",
+                    "title": "Landscape",
+                    "artist": "Sakaki Hyakusen",
+                    "year": "Edo period, 1747",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11142/image/A-11142_A-11142-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11142",
+                    "width": 3000,
+                    "height": 1392,
+                    "title_translations": {
+                        "zh-CN": "山水图屏风",
+                        "zh-TW": "山水圖屏風",
+                        "ja": "山水図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "彭城百川",
+                        "zh-TW": "彭城百川",
+                        "ja": "彭城百川"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47682",
+                    "accession_id": "tnm/A-11188",
+                    "title": "Court Ladies Enjoying the Four Elegant Pastimes",
+                    "artist": "Kaihō Yūshō",
+                    "year": "Azuchi-Momoyama - Edo period, 16th-17th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11188/image/A-11188_A-11188-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11188",
+                    "width": 3000,
+                    "height": 1352,
+                    "title_translations": {
+                        "zh-CN": "宫女琴棋书画图屏风",
+                        "zh-TW": "宮女琴棋書畫圖屏風",
+                        "ja": "宮女琴棋書画図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "海北友松",
+                        "zh-TW": "海北友松",
+                        "ja": "海北友松"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47684",
+                    "accession_id": "tnm/A-11190",
+                    "title": "Autumn Grasses",
+                    "artist": "Tawaraya Sōsetsu",
+                    "year": "Edo period, 17th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11190/image/A-11190_A-11190-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11190",
+                    "width": 3000,
+                    "height": 1380,
+                    "title_translations": {
+                        "zh-CN": "秋草图屏风",
+                        "zh-TW": "秋草圖屏風",
+                        "ja": "秋草図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "俵屋宗雪",
+                        "zh-TW": "俵屋宗雪",
+                        "ja": "俵屋宗雪"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47886",
+                    "accession_id": "tnm/A-11533",
+                    "title": "Pine Trees on the Seashore",
+                    "artist": "Unidentified artist",
+                    "year": "Muromachi period, 16th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11533/image/A-11533_A-11533-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11533",
+                    "width": 3000,
+                    "height": 1105,
+                    "title_translations": {
+                        "zh-CN": "滨松图屏风",
+                        "zh-TW": "濱松圖屏風",
+                        "ja": "浜松図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "佚名",
+                        "zh-TW": "佚名",
+                        "ja": "作者不詳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48244",
+                    "accession_id": "tnm/A-11966",
+                    "title": "Bamboo and Plum",
+                    "artist": "Ogata Kōrin",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11966/image/A-11966_A-11966-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11966",
+                    "width": 3000,
+                    "height": 1127,
+                    "title_translations": {
+                        "zh-CN": "竹梅图屏风",
+                        "zh-TW": "竹梅圖屏風",
+                        "ja": "竹梅図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "尾形光琳",
+                        "zh-TW": "尾形光琳",
+                        "ja": "尾形光琳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48374",
+                    "accession_id": "tnm/A-12097",
+                    "title": "The Narrow Ivy Road",
+                    "artist": "Fukae Roshū",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12097/image/A-12097_A-12097-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12097",
+                    "width": 2962,
+                    "height": 1576,
+                    "title_translations": {
+                        "zh-CN": "茑之细道图屏风",
+                        "zh-TW": "蔦之細道圖屏風",
+                        "ja": "蔦の細道図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "深江芦舟",
+                        "zh-TW": "深江蘆舟",
+                        "ja": "深江芦舟"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48466",
+                    "accession_id": "tnm/A-12189",
+                    "title": "Landscape",
+                    "artist": "Unkoku Tōgan",
+                    "year": "Azuchi-Momoyama period–Edo period, 16th–17th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12189/image/A-12189_A-12189-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12189",
+                    "width": 3000,
+                    "height": 1339,
+                    "title_translations": {
+                        "zh-CN": "山水图屏风",
+                        "zh-TW": "山水圖屏風",
+                        "ja": "山水図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "云谷等颜",
+                        "zh-TW": "雲谷等顏",
+                        "ja": "雲谷等顔"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48467",
+                    "accession_id": "tnm/A-12190",
+                    "title": "The Tale of Genji: The Gatehouse",
+                    "artist": "Tawaraya Sōtatsu",
+                    "year": "Edo period, 17th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12190/image/A-12190_089-12190.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12190",
+                    "width": 3000,
+                    "height": 1086,
+                    "title_translations": {
+                        "zh-CN": "关屋图屏风",
+                        "zh-TW": "關屋圖屏風",
+                        "ja": "関屋図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "俵屋宗达",
+                        "zh-TW": "俵屋宗達",
+                        "ja": "俵屋宗達"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-166351",
+                    "accession_id": "tnm/A-11189-2",
+                    "title": "Flowering Plants of Summer and Autumn",
+                    "artist": "Sakai Hōitsu",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11189-2/image/A-11189-2_A-11189-L-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11189-2",
+                    "width": 3000,
+                    "height": 2722,
+                    "title_translations": {
+                        "zh-CN": "夏秋草图屏风",
+                        "zh-TW": "夏秋草圖屏風",
+                        "ja": "夏秋草図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "酒井抱一",
+                        "zh-TW": "酒井抱一",
+                        "ja": "酒井抱一"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47574",
+                    "accession_id": "tnm/A-10591",
+                    "title": "Scattered Fans",
+                    "artist": "Attributed to Tawaraya Sōtatsu",
+                    "year": "Edo period, 17th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10591/image/A-10591_E0083116.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10591",
+                    "width": 1883,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "扇面散图屏风",
+                        "zh-TW": "扇面散圖屏風",
+                        "ja": "扇面散図屏風"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传俵屋宗达",
+                        "zh-TW": "傳俵屋宗達",
+                        "ja": "伝俵屋宗達"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                }
+            ]
+        },
+        {
+            "key": "colbase_edo",
+            "name": "Edo Masters",
+            "name_translations": {
+                "de": "Meister der Edo-Zeit",
+                "es": "Maestros del periodo Edo",
+                "fr": "Maîtres de l'époque d'Edo",
+                "it": "Maestri del periodo Edo",
+                "ja": "江戸絵画の名手",
+                "pt": "Mestres do período Edo",
+                "ru": "Мастера периода Эдо",
+                "uk": "Майстри періоду Едо",
+                "zh-CN": "江户绘画名家",
+                "zh-TW": "江戶繪畫名家"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "cobas-4648",
+                    "accession_id": "kyohaku/A甲545",
+                    "title": "Portrait of Ichikawa Beian",
+                    "artist": "Watanabe Kazan",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2545/image/100452_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2545",
+                    "width": 1424,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "市河米庵像",
+                        "zh-TW": "市河米庵像",
+                        "ja": "市河米庵像"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "渡边华山",
+                        "zh-TW": "渡邊華山",
+                        "ja": "渡辺崋山"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48333",
+                    "accession_id": "tnm/A-12055",
+                    "title": "Satō Issai at Age Fifty",
+                    "artist": "Watanabe Kazan",
+                    "year": "Edo period, 1821",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12055/image/A-12055_A-12055-02.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12055",
+                    "width": 1288,
+                    "height": 2908,
+                    "title_translations": {
+                        "zh-CN": "佐藤一斋（五十岁）像",
+                        "zh-TW": "佐藤一齋（五十歲）像",
+                        "ja": "佐藤一斎（五十歳）像"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "渡边华山",
+                        "zh-TW": "渡邊華山",
+                        "ja": "渡辺崋山"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-11945",
+                    "accession_id": "kyuhaku/A34",
+                    "title": "Hippocrates",
+                    "artist": "Watanabe Kazan",
+                    "year": "Edo period 1840",
+                    "image_url": "https://colbase.nich.go.jp/media/kyuhaku/A34/image/107948.LL.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/A34",
+                    "width": 1143,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "希波克拉底像",
+                        "zh-TW": "希波克拉底像",
+                        "ja": "ヒポクラテス像"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "渡边华山",
+                        "zh-TW": "渡邊華山",
+                        "ja": "渡辺崋山"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-5447",
+                    "accession_id": "kyohaku/A甲676",
+                    "title": "Landscape after Qian Gong",
+                    "artist": "Yosa Buson",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2676/image/3512_difile3-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2676",
+                    "width": 3000,
+                    "height": 2560,
+                    "title_translations": {
+                        "zh-CN": "仿钱贡山水图",
+                        "zh-TW": "倣錢貢山水圖",
+                        "ja": "倣銭貢山水図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "与谢芜村",
+                        "zh-TW": "與謝蕪村",
+                        "ja": "与謝蕪村"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-5492",
+                    "accession_id": "kyohaku/A甲539",
+                    "title": "Tiger and Bamboo",
+                    "artist": "Ogata Kōrin",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2539/image/200783_difile3-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2539",
+                    "width": 3000,
+                    "height": 2192,
+                    "title_translations": {
+                        "zh-CN": "竹虎图",
+                        "zh-TW": "竹虎圖",
+                        "ja": "竹虎図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "尾形光琳",
+                        "zh-TW": "尾形光琳",
+                        "ja": "尾形光琳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-5547",
+                    "accession_id": "kyohaku/A甲455",
+                    "title": "Mount Fuji in Spring",
+                    "artist": "Goshun",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2455/image/319707_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2455",
+                    "width": 3000,
+                    "height": 1587,
+                    "title_translations": {
+                        "zh-CN": "春景富岳图",
+                        "zh-TW": "春景富嶽圖",
+                        "ja": "春景富岳図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "吴春",
+                        "zh-TW": "吳春",
+                        "ja": "呉春"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-5741",
+                    "accession_id": "kyohaku/A甲101",
+                    "title": "One Hundred Elders",
+                    "artist": "Goshun",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B2101/image/1489_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2101",
+                    "width": 1617,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "百老图",
+                        "zh-TW": "百老圖",
+                        "ja": "百老図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "吴春",
+                        "zh-TW": "吳春",
+                        "ja": "呉春"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-5883",
+                    "accession_id": "kyohaku/A甲74",
+                    "title": "West Lake",
+                    "artist": "Ike no Taiga",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyohaku/A%E7%94%B274/image/312522_difile2-L.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B274",
+                    "width": 3000,
+                    "height": 1469,
+                    "title_translations": {
+                        "zh-CN": "西湖图",
+                        "zh-TW": "西湖圖",
+                        "ja": "西湖図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "池大雅",
+                        "zh-TW": "池大雅",
+                        "ja": "池大雅"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-12007",
+                    "accession_id": "kyuhaku/A97",
+                    "title": "The Tales of Ise, Episode 7: Returning Waves",
+                    "artist": "Tawaraya Sōtatsu",
+                    "year": "Edo period 17th century",
+                    "image_url": "https://colbase.nich.go.jp/media/kyuhaku/A97/image/97632.LL.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/kyuhaku/A97",
+                    "width": 2588,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "伊势物语图色纸：第七段 归浪",
+                        "zh-TW": "伊勢物語圖色紙：第七段 歸浪",
+                        "ja": "伊勢物語図色紙 第七段 かへる波"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "俵屋宗达",
+                        "zh-TW": "俵屋宗達",
+                        "ja": "俵屋宗達"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-37765",
+                    "accession_id": "tnm/A-177",
+                    "title": "Firefly Catching at Uji",
+                    "artist": "Sakai Hōitsu",
+                    "year": "Edo period, dated 1817",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-177/image/A-177_C0007092.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-177",
+                    "width": 3000,
+                    "height": 2130,
+                    "title_translations": {
+                        "zh-CN": "宇治萤狩图",
+                        "zh-TW": "宇治螢狩圖",
+                        "ja": "宇治蛍狩図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "酒井抱一",
+                        "zh-TW": "酒井抱一",
+                        "ja": "酒井抱一"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-37777",
+                    "accession_id": "tnm/A-210",
+                    "title": "True View of Mount Hiko",
+                    "artist": "Tani Bunchō",
+                    "year": "Edo period, 1815",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-210/image/A-210_C0038079.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-210",
+                    "width": 3000,
+                    "height": 1768,
+                    "title_translations": {
+                        "zh-CN": "彦山真景图",
+                        "zh-TW": "彥山真景圖",
+                        "ja": "彦山真景図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "谷文晁",
+                        "zh-TW": "谷文晁",
+                        "ja": "谷文晁"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-37814",
+                    "accession_id": "tnm/A-252",
+                    "title": "Blue Magpie",
+                    "artist": "Kanō Tan'yū",
+                    "year": "Edo period, 1670",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-252/image/A-252_E0146686.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-252",
+                    "width": 1302,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "尾长鸟图",
+                        "zh-TW": "尾長鳥圖",
+                        "ja": "尾長鳥図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "狩野探幽",
+                        "zh-TW": "狩野探幽",
+                        "ja": "狩野探幽"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-37824",
+                    "accession_id": "tnm/A-266",
+                    "title": "Ox",
+                    "artist": "Maruyama Ōkyo",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-266/image/A-266_C0042265.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-266",
+                    "width": 3000,
+                    "height": 1583,
+                    "title_translations": {
+                        "zh-CN": "卧牛图",
+                        "zh-TW": "臥牛圖",
+                        "ja": "臥牛図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "圆山应举",
+                        "zh-TW": "圓山應舉",
+                        "ja": "円山応挙"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-38576",
+                    "accession_id": "tnm/A-1059",
+                    "title": "Daoist Immortal",
+                    "artist": "Maruyama Ōkyo",
+                    "year": "Edo period, dated 1774 (An'ei 3)",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-1059/image/A-1059_C0072732.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-1059",
+                    "width": 1097,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "仙客图",
+                        "zh-TW": "仙客圖",
+                        "ja": "仙客図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "圆山应举",
+                        "zh-TW": "圓山應舉",
+                        "ja": "円山応挙"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-38655",
+                    "accession_id": "tnm/A-1148",
+                    "title": "Old Pine Tree in the Snow",
+                    "artist": "Maruyama Ōkyo",
+                    "year": "Edo period, 1765",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-1148/image/A-1148_C0009885.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-1148",
+                    "width": 1541,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "雪中老松图",
+                        "zh-TW": "雪中老松圖",
+                        "ja": "雪中老松図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "圆山应举",
+                        "zh-TW": "圓山應舉",
+                        "ja": "円山応挙"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-38678",
+                    "accession_id": "tnm/A-1173",
+                    "title": "Chinese Beauty",
+                    "artist": "Nagasawa Rosetsu",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-1173/image/A-1173_C0058488.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-1173",
+                    "width": 1104,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "吴美人图",
+                        "zh-TW": "吳美人圖",
+                        "ja": "呉美人図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "长泽芦雪",
+                        "zh-TW": "長澤蘆雪",
+                        "ja": "長沢芦雪"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-38843",
+                    "accession_id": "tnm/A-1378",
+                    "title": "Cherry Blossoms",
+                    "artist": "Maruyama Ōkyo",
+                    "year": "Edo period, 1776",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-1378/image/A-1378_C0072735.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-1378",
+                    "width": 1157,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "樱花图",
+                        "zh-TW": "櫻花圖",
+                        "ja": "桜花図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "圆山应举",
+                        "zh-TW": "圓山應舉",
+                        "ja": "円山応挙"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47565",
+                    "accession_id": "tnm/A-10582",
+                    "title": "The Tale of Genji: Wild Carnations (Tokonatsu)",
+                    "artist": "Attributed to Tawaraya Sōtatsu",
+                    "year": "Edo period, 17th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10582/image/A-10582_E0228574.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10582",
+                    "width": 2994,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "源氏物语图屏风断简：常夏",
+                        "zh-TW": "源氏物語圖屏風斷簡：常夏",
+                        "ja": "源氏物語図屏風断簡 常夏"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "传俵屋宗达",
+                        "zh-TW": "傳俵屋宗達",
+                        "ja": "伝俵屋宗達"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-47880",
+                    "accession_id": "tnm/A-11521",
+                    "title": "Nachi Falls",
+                    "artist": "Ike no Taiga",
+                    "year": "Edo period, 18th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11521/image/A-11521_C0032606.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11521",
+                    "width": 1315,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "那智溅瀑图",
+                        "zh-TW": "那智濺瀑圖",
+                        "ja": "那智濺瀑図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "池大雅",
+                        "zh-TW": "池大雅",
+                        "ja": "池大雅"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                }
+            ]
+        },
+        {
+            "key": "colbase_hokusai_kuniyoshi",
+            "name": "Ukiyo-e: Hokusai, Kuniyoshi and Eisen",
+            "name_translations": {
+                "de": "Ukiyo-e: Hokusai, Kuniyoshi und Eisen",
+                "es": "Ukiyo-e: Hokusai, Kuniyoshi y Eisen",
+                "fr": "Ukiyo-e : Hokusai, Kuniyoshi et Eisen",
+                "it": "Ukiyo-e: Hokusai, Kuniyoshi ed Eisen",
+                "ja": "浮世絵：北斎・国芳・英泉",
+                "pt": "Ukiyo-e: Hokusai, Kuniyoshi e Eisen",
+                "ru": "Укиё-э: Хокусай, Куниёси и Эйсэн",
+                "uk": "Укійо-е: Хокусай, Кунійосі та Ейсен",
+                "zh-CN": "浮世绘：北斋、国芳与英泉",
+                "zh-TW": "浮世繪：北齋、國芳與英泉"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "cobas-47675",
+                    "accession_id": "tnm/A-11177",
+                    "title": "Thirty-Six Views of Mount Fuji: Under Mannen Bridge at Fukagawa",
+                    "artist": "Katsushika Hokusai",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-11177/image/A-11177_E0134614.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-11177",
+                    "width": 3000,
+                    "height": 2052,
+                    "title_translations": {
+                        "zh-CN": "富岳三十六景：深川万年桥下",
+                        "zh-TW": "富嶽三十六景：深川萬年橋下",
+                        "ja": "冨嶽三十六景"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-49297",
+                    "accession_id": "tnm/A-10569-686",
+                    "title": "Thirty-Six Views of Mount Fuji: Enoshima in Sagami Province",
+                    "artist": "Katsushika Hokusai",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-686/image/A-10569-686_E0168121.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-686",
+                    "width": 3000,
+                    "height": 1961,
+                    "title_translations": {
+                        "zh-CN": "富岳三十六景：相州江之岛",
+                        "zh-TW": "富嶽三十六景：相州江之島",
+                        "ja": "冨嶽三十六景・相州江の嶌"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-49303",
+                    "accession_id": "tnm/A-10569-693",
+                    "title": "Wonderful Views of Famous Places: Yumura in Kai Province",
+                    "artist": "Katsushika Hokusai",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-693/image/A-10569-693_C0083354.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-693",
+                    "width": 3000,
+                    "height": 2285,
+                    "title_translations": {
+                        "zh-CN": "胜景奇览：甲州汤村",
+                        "zh-TW": "勝景奇覽：甲州湯村",
+                        "ja": "勝景奇覧・甲州湯村"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51299",
+                    "accession_id": "tnm/A-10569-2735",
+                    "title": "Thirty-Six Views of Mount Fuji: Turban-Shell Hall at Gohyaku Rakanji",
+                    "artist": "Katsushika Hokusai",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2735/image/A-10569-2735_E0066931.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2735",
+                    "width": 3000,
+                    "height": 1958,
+                    "title_translations": {
+                        "zh-CN": "富岳三十六景：五百罗汉寺荣螺堂",
+                        "zh-TW": "富嶽三十六景：五百羅漢寺榮螺堂",
+                        "ja": "冨嶽三十六景・五百らかん寺さゞゐどう"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51321",
+                    "accession_id": "tnm/A-10569-2775",
+                    "title": "A Tour of Waterfalls: Ono Falls on the Kiso Road",
+                    "artist": "Katsushika Hokusai",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2775/image/A-10569-2775_E0173307.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2775",
+                    "width": 2057,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "诸国瀑布巡游：木曾海道小野瀑布",
+                        "zh-TW": "諸國瀑布巡遊：木曾海道小野瀑布",
+                        "ja": "諸國瀧迴リ・木曽海道小野ノ瀑布"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51322",
+                    "accession_id": "tnm/A-10569-2776",
+                    "title": "A Tour of Waterfalls: Yōrō Falls in Mino Province",
+                    "artist": "Katsushika Hokusai",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2776/image/A-10569-2776_E0089441.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2776",
+                    "width": 2060,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "诸国瀑布巡游：美浓国养老瀑布",
+                        "zh-TW": "諸國瀑布巡遊：美濃國養老瀑布",
+                        "ja": "諸國瀧廻リ・美濃ノ国養老の滝"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51327",
+                    "accession_id": "tnm/A-10569-2781",
+                    "title": "A Tour of Waterfalls: Amida Falls Deep on the Kiso Road",
+                    "artist": "Katsushika Hokusai",
+                    "year": "Edo period, dated 1833 （Tenpo 4)",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2781/image/A-10569-2781_C0020878.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2781",
+                    "width": 2042,
+                    "height": 3000,
+                    "title_translations": {
+                        "zh-CN": "诸国瀑布巡游：木曾路深处阿弥陀瀑布",
+                        "zh-TW": "諸國瀑布巡遊：木曾路深處阿彌陀瀑布",
+                        "ja": "諸国瀧廻り・木曽路ノ奥阿彌陀ヶ瀧"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51424",
+                    "accession_id": "tnm/A-10569-2879",
+                    "title": "Remarkable Views of Bridges: The Old Boat Bridge at Sano",
+                    "artist": "Katsushika Hokusai",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2879/image/A-10569-2879_E0173312.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2879",
+                    "width": 3000,
+                    "height": 2007,
+                    "title_translations": {
+                        "zh-CN": "诸国名桥奇览：上野佐野船桥旧图",
+                        "zh-TW": "諸國名橋奇覽：上野佐野船橋舊圖",
+                        "ja": "諸國名橋奇覧・かうつけ佐野ふなはしの古づ"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "葛饰北斋",
+                        "zh-TW": "葛飾北齋",
+                        "ja": "葛飾北斎"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-49461",
+                    "accession_id": "tnm/A-10569-851",
+                    "title": "Famous Places of the Eastern Capital: Ōmori",
+                    "artist": "Utagawa Kuniyoshi",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-851/image/A-10569-851_E0170485.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-851",
+                    "width": 3000,
+                    "height": 2128,
+                    "title_translations": {
+                        "zh-CN": "东都名所：大森",
+                        "zh-TW": "東都名所：大森",
+                        "ja": "東都名所・大森"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川国芳",
+                        "zh-TW": "歌川國芳",
+                        "ja": "歌川国芳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-49462",
+                    "accession_id": "tnm/A-10569-852",
+                    "title": "Thirty-Six Views of Fuji from Edo: Under Shin-Ōhashi Bridge",
+                    "artist": "Utagawa Kuniyoshi",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-852/image/A-10569-852_E0170486.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-852",
+                    "width": 3000,
+                    "height": 1997,
+                    "title_translations": {
+                        "zh-CN": "东都富士见三十六景：新大桥桥下眺望",
+                        "zh-TW": "東都富士見三十六景：新大橋橋下眺望",
+                        "ja": "東都富士見三十六景・新大はし橋下の眺望"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川国芳",
+                        "zh-TW": "歌川國芳",
+                        "ja": "歌川国芳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51105",
+                    "accession_id": "tnm/A-10569-2524",
+                    "title": "Famous Places of the Eastern Capital: Teppōzu",
+                    "artist": "Utagawa Kuniyoshi",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2524/image/A-10569-2524_E0102469.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2524",
+                    "width": 3000,
+                    "height": 2008,
+                    "title_translations": {
+                        "zh-CN": "东都名所：铁炮洲",
+                        "zh-TW": "東都名所：鐵炮洲",
+                        "ja": "東都名所・てつぽふづ"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川国芳",
+                        "zh-TW": "歌川國芳",
+                        "ja": "歌川国芳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51106",
+                    "accession_id": "tnm/A-10569-2525",
+                    "title": "Famous Places of the Eastern Capital: Imado in Asakusa",
+                    "artist": "Utagawa Kuniyoshi",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2525/image/A-10569-2525_E0165536.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2525",
+                    "width": 3000,
+                    "height": 2177,
+                    "title_translations": {
+                        "zh-CN": "东都名所：浅草今户",
+                        "zh-TW": "東都名所：淺草今戶",
+                        "ja": "東都名所・浅草今戸"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川国芳",
+                        "zh-TW": "歌川國芳",
+                        "ja": "歌川国芳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51108",
+                    "accession_id": "tnm/A-10569-2527",
+                    "title": "Famous Places of the Eastern Capital: Kasumigaseki",
+                    "artist": "Utagawa Kuniyoshi",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2527/image/A-10569-2527_E0133893.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2527",
+                    "width": 3000,
+                    "height": 2015,
+                    "title_translations": {
+                        "zh-CN": "东都名所：霞关",
+                        "zh-TW": "東都名所：霞關",
+                        "ja": "東都名所・かすみが関"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川国芳",
+                        "zh-TW": "歌川國芳",
+                        "ja": "歌川国芳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51109",
+                    "accession_id": "tnm/A-10569-2528",
+                    "title": "Famous Places of the Eastern Capital: Surugadai",
+                    "artist": "Utagawa Kuniyoshi",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2528/image/A-10569-2528_E0170489.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2528",
+                    "width": 3000,
+                    "height": 1980,
+                    "title_translations": {
+                        "zh-CN": "东都名所：骏河台",
+                        "zh-TW": "東都名所：駿河台",
+                        "ja": "東都名所・するがたひ"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川国芳",
+                        "zh-TW": "歌川國芳",
+                        "ja": "歌川国芳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51110",
+                    "accession_id": "tnm/A-10569-2529",
+                    "title": "Famous Places of the Eastern Capital: Evening Cool at Ryōgoku",
+                    "artist": "Utagawa Kuniyoshi",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2529/image/A-10569-2529_E0165537.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2529",
+                    "width": 3000,
+                    "height": 2040,
+                    "title_translations": {
+                        "zh-CN": "东都名所：两国纳凉",
+                        "zh-TW": "東都名所：兩國納涼",
+                        "ja": "東都名所・両国の涼"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川国芳",
+                        "zh-TW": "歌川國芳",
+                        "ja": "歌川国芳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51111",
+                    "accession_id": "tnm/A-10569-2530",
+                    "title": "Famous Places of the Eastern Capital: Tsukudajima",
+                    "artist": "Utagawa Kuniyoshi",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2530/image/A-10569-2530_E0165538.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2530",
+                    "width": 3000,
+                    "height": 2005,
+                    "title_translations": {
+                        "zh-CN": "东都名所：佃岛",
+                        "zh-TW": "東都名所：佃島",
+                        "ja": "東都名所・佃嶋"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川国芳",
+                        "zh-TW": "歌川國芳",
+                        "ja": "歌川国芳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51116",
+                    "accession_id": "tnm/A-10569-2535",
+                    "title": "Thirty-Six Views of Fuji from Edo: Fine Weather off Tsukudajima",
+                    "artist": "Utagawa Kuniyoshi",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2535/image/A-10569-2535_E0170490.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2535",
+                    "width": 3000,
+                    "height": 1970,
+                    "title_translations": {
+                        "zh-CN": "东都富士见三十六景：佃海晴天之富士",
+                        "zh-TW": "東都富士見三十六景：佃海晴天之富士",
+                        "ja": "東都富士見三十六景・佃沖晴天の不二"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川国芳",
+                        "zh-TW": "歌川國芳",
+                        "ja": "歌川国芳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51117",
+                    "accession_id": "tnm/A-10569-2536",
+                    "title": "Thirty-Six Views of Fuji from Edo: Melting Snow at the Sannō Festival",
+                    "artist": "Utagawa Kuniyoshi",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2536/image/A-10569-2536_E0164471.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2536",
+                    "width": 3000,
+                    "height": 2010,
+                    "title_translations": {
+                        "zh-CN": "东都富士见三十六景：山王神事雪融之富士",
+                        "zh-TW": "東都富士見三十六景：山王神事雪融之富士",
+                        "ja": "東都富士見三十六景・山王神事雪解の冨士"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川国芳",
+                        "zh-TW": "歌川國芳",
+                        "ja": "歌川国芳"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51461",
+                    "accession_id": "tnm/A-10569-2920",
+                    "title": "The Sumida River in Snow, Distant View",
+                    "artist": "Keisai Eisen",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2920/image/A-10569-2920_E0179682.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2920",
+                    "width": 3000,
+                    "height": 1881,
+                    "title_translations": {
+                        "zh-CN": "江都隅田川雪之远景",
+                        "zh-TW": "江都隅田川雪之遠景",
+                        "ja": "江都隅田川雪之遠景"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "溪斋英泉",
+                        "zh-TW": "溪齋英泉",
+                        "ja": "渓斎英泉"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51462",
+                    "accession_id": "tnm/A-10569-2921",
+                    "title": "Famous Places of Edo: Lotuses at Benzaiten on Shinobazu Pond",
+                    "artist": "Keisai Eisen",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2921/image/A-10569-2921_E0026288.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2921",
+                    "width": 3000,
+                    "height": 1861,
+                    "title_translations": {
+                        "zh-CN": "江户名所尽：不忍池辩才天赏莲之景",
+                        "zh-TW": "江戶名所盡：不忍池辯才天賞蓮之景",
+                        "ja": "江戸名所盡・不忍池弁才天蓮看之景"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "溪斋英泉",
+                        "zh-TW": "溪齋英泉",
+                        "ja": "渓斎英泉"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51463",
+                    "accession_id": "tnm/A-10569-2922",
+                    "title": "Eight Views of Edo: Evening Snow at Shinobugaoka",
+                    "artist": "Keisai Eisen",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2922/image/A-10569-2922_E0179683.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2922",
+                    "width": 3000,
+                    "height": 1980,
+                    "title_translations": {
+                        "zh-CN": "江户八景：忍冈暮雪",
+                        "zh-TW": "江戶八景：忍岡暮雪",
+                        "ja": "江戸八景・忍岡の暮雪"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "溪斋英泉",
+                        "zh-TW": "溪齋英泉",
+                        "ja": "渓斎英泉"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                }
+            ]
+        },
+        {
+            "key": "colbase_hiroshige",
+            "name": "Ukiyo-e: Hiroshige's Famous Places",
+            "name_translations": {
+                "de": "Ukiyo-e: Hiroshiges berühmte Orte",
+                "es": "Ukiyo-e: lugares célebres de Hiroshige",
+                "fr": "Ukiyo-e : les lieux célèbres de Hiroshige",
+                "it": "Ukiyo-e: i luoghi celebri di Hiroshige",
+                "ja": "浮世絵：広重の名所絵",
+                "pt": "Ukiyo-e: lugares célebres de Hiroshige",
+                "ru": "Укиё-э: знаменитые места Хиросигэ",
+                "uk": "Укійо-е: знамениті місця Хіросіґе",
+                "zh-CN": "浮世绘：广重名所绘",
+                "zh-TW": "浮世繪：廣重名所繪"
+            },
+            "type": "curated",
+            "items": [
+                {
+                    "id": "cobas-47577",
+                    "accession_id": "tnm/A-10594",
+                    "title": "Fifty-Three Stations of the Tōkaidō: Morning at Nihonbashi",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10594/image/A-10594_C0017335.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10594",
+                    "width": 3000,
+                    "height": 1971,
+                    "title_translations": {
+                        "zh-CN": "东海道五十三次：日本桥 朝之景",
+                        "zh-TW": "東海道五十三次：日本橋 朝之景",
+                        "ja": "東海道五拾三次"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48420",
+                    "accession_id": "tnm/A-12143",
+                    "title": "Famous Places of Edo: Shinobazu Pond in Ueno",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12143/image/A-12143_E0190249.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12143",
+                    "width": 3000,
+                    "height": 1990,
+                    "title_translations": {
+                        "zh-CN": "江都名所：上野不忍池",
+                        "zh-TW": "江都名所：上野不忍池",
+                        "ja": "江都名所・上野不忍の池"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48428",
+                    "accession_id": "tnm/A-12151",
+                    "title": "Famous Places of Edo: Evening Cool at Ryōgoku Bridge",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12151/image/A-12151_E0164182.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12151",
+                    "width": 3000,
+                    "height": 2009,
+                    "title_translations": {
+                        "zh-CN": "江都名所：两国桥纳凉",
+                        "zh-TW": "江都名所：兩國橋納涼",
+                        "ja": "江都名所・両国橋納涼"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48432",
+                    "accession_id": "tnm/A-12155",
+                    "title": "Famous Places of the Eastern Capital: Night Cherry Blossoms at Yoshiwara",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12155/image/A-12155_C0098830.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12155",
+                    "width": 3000,
+                    "height": 1902,
+                    "title_translations": {
+                        "zh-CN": "东都名所：吉原仲之町夜樱",
+                        "zh-TW": "東都名所：吉原仲之町夜櫻",
+                        "ja": "東都名所・吉原仲之町夜櫻"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48433",
+                    "accession_id": "tnm/A-12156",
+                    "title": "Famous Places of the Eastern Capital: Autumn Leaves at Kaianji",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12156/image/A-12156_E0122752.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12156",
+                    "width": 3000,
+                    "height": 1996,
+                    "title_translations": {
+                        "zh-CN": "东都名所：海案寺红叶",
+                        "zh-TW": "東都名所：海案寺紅葉",
+                        "ja": "東都名所・海案寺紅葉ノ圖"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48438",
+                    "accession_id": "tnm/A-12161",
+                    "title": "Famous Places of the Eastern Capital: Sudden Shower at Nihonbashi",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12161/image/A-12161_E0177628.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12161",
+                    "width": 3000,
+                    "height": 2000,
+                    "title_translations": {
+                        "zh-CN": "东都名所：日本桥之白雨",
+                        "zh-TW": "東都名所：日本橋之白雨",
+                        "ja": "東都名所・日本橋之白雨"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48440",
+                    "accession_id": "tnm/A-12163",
+                    "title": "Famous Places of the Eastern Capital: Year-End Market at Asakusa",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12163/image/A-12163_E0177647.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12163",
+                    "width": 3000,
+                    "height": 1987,
+                    "title_translations": {
+                        "zh-CN": "东都名所：浅草金龙山岁末集市",
+                        "zh-TW": "東都名所：淺草金龍山歲末市集",
+                        "ja": "東都名所・浅草金龍山年之市群集"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48443",
+                    "accession_id": "tnm/A-12166",
+                    "title": "Famous Places of the Eastern Capital: Surugachō",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12166/image/A-12166_C0098827.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12166",
+                    "width": 3000,
+                    "height": 1926,
+                    "title_translations": {
+                        "zh-CN": "东都名所：骏河町之图",
+                        "zh-TW": "東都名所：駿河町之圖",
+                        "ja": "東都名所 駿河町之図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48444",
+                    "accession_id": "tnm/A-12167",
+                    "title": "Famous Places of the Eastern Capital: Tōeizan Temple in Ueno",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12167/image/A-12167_E0190248.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12167",
+                    "width": 3000,
+                    "height": 1932,
+                    "title_translations": {
+                        "zh-CN": "东都名所：上野东叡山之图",
+                        "zh-TW": "東都名所：上野東叡山之圖",
+                        "ja": "東都名所・上野東叡山ノ図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48448",
+                    "accession_id": "tnm/A-12171",
+                    "title": "Famous Places of the Eastern Capital: Kameido Tenmangū in Snow",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12171/image/A-12171_E0050936.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12171",
+                    "width": 3000,
+                    "height": 1921,
+                    "title_translations": {
+                        "zh-CN": "东都名所：龟户天满宫境内雪",
+                        "zh-TW": "東都名所：龜戶天滿宮境內雪",
+                        "ja": "東都名所・亀戸天満宮境内雪"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48451",
+                    "accession_id": "tnm/A-12174",
+                    "title": "Fine Views of Edo: Outside Sakurada Gate",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12174/image/A-12174_E0230630.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12174",
+                    "width": 3000,
+                    "height": 1956,
+                    "title_translations": {
+                        "zh-CN": "江都胜景：樱田外之图",
+                        "zh-TW": "江都勝景：櫻田外之圖",
+                        "ja": "江都勝景・桜田外の図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48452",
+                    "accession_id": "tnm/A-12175",
+                    "title": "Fine Views of Edo: Nakazu at Ōhashi",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12175/image/A-12175_E0230631.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12175",
+                    "width": 3000,
+                    "height": 2026,
+                    "title_translations": {
+                        "zh-CN": "江都胜景：大桥中洲之图",
+                        "zh-TW": "江都勝景：大橋中洲之圖",
+                        "ja": "江都勝景・大橋中洲之図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48453",
+                    "accession_id": "tnm/A-12176",
+                    "title": "Fine Views of Edo: The New Mint at Shiba",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12176/image/A-12176_E0230632.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12176",
+                    "width": 3000,
+                    "height": 2015,
+                    "title_translations": {
+                        "zh-CN": "江都胜景：芝新钱坐之图",
+                        "zh-TW": "江都勝景：芝新錢坐之圖",
+                        "ja": "江都勝景・芝新銭坐之図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48454",
+                    "accession_id": "tnm/A-12177",
+                    "title": "Fine Views of Edo: Outside Hibiya",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12177/image/A-12177_E0230633.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12177",
+                    "width": 3000,
+                    "height": 2009,
+                    "title_translations": {
+                        "zh-CN": "江都胜景：日比谷外之图",
+                        "zh-TW": "江都勝景：日比谷外之圖",
+                        "ja": "江都勝景・日比谷外之図"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-48457",
+                    "accession_id": "tnm/A-12180",
+                    "title": "Fine Views of Edo: Yoroi Ferry",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-12180/image/A-12180_E0230635.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-12180",
+                    "width": 3000,
+                    "height": 2032,
+                    "title_translations": {
+                        "zh-CN": "江都胜景：铠渡口",
+                        "zh-TW": "江都勝景：鎧渡口",
+                        "ja": "江都勝景・よろゐの渡し"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51474",
+                    "accession_id": "tnm/A-10569-2933",
+                    "title": "Famous Places of Kyoto: Gion Shrine in Snow",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2933/image/A-10569-2933_E0127449.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2933",
+                    "width": 3000,
+                    "height": 1954,
+                    "title_translations": {
+                        "zh-CN": "京都名所：祇园社雪中",
+                        "zh-TW": "京都名所：祇園社雪中",
+                        "ja": "京都名所之内・祇園社雪中"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51477",
+                    "accession_id": "tnm/A-10569-2936",
+                    "title": "Famous Places of Kyoto: Evening Cool by the River at Shijō",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2936/image/A-10569-2936_E0190917.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2936",
+                    "width": 3000,
+                    "height": 2033,
+                    "title_translations": {
+                        "zh-CN": "京都名所：四条河原纳凉",
+                        "zh-TW": "京都名所：四條河原納涼",
+                        "ja": "京都名所之内・四條河原夕凉"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51481",
+                    "accession_id": "tnm/A-10569-2940",
+                    "title": "Famous Places of Kyoto: Autumn Maples at Tsūten Bridge",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2940/image/A-10569-2940_E0177617.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2940",
+                    "width": 3000,
+                    "height": 1938,
+                    "title_translations": {
+                        "zh-CN": "京都名所：通天桥红枫",
+                        "zh-TW": "京都名所：通天橋紅楓",
+                        "ja": "京都名所之内・通天橋ノ紅楓"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51484",
+                    "accession_id": "tnm/A-10569-2943",
+                    "title": "Famous Places of Naniwa: Boats Arriving at Hakkenya",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2943/image/A-10569-2943_E0026318.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2943",
+                    "width": 3000,
+                    "height": 2083,
+                    "title_translations": {
+                        "zh-CN": "浪花名所图会：八轩屋着船",
+                        "zh-TW": "浪花名所圖會：八軒屋著船",
+                        "ja": "浪花名所圖會・八けん屋着船之圖"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51485",
+                    "accession_id": "tnm/A-10569-2944",
+                    "title": "Famous Places of Naniwa: The Ebisu Festival at Imamiya",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2944/image/A-10569-2944_E0165480.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2944",
+                    "width": 3000,
+                    "height": 1937,
+                    "title_translations": {
+                        "zh-CN": "浪花名所图会：今宫十日惠比寿",
+                        "zh-TW": "浪花名所圖會：今宮十日惠比壽",
+                        "ja": "浪花名所圖會・今宮十日恵比寿"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51488",
+                    "accession_id": "tnm/A-10569-2948",
+                    "title": "Fifty-Three Stations of the Tōkaidō: Satta Pass at Yui",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2948/image/A-10569-2948_E0177621.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2948",
+                    "width": 3000,
+                    "height": 1930,
+                    "title_translations": {
+                        "zh-CN": "东海道五十三次：由井 萨埵岭",
+                        "zh-TW": "東海道五十三次：由井 薩埵嶺",
+                        "ja": "東海道五拾三次之内・由井 薩埵嶺"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51490",
+                    "accession_id": "tnm/A-10569-2953",
+                    "title": "Fifty-Three Stations of the Tōkaidō: The Shichiri Ferry at Kuwana",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2953/image/A-10569-2953_E0177622.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2953",
+                    "width": 3000,
+                    "height": 1955,
+                    "title_translations": {
+                        "zh-CN": "东海道五十三次：桑名 七里渡口",
+                        "zh-TW": "東海道五十三次：桑名 七里渡口",
+                        "ja": "東海道五拾三次之内・桑名 七里渡口"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51506",
+                    "accession_id": "tnm/A-10569-2972",
+                    "title": "The Six Jewel Rivers: Fulling Cloth in Settsu",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2972/image/A-10569-2972_E0135590.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2972",
+                    "width": 3000,
+                    "height": 1939,
+                    "title_translations": {
+                        "zh-CN": "诸国六玉川：摄津捣衣之玉川",
+                        "zh-TW": "諸國六玉川：攝津擣衣之玉川",
+                        "ja": "諸国六玉川・摂津擣衣之玉川"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51522",
+                    "accession_id": "tnm/A-10569-2988",
+                    "title": "Three Snow Views of Edo: First Snow on the Sumida River",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2988/image/A-10569-2988_E0177000.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2988",
+                    "width": 3000,
+                    "height": 2289,
+                    "title_translations": {
+                        "zh-CN": "东都名所雪之三景：隅田川初雪",
+                        "zh-TW": "東都名所雪之三景：隅田川初雪",
+                        "ja": "東都名所雪の三景・隅田川のはつゆき"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51530",
+                    "accession_id": "tnm/A-10569-2996",
+                    "title": "Famous Places of Edo: Snow",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-2996/image/A-10569-2996_E0179681.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-2996",
+                    "width": 3000,
+                    "height": 2352,
+                    "title_translations": {
+                        "zh-CN": "江户名所：雪",
+                        "zh-TW": "江戶名所：雪",
+                        "ja": "江戸名所・雪"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51534",
+                    "accession_id": "tnm/A-10569-3000",
+                    "title": "Eight Views of the Chūshingura: Returning Sails at Sakai",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-3000/image/A-10569-3000_E0177643.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-3000",
+                    "width": 3000,
+                    "height": 2328,
+                    "title_translations": {
+                        "zh-CN": "忠臣藏八景：堺之归帆",
+                        "zh-TW": "忠臣藏八景：堺之歸帆",
+                        "ja": "忠臣蔵八景・堺の帰帆"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                },
+                {
+                    "id": "cobas-51617",
+                    "accession_id": "tnm/A-10569-3084",
+                    "title": "Famous Places of Kyoto: Kiyomizu",
+                    "artist": "Utagawa Hiroshige",
+                    "year": "Edo period, 19th century",
+                    "image_url": "https://colbase.nich.go.jp/media/tnm/A-10569-3084/image/A-10569-3084_E0179659.jpg",
+                    "view_url": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-3084",
+                    "width": 3000,
+                    "height": 1956,
+                    "title_translations": {
+                        "zh-CN": "京都名所：清水",
+                        "zh-TW": "京都名所：清水",
+                        "ja": "京都名所之内・清水"
+                    },
+                    "artist_translations": {
+                        "zh-CN": "歌川广重",
+                        "zh-TW": "歌川廣重",
+                        "ja": "歌川広重"
+                    },
+                    "credit": "出典：ColBase（https://colbase.nich.go.jp/）"
+                }
+            ]
+        }
+    ]
+}

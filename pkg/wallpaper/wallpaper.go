@@ -67,6 +67,7 @@ type Plugin struct {
 	cancel              context.CancelFunc
 	downloadWaitGroup   *sync.WaitGroup
 	pauseChangeCallback func(bool)
+	fullScreen          fullScreenPause // S2-18: changes and downloads wait while something runs full screen
 	providers           map[string]provider.ImageProvider
 	favoriter           provider.Favoriter
 	actionChan          chan func()
@@ -388,7 +389,17 @@ func (wp *Plugin) Activate() {
 	// Create a new context for this activation cycle
 	wp.ctx, wp.cancel = context.WithCancel(context.Background())
 	pipeline := NewPipeline(wp.ctx, wp.cfg, wp.store.(*ImageStore), wp.ProcessImageJob, wp.getAPILimiter, wp.getProcessLimiter)
-	pipeline.SetDownloadHold(wp.downloadBackoff().pausedFor)
+	backoff := wp.downloadBackoff()
+	pipeline.SetDownloadHold(func(providerID string) time.Duration {
+		// Downloads and processing wait while something runs full screen (S2-18).
+		if d := wp.fullScreen.downloadHold(); d > 0 {
+			return d
+		}
+		return backoff.pausedFor(providerID)
+	})
+	// Workers wait too: a job that passed its provider's check before the pause began must not
+	// start during it.
+	pipeline.SetWorkHold(wp.fullScreen.downloadHold)
 	// Publish the pipeline/submitter under the same lock used by the fetch goroutines that
 	// read wp.jobSubmitter, so the pre-Activate nil guard is race-free.
 	wp.downloadMutex.Lock()
@@ -523,6 +534,8 @@ func (wp *Plugin) Activate() {
 
 	// Start monitor watcher
 	go wp.startMonitorWatcher()
+	// And the full-screen check (S2-18)
+	go wp.runFullScreenWatch(wp.ctx)
 
 	// Refresh tray menu to reflect discovered monitors
 	log.Debugf("Activate: Requesting Tray Menu Rebuild to include discovered monitors...")
@@ -639,6 +652,10 @@ func (wp *Plugin) SetNextWallpaper(monitorID int, forceImmediate bool) {
 			// Capture ID for closure
 			mID := id
 			time.AfterFunc(delay, func() {
+				if !forceImmediate && wp.fullScreen.skipChange() {
+					log.Debugf("[Stagger] Monitor %d update held: something runs full screen", mID)
+					return
+				}
 				log.Debugf("[Stagger] Executing staggered update for monitor %d", mID)
 				wp.dispatch(mID, CmdNextAuto)
 			})
@@ -779,6 +796,11 @@ func (wp *Plugin) runRotationTicker(ctx context.Context, ticker *time.Ticker, du
 		case <-ticker.C:
 			if ctx.Err() != nil {
 				return
+			}
+			if wp.fullScreen.skipChange() {
+				// Something runs full screen (S2-18): this change is made when the pause ends.
+				log.Debugf("Automatic wallpaper change held: something runs full screen")
+				continue
 			}
 			wp.SetNextWallpaper(-1, false)
 		case <-wp.resetTimerCh:
@@ -1134,9 +1156,23 @@ func (wp *Plugin) SyncMonitors(force bool) {
 			m := action.Monitor
 			if mc, ok := wp.Monitors[action.MonitorID]; ok {
 				log.Printf("[Sync] Resolution change for Monitor %d: %v -> %v", m.ID, mc.Monitor.Rect, m.Rect)
+				// The actor reads mc.Monitor under mc.mu (next() sizes its picture from it).
+				// Lock order: monMu, then mc.mu.
+				mc.mu.Lock()
 				mc.Monitor = m
+				mc.mu.Unlock()
 				changed = true
 				go wp.SetNextWallpaper(m.ID, force)
+			}
+
+		case SyncActionRefresh:
+			m := action.Monitor
+			if mc, ok := wp.Monitors[action.MonitorID]; ok {
+				log.Printf("[Sync] Monitor %d moved or renamed: %v -> %v; keeping its picture", m.ID, mc.Monitor.Rect, m.Rect)
+				mc.mu.Lock()
+				mc.Monitor = m
+				mc.mu.Unlock()
+				changed = true
 			}
 
 		case SyncActionRemove:

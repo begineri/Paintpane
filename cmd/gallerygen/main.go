@@ -21,12 +21,18 @@ import (
 	// Import providers to register them
 	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/artic"
 	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/cleveland"
+	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/colbase"
+	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/fng"
 	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/getty"
+	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/lacma"
 	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/metmuseum"
+	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/nasjonalmuseet"
 	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/nga"
 	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/npm"
 	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/parismusees"
+	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/pinakothek"
 	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/rijksmuseum"
+	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/smithsonian"
 	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/smk"
 	_ "github.com/dixieflatline76/Spice/v2/pkg/wallpaper/providers/yale"
 )
@@ -84,6 +90,7 @@ func main() {
 	fullFlag := flag.Bool("full", false, "Generate full galleries and index.html")
 	limitFlag := flag.Int("limit", 12, "Maximum number of items per gallery (ignored if --full is used)")
 	outFlag := flag.String("out", "", "Output directory (mandatory if --full is used)")
+	providerFlag := flag.String("provider", "", "Only this provider ID (e.g. FinnishNationalGallery); others are left as they are")
 	flag.Parse()
 
 	if *fullFlag && *outFlag == "" {
@@ -141,6 +148,9 @@ func main() {
 	}
 
 	for _, prov := range providers {
+		if *providerFlag != "" && prov.ID() != *providerFlag {
+			continue
+		}
 		if _, ok := prov.(provider.ThumbnailProvider); !ok {
 			fmt.Printf("%s: Provider does not support thumbnails, skipping\n", prov.ID())
 			continue

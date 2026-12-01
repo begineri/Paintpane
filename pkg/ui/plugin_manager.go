@@ -14,6 +14,9 @@ import (
 // whole image on the wall colour (ui_refresh.md section 12, J2 and J3).
 type TunePreview struct {
 	ScreenW, ScreenH int // the display's size in pixels; zero means 16:9
+	// Screen is the display's place on the desktop, in pixels. Tune Image opens in the middle of
+	// that display (U2, docs/ui_refresh.md v52); empty means the primary display.
+	Screen image.Rectangle
 	// Global is the display mode set for all images (Full, Framed or Crop). The window offers the
 	// same three for this image; choosing Global's makes the image follow the setting again.
 	// Inherit means unknown and reads as Full.

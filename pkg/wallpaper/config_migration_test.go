@@ -261,3 +261,210 @@ func TestAddFirstNewMuseumsStep_DoesNotReturnAfterRestart(t *testing.T) {
 	}
 	assert.Nil(t, queryFor(cfg, "ParisMusees", "pm_masterpieces"), "a removed museum stays removed")
 }
+
+// The Finnish National Gallery (v1.4) is added once for existing users, by the same rules as the
+// first three museums, and never comes back after the user turns it off or removes it.
+func TestAddFinnishNationalGalleryStep_Once(t *testing.T) {
+	cfg := &Config{
+		Queries:           []ImageQuery{{ID: "a", URL: "metmuseum_best_of", Active: true, Provider: "MetMuseum"}},
+		AppliedMigrations: []string{firstNewMuseumsMigration},
+	}
+	changed, err := AddFinnishNationalGalleryStep(cfg)
+	assert.NoError(t, err)
+	assert.True(t, changed)
+	q := queryFor(cfg, "FinnishNationalGallery", "fng_golden_age")
+	if assert.NotNil(t, q) {
+		assert.True(t, q.Active)
+		assert.Equal(t, GenerateQueryID("FinnishNationalGallery:fng_golden_age"), q.ID)
+	}
+	assert.True(t, cfg.migrationApplied(finnishNationalGalleryMigration))
+
+	cfg.Queries = cfg.Queries[:1] // the user removes it
+	changed, err = AddFinnishNationalGalleryStep(cfg)
+	assert.NoError(t, err)
+	assert.False(t, changed)
+	assert.Nil(t, queryFor(cfg, "FinnishNationalGallery", "fng_golden_age"), "a removed museum stays removed")
+}
+
+func TestAddFinnishNationalGalleryStep_KeepsAnotherCollection(t *testing.T) {
+	cfg := &Config{Queries: []ImageQuery{
+		{ID: "w", URL: "fng_winter", Active: false, Provider: "FinnishNationalGallery"},
+	}}
+	changed, err := AddFinnishNationalGalleryStep(cfg)
+	assert.NoError(t, err)
+	assert.True(t, changed, "only the marker is recorded")
+	assert.Nil(t, queryFor(cfg, "FinnishNationalGallery", "fng_golden_age"))
+	assert.False(t, queryFor(cfg, "FinnishNationalGallery", "fng_winter").Active)
+}
+
+// An existing user's first start after the update turns the gallery on and saves the marker; new
+// users get it from the default config, once.
+func TestFinnishNationalGallery_ExistingAndNewUsers(t *testing.T) {
+	p := NewMockPreferences()
+	p.SetString(WallhavenConfigPrefKey, `{"queries": [
+		{"desc": "Best of The Met", "url": "metmuseum_best_of", "active": true, "provider": "MetMuseum"}
+	], "applied_migrations": ["add_nga_yale_paris_musees"]}`)
+	ResetConfig()
+	cfg := GetConfig(p)
+	q := queryFor(cfg, "FinnishNationalGallery", "fng_golden_age")
+	if assert.NotNil(t, q) {
+		assert.True(t, q.Active)
+	}
+	assert.Contains(t, p.String(WallhavenConfigPrefKey), finnishNationalGalleryMigration)
+
+	ResetConfig()
+	fresh := GetConfig(NewMockPreferences())
+	count := 0
+	for _, q := range fresh.Queries {
+		if q.Provider == "FinnishNationalGallery" {
+			count++
+			assert.True(t, q.Active)
+		}
+	}
+	assert.Equal(t, 1, count, "in default_config.json, not added twice")
+	assert.True(t, fresh.migrationApplied(finnishNationalGalleryMigration))
+	t.Cleanup(ResetConfig)
+}
+
+// The Smithsonian National Museum of Asian Art (v1.4) is added once for existing users and comes
+// from the default config for new users, like the Finnish National Gallery.
+func TestAddSmithsonianAsianArtStep(t *testing.T) {
+	cfg := &Config{Queries: []ImageQuery{{ID: "a", URL: "metmuseum_best_of", Active: true, Provider: "MetMuseum"}}}
+	changed, err := AddSmithsonianAsianArtStep(cfg)
+	assert.NoError(t, err)
+	assert.True(t, changed)
+	q := queryFor(cfg, "SmithsonianAsianArt", "nmaa_highlights")
+	if assert.NotNil(t, q) {
+		assert.True(t, q.Active)
+	}
+	cfg.Queries = cfg.Queries[:1]
+	changed, _ = AddSmithsonianAsianArtStep(cfg)
+	assert.False(t, changed, "runs once")
+	assert.Nil(t, queryFor(cfg, "SmithsonianAsianArt", "nmaa_highlights"), "a removed museum stays removed")
+
+	ResetConfig()
+	t.Cleanup(ResetConfig)
+	fresh := GetConfig(NewMockPreferences())
+	count := 0
+	for _, q := range fresh.Queries {
+		if q.Provider == "SmithsonianAsianArt" {
+			count++
+		}
+	}
+	assert.Equal(t, 1, count, "in default_config.json, not added twice")
+	assert.True(t, fresh.migrationApplied(smithsonianAsianArtMigration))
+}
+
+// ColBase (v1.4) is added once for existing users and comes from the default config for new users.
+func TestAddColBaseStep(t *testing.T) {
+	cfg := &Config{Queries: []ImageQuery{{ID: "a", URL: "metmuseum_best_of", Active: true, Provider: "MetMuseum"}}}
+	changed, err := AddColBaseStep(cfg)
+	assert.NoError(t, err)
+	assert.True(t, changed)
+	q := queryFor(cfg, "ColBase", "colbase_highlights")
+	if assert.NotNil(t, q) {
+		assert.True(t, q.Active)
+	}
+	cfg.Queries = cfg.Queries[:1]
+	changed, _ = AddColBaseStep(cfg)
+	assert.False(t, changed, "runs once")
+	assert.Nil(t, queryFor(cfg, "ColBase", "colbase_highlights"), "a removed museum stays removed")
+
+	ResetConfig()
+	t.Cleanup(ResetConfig)
+	fresh := GetConfig(NewMockPreferences())
+	count := 0
+	for _, q := range fresh.Queries {
+		if q.Provider == "ColBase" {
+			count++
+		}
+	}
+	assert.Equal(t, 1, count, "in default_config.json, not added twice")
+	assert.True(t, fresh.migrationApplied(colBaseMigration))
+}
+
+// The National Museum of Norway (v1.4) is added once for existing users and comes from the default
+// config for new users.
+func TestAddNasjonalmuseetStep(t *testing.T) {
+	cfg := &Config{Queries: []ImageQuery{{ID: "a", URL: "metmuseum_best_of", Active: true, Provider: "MetMuseum"}}}
+	changed, err := AddNasjonalmuseetStep(cfg)
+	assert.NoError(t, err)
+	assert.True(t, changed)
+	q := queryFor(cfg, "Nasjonalmuseet", "nm_highlights")
+	if assert.NotNil(t, q) {
+		assert.True(t, q.Active)
+	}
+	cfg.Queries = cfg.Queries[:1]
+	changed, _ = AddNasjonalmuseetStep(cfg)
+	assert.False(t, changed, "runs once")
+	assert.Nil(t, queryFor(cfg, "Nasjonalmuseet", "nm_highlights"), "a removed museum stays removed")
+
+	ResetConfig()
+	t.Cleanup(ResetConfig)
+	fresh := GetConfig(NewMockPreferences())
+	count := 0
+	for _, q := range fresh.Queries {
+		if q.Provider == "Nasjonalmuseet" {
+			count++
+		}
+	}
+	assert.Equal(t, 1, count, "in default_config.json, not added twice")
+	assert.True(t, fresh.migrationApplied(nasjonalmuseetMigration))
+}
+
+// LACMA (v1.4) is added once for existing users and comes from the default config for new users.
+func TestAddLACMAStep(t *testing.T) {
+	cfg := &Config{Queries: []ImageQuery{{ID: "a", URL: "metmuseum_best_of", Active: true, Provider: "MetMuseum"}}}
+	changed, err := AddLACMAStep(cfg)
+	assert.NoError(t, err)
+	assert.True(t, changed)
+	q := queryFor(cfg, "LACMA", "lacma_highlights")
+	if assert.NotNil(t, q) {
+		assert.True(t, q.Active)
+	}
+	cfg.Queries = cfg.Queries[:1]
+	changed, _ = AddLACMAStep(cfg)
+	assert.False(t, changed, "runs once")
+	assert.Nil(t, queryFor(cfg, "LACMA", "lacma_highlights"), "a removed museum stays removed")
+
+	ResetConfig()
+	t.Cleanup(ResetConfig)
+	fresh := GetConfig(NewMockPreferences())
+	count := 0
+	for _, q := range fresh.Queries {
+		if q.Provider == "LACMA" {
+			count++
+		}
+	}
+	assert.Equal(t, 1, count, "in default_config.json, not added twice")
+	assert.True(t, fresh.migrationApplied(lacmaMigration))
+}
+
+// The Bavarian State Painting Collections (v1.4) are added once for existing users and come from
+// the default config for new users.
+func TestAddPinakothekStep(t *testing.T) {
+	cfg := &Config{Queries: []ImageQuery{{ID: "a", URL: "metmuseum_best_of", Active: true, Provider: "MetMuseum"}}}
+	changed, err := AddPinakothekStep(cfg)
+	assert.NoError(t, err)
+	assert.True(t, changed)
+	q := queryFor(cfg, "Pinakothek", "pk_highlights")
+	if assert.NotNil(t, q) {
+		assert.True(t, q.Active)
+	}
+	cfg.Queries = cfg.Queries[:1]
+	changed, _ = AddPinakothekStep(cfg)
+	assert.False(t, changed, "runs once")
+	assert.Nil(t, queryFor(cfg, "Pinakothek", "pk_highlights"), "a removed museum stays removed")
+
+	ResetConfig()
+	t.Cleanup(ResetConfig)
+	fresh := GetConfig(NewMockPreferences())
+	count := 0
+	for _, q := range fresh.Queries {
+		if q.Provider == "Pinakothek" {
+			count++
+		}
+	}
+	assert.Equal(t, 1, count, "in default_config.json, not added twice")
+	assert.True(t, fresh.migrationApplied(pinakothekMigration))
+}

@@ -28,6 +28,12 @@ func NewMigrationChain() *MigrationChain {
 			EnsureManagedFavoritesStep,
 			RenameMetBestOfStep,
 			AddFirstNewMuseumsStep,
+			AddFinnishNationalGalleryStep,
+			AddSmithsonianAsianArtStep,
+			AddColBaseStep,
+			AddNasjonalmuseetStep,
+			AddLACMAStep,
+			AddPinakothekStep,
 			UpdateCollisionsStep,
 			FixSmartFitFlexibilityStep,
 			FixFacePriorityStep,
@@ -331,14 +337,109 @@ func (c *Config) migrationApplied(name string) bool {
 
 // AddFirstNewMuseumsStep turns on the highlights of the three museums added after the first
 // release for people who already have settings, as new users get them from the default config.
-// It runs once: it records itself in AppliedMigrations, so a user who later turns a museum off or
-// removes it does not get it back. A museum the user already has any query for, on or off, is left
-// as it is.
 func AddFirstNewMuseumsStep(cfg *Config) (bool, error) {
-	if cfg.migrationApplied(firstNewMuseumsMigration) {
-		return false, nil
+	return addMuseumsOnce(cfg, firstNewMuseumsMigration, firstNewMuseumQueries), nil
+}
+
+// finnishNationalGalleryMigration is the AppliedMigrations name of AddFinnishNationalGalleryStep.
+const finnishNationalGalleryMigration = "add_finnish_national_gallery"
+
+// finnishNationalGalleryQueries is the highlights collection of the Finnish National Gallery,
+// added in v1.4. It is also in asset/text/default_config.json.
+var finnishNationalGalleryQueries = []ImageQuery{
+	{Description: "⭐ Finnish Golden Age", URL: "fng_golden_age", Provider: "FinnishNationalGallery"},
+}
+
+// AddFinnishNationalGalleryStep turns on the Finnish National Gallery's highlights for people who
+// already have settings, by the same rules as AddFirstNewMuseumsStep.
+func AddFinnishNationalGalleryStep(cfg *Config) (bool, error) {
+	return addMuseumsOnce(cfg, finnishNationalGalleryMigration, finnishNationalGalleryQueries), nil
+}
+
+// smithsonianAsianArtMigration is the AppliedMigrations name of AddSmithsonianAsianArtStep.
+const smithsonianAsianArtMigration = "add_smithsonian_asian_art"
+
+// smithsonianAsianArtQueries is the highlights collection of the Smithsonian National Museum of
+// Asian Art, added in v1.4. It is also in asset/text/default_config.json.
+var smithsonianAsianArtQueries = []ImageQuery{
+	{Description: "⭐ Best of the Freer", URL: "nmaa_highlights", Provider: "SmithsonianAsianArt"},
+}
+
+// AddSmithsonianAsianArtStep turns on the Smithsonian National Museum of Asian Art's highlights
+// for people who already have settings, by the same rules as AddFirstNewMuseumsStep.
+func AddSmithsonianAsianArtStep(cfg *Config) (bool, error) {
+	return addMuseumsOnce(cfg, smithsonianAsianArtMigration, smithsonianAsianArtQueries), nil
+}
+
+// colBaseMigration is the AppliedMigrations name of AddColBaseStep.
+const colBaseMigration = "add_colbase"
+
+// colBaseQueries is the highlights collection of Japan's national museums (ColBase), added in
+// v1.4. It is also in asset/text/default_config.json.
+var colBaseQueries = []ImageQuery{
+	{Description: "⭐ National Treasures", URL: "colbase_highlights", Provider: "ColBase"},
+}
+
+// AddColBaseStep turns on the national museums' highlights for people who already have settings,
+// by the same rules as AddFirstNewMuseumsStep.
+func AddColBaseStep(cfg *Config) (bool, error) {
+	return addMuseumsOnce(cfg, colBaseMigration, colBaseQueries), nil
+}
+
+// nasjonalmuseetMigration is the AppliedMigrations name of AddNasjonalmuseetStep.
+const nasjonalmuseetMigration = "add_nasjonalmuseet"
+
+// nasjonalmuseetQueries is the highlights collection of the National Museum of Norway, added in
+// v1.4. It is also in asset/text/default_config.json.
+var nasjonalmuseetQueries = []ImageQuery{
+	{Description: "⭐ Masterpieces of the National Museum", URL: "nm_highlights", Provider: "Nasjonalmuseet"},
+}
+
+// AddNasjonalmuseetStep turns on the National Museum of Norway's highlights for people who already
+// have settings, by the same rules as AddFirstNewMuseumsStep.
+func AddNasjonalmuseetStep(cfg *Config) (bool, error) {
+	return addMuseumsOnce(cfg, nasjonalmuseetMigration, nasjonalmuseetQueries), nil
+}
+
+// lacmaMigration is the AppliedMigrations name of AddLACMAStep.
+const lacmaMigration = "add_lacma"
+
+// lacmaQueries is the highlights collection of the Los Angeles County Museum of Art, added in
+// v1.4. It is also in asset/text/default_config.json.
+var lacmaQueries = []ImageQuery{
+	{Description: "⭐ Masterpieces of LACMA", URL: "lacma_highlights", Provider: "LACMA"},
+}
+
+// AddLACMAStep turns on LACMA's highlights for people who already have settings, by the same
+// rules as AddFirstNewMuseumsStep.
+func AddLACMAStep(cfg *Config) (bool, error) {
+	return addMuseumsOnce(cfg, lacmaMigration, lacmaQueries), nil
+}
+
+// pinakothekMigration is the AppliedMigrations name of AddPinakothekStep.
+const pinakothekMigration = "add_pinakothek"
+
+// pinakothekQueries is the highlights collection of the Bavarian State Painting Collections
+// (Munich), added in v1.4. It is also in asset/text/default_config.json.
+var pinakothekQueries = []ImageQuery{
+	{Description: "⭐ Masterpieces of the Pinakotheken", URL: "pk_highlights", Provider: "Pinakothek"},
+}
+
+// AddPinakothekStep turns on the Munich highlights for people who already have settings, by the
+// same rules as AddFirstNewMuseumsStep.
+func AddPinakothekStep(cfg *Config) (bool, error) {
+	return addMuseumsOnce(cfg, pinakothekMigration, pinakothekQueries), nil
+}
+
+// addMuseumsOnce adds and turns on the given museum collections. It runs once per name: it
+// records the name in AppliedMigrations, so a user who later turns a museum off or removes it does
+// not get it back. A museum the user already has any query for, on or off, is left as it is. It
+// reports whether it changed the config (recording the name counts).
+func addMuseumsOnce(cfg *Config, name string, queries []ImageQuery) bool {
+	if cfg.migrationApplied(name) {
+		return false
 	}
-	for _, want := range firstNewMuseumQueries {
+	for _, want := range queries {
 		exists := false
 		for _, q := range cfg.Queries {
 			if q.Provider == want.Provider {
@@ -354,6 +455,6 @@ func AddFirstNewMuseumsStep(cfg *Config) (bool, error) {
 		want.Active = true
 		cfg.Queries = append(cfg.Queries, want)
 	}
-	cfg.AppliedMigrations = append(cfg.AppliedMigrations, firstNewMuseumsMigration)
-	return true, nil
+	cfg.AppliedMigrations = append(cfg.AppliedMigrations, name)
+	return true
 }

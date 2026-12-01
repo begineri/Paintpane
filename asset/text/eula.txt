@@ -46,6 +46,22 @@ Mid-resolution images from the National Palace Museum are licensed under CC BY 4
 
 The National Palace Museum, Taipei, CC BY 4.0 @ www.npm.gov.tw
 
+### 2.7 National Museums of Japan (ColBase)
+
+Images from ColBase, the collection database of Japan's National Institutes for Cultural Heritage (Tokyo, Kyoto, Nara and Kyushu National Museums), are used under the ColBase terms of use, which are compatible with CC BY 4.0. Paintpane resizes the images and places them on a background. The source, in the form ColBase asks for:
+
+出典：ColBase（https://colbase.nich.go.jp/）
+
+Source: ColBase (https://colbase.nich.go.jp/), resized and placed on a background by Paintpane
+
+### 2.8 National Museum of Norway
+
+Photographs from the Nasjonalmuseet (National Museum of Norway) are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Each work is credited with its artist, title and photographer and "Nasjonalmuseet", as the museum asks; the preview pages show the credit under each work. Paintpane resizes the images and places them on a background.
+
+### 2.9 Bavarian State Painting Collections
+
+Photographs from the Bayerische Staatsgemäldesammlungen (Bavarian State Painting Collections, Munich) are licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Each work is credited "© Bayerische Staatsgemäldesammlungen" with the gallery it belongs to, as the museum's citation suggestion asks; the preview pages show the credit under each work. The resized thumbnails on the preview pages built into Paintpane are adaptations of these photographs and are offered under CC BY-SA 4.0 as well; the PolyForm Noncommercial licence of Paintpane does not apply to them. The museum does not endorse Paintpane.
+
 ## 3. Disclaimers
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. The Developer is not liable for any damages arising out of the use or inability to use the Software.
