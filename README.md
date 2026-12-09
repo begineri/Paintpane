@@ -21,7 +21,7 @@
 Paintpane is a free wallpaper app for Windows 10 and 11. It sets paintings from museums' open-access collections as your desktop wallpaper and changes to a new one on a schedule. You choose how each one is shown: Full artwork, Museum frame or Smart crop.
 
 - **Lives in the tray, changes on a schedule.** Works come from the open-access collections of The Metropolitan Museum of Art, the Art Institute of Chicago, the Cleveland Museum of Art, the Rijksmuseum, the National Palace Museum, Statens Museum for Kunst, the J. Paul Getty Museum, the National Gallery of Art, the Yale University Art Collections, Paris Musées, the Finnish National Gallery, the Smithsonian National Museum of Asian Art, the National Museums of Japan (ColBase), the National Museum of Norway, the Los Angeles County Museum of Art and the Bavarian State Painting Collections in Munich. The first line of the tray menu names the work, the artist and the museum.
-- **Shown whole, never cropped.** Full artwork fits the entire painting on your screen. Nothing is cropped, and nothing is drawn over the picture.
+- **Three display modes, Full artwork by default.** Full artwork fits the entire painting on your screen, Museum frame puts it in a frame, and Smart crop fills the screen and cuts off the edges. Nothing is drawn over the picture.
 - **Or use your own pictures.** Pictures from the wallpaper site wallhaven, the free photo library Pexels or Wikipedia's media library Wikimedia Commons, or a folder on your PC.
 
 **Download:** `paintpane.exe` from [Releases](https://github.com/begineri/Paintpane/releases/latest).
@@ -44,7 +44,7 @@ Or get Paintpane from the [Microsoft Store](https://apps.microsoft.com/detail/9P
 
 ## What's different from Spice
 
-- **Paintings shown whole** by default, with or without a museum frame. Spice's cropping stays as **Smart crop**, and **Tune image** adjusts a single picture.
+- **Full artwork by default**: the whole painting on the screen, with or without a museum frame. Spice's cropping stays as **Smart crop**, and **Tune image** adjusts a single picture.
 - **Nine more museums:** the National Gallery of Art, the Yale University Art Collections, Paris Musées, the Finnish National Gallery, the Smithsonian National Museum of Asian Art, the National Museums of Japan, the National Museum of Norway, the Los Angeles County Museum of Art and the Bavarian State Painting Collections, 16 in all.
 - **NSFW images are hidden by default.**
 - **The Windows lock screen gets a painting too.**

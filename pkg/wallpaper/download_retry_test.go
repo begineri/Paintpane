@@ -109,15 +109,19 @@ func TestDownloadMasterFile_RetriesServerUnavailable(t *testing.T) {
 
 func TestDownloadMasterFile_StopsWhenCancelled(t *testing.T) {
 	fastRetries(t)
+	// The job is cancelled while its first request is in flight. A fixed timeout instead raced
+	// the request itself: on a loaded CI runner it expired before the server saw anything
+	// (calls == 0, CI run 46682998176).
+	ctx, cancel := context.WithCancel(context.Background())
+	defer cancel()
 	var calls atomic.Int32
 	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		calls.Add(1)
+		cancel()
 		hang(w, r)
 	}))
 	defer srv.Close()
 
-	ctx, cancel := context.WithTimeout(context.Background(), 50*time.Millisecond)
-	defer cancel()
 	_, err := (&Plugin{}).downloadMasterFile(ctx, srv.Client(), srv.URL, filepath.Join(t.TempDir(), "img.jpg"), nil)
 
 	assert.Error(t, err)
