@@ -30,6 +30,9 @@ func (sa *SpiceApp) RebuildPreferencesContent(initialTab string) {
 	if sa.prefsWindow == nil {
 		return
 	}
+	// The title is set when the window is created; a language switch rebuilds the page here, so
+	// the title follows it too.
+	sa.prefsWindow.SetTitle(i18n.T("Paintpane settings"))
 
 	previous := ""
 	if sa.prefsNav != nil {
@@ -212,7 +215,7 @@ func (sa *SpiceApp) generalPanel(sm *SettingsManager, openShortcuts func()) *sch
 							}
 
 							// Rebuild after the current apply finishes, keeping the current page.
-							fyne.Do(func() {
+							onUIThread(func() {
 								sa.RebuildPreferencesContent("")
 								sa.RebuildTrayMenu()
 							})
